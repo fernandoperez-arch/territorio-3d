@@ -1,0 +1,21 @@
+# dependências e saídas geradas
+node_modules
+.next
+public/cesium
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+._*
+
+# não vai para a internet: dados brutos (têm CPF e nomes), fotos de drone, pasta da tese, ferramentas de terceiros
+/data/
+/dados_secundarios_tese/
+/tools/
+.claude/
+pipeline/caminhos_locais.json
+docs/capturas/teste*
+docs/capturas/saida*
+
+.env*.local
+__pycache__
+/out/

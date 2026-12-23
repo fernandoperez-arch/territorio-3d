@@ -1,0 +1,1484 @@
+{
+ "gerado_em": "2026-11-10",
+ "n_interferencias": 3256,
+ "n_captacoes_vigentes_com_volume": 1620,
+ "por_tipo": [
+  {
+   "tipo": "Barragem",
+   "fonte": "superficial",
+   "n": 261
+  },
+  {
+   "tipo": "Captação",
+   "fonte": "subterranea",
+   "n": 1164
+  },
+  {
+   "tipo": "Captação",
+   "fonte": "superficial",
+   "n": 922
+  },
+  {
+   "tipo": "Lançamento",
+   "fonte": "subterranea",
+   "n": 44
+  },
+  {
+   "tipo": "Lançamento",
+   "fonte": "superficial",
+   "n": 291
+  },
+  {
+   "tipo": "Ponto de Referência",
+   "fonte": "superficial",
+   "n": 574
+  }
+ ],
+ "por_finalidade": [
+  {
+   "finalidade": "Abastecimento Público",
+   "fonte": "subterranea",
+   "n": 48,
+   "vazao_m3h": 6071.4,
+   "volume_anual_m3": 47039344.0
+  },
+  {
+   "finalidade": "Abastecimento Público",
+   "fonte": "superficial",
+   "n": 22,
+   "vazao_m3h": 4376.7,
+   "volume_anual_m3": 35984228.0
+  },
+  {
+   "finalidade": "Aquicultura em Tanque Escavado",
+   "fonte": "subterranea",
+   "n": 40,
+   "vazao_m3h": 1253.1,
+   "volume_anual_m3": 6095664.0
+  },
+  {
+   "finalidade": "Aquicultura em Tanque Escavado",
+   "fonte": "superficial",
+   "n": 8,
+   "vazao_m3h": 192.8,
+   "volume_anual_m3": 1551773.0
+  },
+  {
+   "finalidade": "Consumo Humano",
+   "fonte": "subterranea",
+   "n": 54,
+   "vazao_m3h": 2343.4,
+   "volume_anual_m3": 11786780.0
+  },
+  {
+   "finalidade": "Consumo Humano",
+   "fonte": "superficial",
+   "n": 16,
+   "vazao_m3h": 545.8,
+   "volume_anual_m3": 4243300.0
+  },
+  {
+   "finalidade": "Criação Animal",
+   "fonte": "subterranea",
+   "n": 33,
+   "vazao_m3h": 439.9,
+   "volume_anual_m3": 2170602.0
+  },
+  {
+   "finalidade": "Criação Animal",
+   "fonte": "superficial",
+   "n": 9,
+   "vazao_m3h": 87.2,
+   "volume_anual_m3": 259059.0
+  },
+  {
+   "finalidade": "Esgotamento Sanitário",
+   "fonte": "superficial",
+   "n": 1,
+   "vazao_m3h": 472.2,
+   "volume_anual_m3": 4125314.0
+  },
+  {
+   "finalidade": "Indústria",
+   "fonte": "subterranea",
+   "n": 121,
+   "vazao_m3h": 11908.5,
+   "volume_anual_m3": 68453436.0
+  },
+  {
+   "finalidade": "Indústria",
+   "fonte": "superficial",
+   "n": 63,
+   "vazao_m3h": 37095.5,
+   "volume_anual_m3": 296789144.0
+  },
+  {
+   "finalidade": "Irrigação",
+   "fonte": "subterranea",
+   "n": 302,
+   "vazao_m3h": 39400.7,
+   "volume_anual_m3": 213907389.0
+  },
+  {
+   "finalidade": "Irrigação",
+   "fonte": "superficial",
+   "n": 382,
+   "vazao_m3h": 86867.1,
+   "volume_anual_m3": 328781081.0
+  },
+  {
+   "finalidade": "Mineração - Extração de Areia/Cascalho em Leito de Rio",
+   "fonte": "subterranea",
+   "n": 8,
+   "vazao_m3h": 186.7,
+   "volume_anual_m3": 388301.0
+  },
+  {
+   "finalidade": "Mineração - Extração de Areia/Cascalho em Leito de Rio",
+   "fonte": "superficial",
+   "n": 27,
+   "vazao_m3h": 5302.1,
+   "volume_anual_m3": 11244795.0
+  },
+  {
+   "finalidade": "Mineração - Outros Processos Extrativos",
+   "fonte": "superficial",
+   "n": 28,
+   "vazao_m3h": 5610.6,
+   "volume_anual_m3": 12150452.0
+  },
+  {
+   "finalidade": "Outras",
+   "fonte": "subterranea",
+   "n": 348,
+   "vazao_m3h": 8770.2,
+   "volume_anual_m3": 45760342.0
+  },
+  {
+   "finalidade": "Outras",
+   "fonte": "superficial",
+   "n": 108,
+   "vazao_m3h": 38919.9,
+   "volume_anual_m3": 146206728.0
+  },
+  {
+   "finalidade": "Serviços",
+   "fonte": "superficial",
+   "n": 2,
+   "vazao_m3h": 169.5,
+   "volume_anual_m3": 87880.0
+  }
+ ],
+ "por_municipio": [
+  {
+   "municipio": "Agudos",
+   "fonte": "subterranea",
+   "n": 45,
+   "vazao_m3h": 2057.0,
+   "volume_anual_m3": 13455000.0
+  },
+  {
+   "municipio": "Agudos",
+   "fonte": "superficial",
+   "n": 33,
+   "vazao_m3h": 981.8,
+   "volume_anual_m3": 4918059.0
+  },
+  {
+   "municipio": "Arealva",
+   "fonte": "subterranea",
+   "n": 8,
+   "vazao_m3h": 857.0,
+   "volume_anual_m3": 2219220.0
+  },
+  {
+   "municipio": "Arealva",
+   "fonte": "superficial",
+   "n": 17,
+   "vazao_m3h": 552.7,
+   "volume_anual_m3": 2566033.0
+  },
+  {
+   "municipio": "Areiópolis",
+   "fonte": "subterranea",
+   "n": 2,
+   "vazao_m3h": 37.0,
+   "volume_anual_m3": 234000.0
+  },
+  {
+   "municipio": "Avaré",
+   "fonte": "subterranea",
+   "n": 26,
+   "vazao_m3h": 3872.6,
+   "volume_anual_m3": 11524741.0
+  },
+  {
+   "municipio": "Avaré",
+   "fonte": "superficial",
+   "n": 41,
+   "vazao_m3h": 40603.9,
+   "volume_anual_m3": 140205543.0
+  },
+  {
+   "municipio": "Avaí",
+   "fonte": "subterranea",
+   "n": 25,
+   "vazao_m3h": 2275.9,
+   "volume_anual_m3": 12607896.0
+  },
+  {
+   "municipio": "Avaí",
+   "fonte": "superficial",
+   "n": 21,
+   "vazao_m3h": 1678.0,
+   "volume_anual_m3": 7225140.0
+  },
+  {
+   "municipio": "Bariri",
+   "fonte": "subterranea",
+   "n": 30,
+   "vazao_m3h": 960.1,
+   "volume_anual_m3": 5642676.0
+  },
+  {
+   "municipio": "Bariri",
+   "fonte": "superficial",
+   "n": 17,
+   "vazao_m3h": 859.9,
+   "volume_anual_m3": 4659829.0
+  },
+  {
+   "municipio": "Barra Bonita",
+   "fonte": "subterranea",
+   "n": 22,
+   "vazao_m3h": 3108.2,
+   "volume_anual_m3": 23551206.0
+  },
+  {
+   "municipio": "Barra Bonita",
+   "fonte": "superficial",
+   "n": 15,
+   "vazao_m3h": 18626.4,
+   "volume_anual_m3": 146125817.0
+  },
+  {
+   "municipio": "Bauru",
+   "fonte": "subterranea",
+   "n": 193,
+   "vazao_m3h": 4723.7,
+   "volume_anual_m3": 23686543.0
+  },
+  {
+   "municipio": "Bauru",
+   "fonte": "superficial",
+   "n": 51,
+   "vazao_m3h": 2464.4,
+   "volume_anual_m3": 14680125.0
+  },
+  {
+   "municipio": "Bocaina",
+   "fonte": "subterranea",
+   "n": 15,
+   "vazao_m3h": 489.1,
+   "volume_anual_m3": 2977092.0
+  },
+  {
+   "municipio": "Bocaina",
+   "fonte": "superficial",
+   "n": 18,
+   "vazao_m3h": 1279.3,
+   "volume_anual_m3": 10463391.0
+  },
+  {
+   "municipio": "Boracéia",
+   "fonte": "subterranea",
+   "n": 10,
+   "vazao_m3h": 253.6,
+   "volume_anual_m3": 1493827.0
+  },
+  {
+   "municipio": "Boracéia",
+   "fonte": "superficial",
+   "n": 6,
+   "vazao_m3h": 288.6,
+   "volume_anual_m3": 359463.0
+  },
+  {
+   "municipio": "Borebi",
+   "fonte": "subterranea",
+   "n": 22,
+   "vazao_m3h": 668.4,
+   "volume_anual_m3": 2032927.0
+  },
+  {
+   "municipio": "Borebi",
+   "fonte": "superficial",
+   "n": 21,
+   "vazao_m3h": 534.5,
+   "volume_anual_m3": 1769608.0
+  },
+  {
+   "municipio": "Botucatu",
+   "fonte": "subterranea",
+   "n": 147,
+   "vazao_m3h": 14580.2,
+   "volume_anual_m3": 81822951.0
+  },
+  {
+   "municipio": "Botucatu",
+   "fonte": "superficial",
+   "n": 63,
+   "vazao_m3h": 7507.9,
+   "volume_anual_m3": 34357263.0
+  },
+  {
+   "municipio": "Brotas",
+   "fonte": "superficial",
+   "n": 1,
+   "vazao_m3h": 22.0,
+   "volume_anual_m3": 192192.0
+  },
+  {
+   "municipio": "Cabrália Paulista",
+   "fonte": "subterranea",
+   "n": 4,
+   "vazao_m3h": 74.5,
+   "volume_anual_m3": 264240.0
+  },
+  {
+   "municipio": "Cabrália Paulista",
+   "fonte": "superficial",
+   "n": 5,
+   "vazao_m3h": 267.5,
+   "volume_anual_m3": 881550.0
+  },
+  {
+   "municipio": "Cerqueira César",
+   "fonte": "subterranea",
+   "n": 20,
+   "vazao_m3h": 1981.3,
+   "volume_anual_m3": 11323459.0
+  },
+  {
+   "municipio": "Cerqueira César",
+   "fonte": "superficial",
+   "n": 14,
+   "vazao_m3h": 1440.4,
+   "volume_anual_m3": 6171184.0
+  },
+  {
+   "municipio": "Dois Córregos",
+   "fonte": "subterranea",
+   "n": 15,
+   "vazao_m3h": 3403.5,
+   "volume_anual_m3": 17840580.0
+  },
+  {
+   "municipio": "Dois Córregos",
+   "fonte": "superficial",
+   "n": 21,
+   "vazao_m3h": 4003.4,
+   "volume_anual_m3": 28624403.0
+  },
+  {
+   "municipio": "Dourado",
+   "fonte": "subterranea",
+   "n": 19,
+   "vazao_m3h": 891.8,
+   "volume_anual_m3": 6351559.0
+  },
+  {
+   "municipio": "Dourado",
+   "fonte": "superficial",
+   "n": 21,
+   "vazao_m3h": 6625.1,
+   "volume_anual_m3": 47207491.0
+  },
+  {
+   "municipio": "Duartina",
+   "fonte": "subterranea",
+   "n": 1,
+   "vazao_m3h": 1.5,
+   "volume_anual_m3": 4320.0
+  },
+  {
+   "municipio": "Duartina",
+   "fonte": "superficial",
+   "n": 1,
+   "vazao_m3h": 15.0,
+   "volume_anual_m3": 43800.0
+  },
+  {
+   "municipio": "Iaras",
+   "fonte": "subterranea",
+   "n": 40,
+   "vazao_m3h": 5313.6,
+   "volume_anual_m3": 23332566.0
+  },
+  {
+   "municipio": "Iaras",
+   "fonte": "superficial",
+   "n": 36,
+   "vazao_m3h": 4657.9,
+   "volume_anual_m3": 20575949.0
+  },
+  {
+   "municipio": "Igaraçu Do Tietê",
+   "fonte": "subterranea",
+   "n": 5,
+   "vazao_m3h": 452.0,
+   "volume_anual_m3": 2932560.0
+  },
+  {
+   "municipio": "Igaraçu Do Tietê",
+   "fonte": "superficial",
+   "n": 11,
+   "vazao_m3h": 1031.6,
+   "volume_anual_m3": 4393073.0
+  },
+  {
+   "municipio": "Itapuí",
+   "fonte": "subterranea",
+   "n": 9,
+   "vazao_m3h": 2427.5,
+   "volume_anual_m3": 10412820.0
+  },
+  {
+   "municipio": "Itatinga",
+   "fonte": "subterranea",
+   "n": 6,
+   "vazao_m3h": 1007.0,
+   "volume_anual_m3": 4589280.0
+  },
+  {
+   "municipio": "Itatinga",
+   "fonte": "superficial",
+   "n": 4,
+   "vazao_m3h": 740.0,
+   "volume_anual_m3": 3989330.0
+  },
+  {
+   "municipio": "Jaú",
+   "fonte": "subterranea",
+   "n": 56,
+   "vazao_m3h": 2790.8,
+   "volume_anual_m3": 19729489.0
+  },
+  {
+   "municipio": "Jaú",
+   "fonte": "superficial",
+   "n": 48,
+   "vazao_m3h": 2992.8,
+   "volume_anual_m3": 16248951.0
+  },
+  {
+   "municipio": "Lençóis Paulista",
+   "fonte": "subterranea",
+   "n": 64,
+   "vazao_m3h": 5044.4,
+   "volume_anual_m3": 32917696.0
+  },
+  {
+   "municipio": "Lençóis Paulista",
+   "fonte": "superficial",
+   "n": 37,
+   "vazao_m3h": 7228.5,
+   "volume_anual_m3": 57177264.0
+  },
+  {
+   "municipio": "Macatuba",
+   "fonte": "subterranea",
+   "n": 5,
+   "vazao_m3h": 309.0,
+   "volume_anual_m3": 2291436.0
+  },
+  {
+   "municipio": "Macatuba",
+   "fonte": "superficial",
+   "n": 15,
+   "vazao_m3h": 10795.8,
+   "volume_anual_m3": 89192220.0
+  },
+  {
+   "municipio": "Manduri",
+   "fonte": "subterranea",
+   "n": 3,
+   "vazao_m3h": 365.0,
+   "volume_anual_m3": 542880.0
+  },
+  {
+   "municipio": "Manduri",
+   "fonte": "superficial",
+   "n": 1,
+   "vazao_m3h": 136.0,
+   "volume_anual_m3": 978840.0
+  },
+  {
+   "municipio": "Mineiros Do Tietê",
+   "fonte": "subterranea",
+   "n": 8,
+   "vazao_m3h": 635.8,
+   "volume_anual_m3": 3825792.0
+  },
+  {
+   "municipio": "Mineiros Do Tietê",
+   "fonte": "superficial",
+   "n": 4,
+   "vazao_m3h": 135.3,
+   "volume_anual_m3": 826974.0
+  },
+  {
+   "municipio": "Pardinho",
+   "fonte": "superficial",
+   "n": 1,
+   "vazao_m3h": 250.0,
+   "volume_anual_m3": 358000.0
+  },
+  {
+   "municipio": "Paulistânia",
+   "fonte": "subterranea",
+   "n": 15,
+   "vazao_m3h": 1361.0,
+   "volume_anual_m3": 10166640.0
+  },
+  {
+   "municipio": "Paulistânia",
+   "fonte": "superficial",
+   "n": 11,
+   "vazao_m3h": 183.0,
+   "volume_anual_m3": 531840.0
+  },
+  {
+   "municipio": "Pederneiras",
+   "fonte": "subterranea",
+   "n": 53,
+   "vazao_m3h": 5634.8,
+   "volume_anual_m3": 38498761.0
+  },
+  {
+   "municipio": "Pederneiras",
+   "fonte": "superficial",
+   "n": 47,
+   "vazao_m3h": 12941.3,
+   "volume_anual_m3": 52457993.0
+  },
+  {
+   "municipio": "Piratininga",
+   "fonte": "subterranea",
+   "n": 28,
+   "vazao_m3h": 594.8,
+   "volume_anual_m3": 3006811.0
+  },
+  {
+   "municipio": "Piratininga",
+   "fonte": "superficial",
+   "n": 34,
+   "vazao_m3h": 2914.8,
+   "volume_anual_m3": 22047028.0
+  },
+  {
+   "municipio": "Pratânia",
+   "fonte": "subterranea",
+   "n": 10,
+   "vazao_m3h": 201.8,
+   "volume_anual_m3": 1178532.0
+  },
+  {
+   "municipio": "Pratânia",
+   "fonte": "superficial",
+   "n": 12,
+   "vazao_m3h": 41553.0,
+   "volume_anual_m3": 87518786.0
+  },
+  {
+   "municipio": "Presidente Alves",
+   "fonte": "subterranea",
+   "n": 1,
+   "vazao_m3h": 15.0,
+   "volume_anual_m3": 43200.0
+  },
+  {
+   "municipio": "São Manuel",
+   "fonte": "subterranea",
+   "n": 27,
+   "vazao_m3h": 2188.0,
+   "volume_anual_m3": 15510877.0
+  },
+  {
+   "municipio": "São Manuel",
+   "fonte": "superficial",
+   "n": 14,
+   "vazao_m3h": 1855.8,
+   "volume_anual_m3": 14212357.0
+  },
+  {
+   "municipio": "Trabiju",
+   "fonte": "subterranea",
+   "n": 1,
+   "vazao_m3h": 205.0,
+   "volume_anual_m3": 1549800.0
+  },
+  {
+   "municipio": "Trabiju",
+   "fonte": "superficial",
+   "n": 1,
+   "vazao_m3h": 90.0,
+   "volume_anual_m3": 657000.0
+  },
+  {
+   "municipio": "Águas De Santa Bárbara",
+   "fonte": "subterranea",
+   "n": 16,
+   "vazao_m3h": 1420.0,
+   "volume_anual_m3": 7553509.0
+  },
+  {
+   "municipio": "Águas De Santa Bárbara",
+   "fonte": "superficial",
+   "n": 24,
+   "vazao_m3h": 4383.1,
+   "volume_anual_m3": 19807258.0
+  },
+  {
+   "municipio": "Óleo",
+   "fonte": "subterranea",
+   "n": 3,
+   "vazao_m3h": 173.0,
+   "volume_anual_m3": 486972.0
+  }
+ ],
+ "por_sub_ugrhi": [
+  {
+   "sub_ugrhi": "10.5",
+   "fonte": "subterranea",
+   "n": 82,
+   "vazao_m3h": 7754.4,
+   "volume_anual_m3": 50841929.0
+  },
+  {
+   "sub_ugrhi": "10.5",
+   "fonte": "superficial",
+   "n": 40,
+   "vazao_m3h": 2873.0,
+   "volume_anual_m3": 17820102.0
+  },
+  {
+   "sub_ugrhi": "13.3",
+   "fonte": "subterranea",
+   "n": 1,
+   "vazao_m3h": 3.0,
+   "volume_anual_m3": 6480.0
+  },
+  {
+   "sub_ugrhi": "13.3",
+   "fonte": "superficial",
+   "n": 4,
+   "vazao_m3h": 1.3,
+   "volume_anual_m3": 8820.0
+  },
+  {
+   "sub_ugrhi": "13.4",
+   "fonte": "subterranea",
+   "n": 11,
+   "vazao_m3h": 863.1,
+   "volume_anual_m3": 5856415.0
+  },
+  {
+   "sub_ugrhi": "13.4",
+   "fonte": "superficial",
+   "n": 18,
+   "vazao_m3h": 8870.6,
+   "volume_anual_m3": 63547587.0
+  },
+  {
+   "sub_ugrhi": "13.5",
+   "fonte": "subterranea",
+   "n": 23,
+   "vazao_m3h": 685.3,
+   "volume_anual_m3": 4239036.0
+  },
+  {
+   "sub_ugrhi": "13.5",
+   "fonte": "superficial",
+   "n": 23,
+   "vazao_m3h": 1424.6,
+   "volume_anual_m3": 11005585.0
+  },
+  {
+   "sub_ugrhi": "13.6",
+   "fonte": "subterranea",
+   "n": 41,
+   "vazao_m3h": 4661.3,
+   "volume_anual_m3": 27079734.0
+  },
+  {
+   "sub_ugrhi": "13.6",
+   "fonte": "superficial",
+   "n": 27,
+   "vazao_m3h": 1624.8,
+   "volume_anual_m3": 12778228.0
+  },
+  {
+   "sub_ugrhi": "13.7",
+   "fonte": "subterranea",
+   "n": 167,
+   "vazao_m3h": 12883.4,
+   "volume_anual_m3": 88132550.0
+  },
+  {
+   "sub_ugrhi": "13.7",
+   "fonte": "superficial",
+   "n": 117,
+   "vazao_m3h": 41366.6,
+   "volume_anual_m3": 316313759.0
+  },
+  {
+   "sub_ugrhi": "13.8",
+   "fonte": "subterranea",
+   "n": 174,
+   "vazao_m3h": 3359.7,
+   "volume_anual_m3": 15443909.0
+  },
+  {
+   "sub_ugrhi": "13.8",
+   "fonte": "superficial",
+   "n": 59,
+   "vazao_m3h": 8758.2,
+   "volume_anual_m3": 22130025.0
+  },
+  {
+   "sub_ugrhi": "13.9",
+   "fonte": "subterranea",
+   "n": 67,
+   "vazao_m3h": 5441.5,
+   "volume_anual_m3": 27335023.0
+  },
+  {
+   "sub_ugrhi": "13.9",
+   "fonte": "superficial",
+   "n": 61,
+   "vazao_m3h": 3038.8,
+   "volume_anual_m3": 18251730.0
+  },
+  {
+   "sub_ugrhi": "14.7",
+   "fonte": "subterranea",
+   "n": 1,
+   "vazao_m3h": 15.0,
+   "volume_anual_m3": 27000.0
+  },
+  {
+   "sub_ugrhi": "16.2",
+   "fonte": "subterranea",
+   "n": 93,
+   "vazao_m3h": 5177.8,
+   "volume_anual_m3": 30210298.0
+  },
+  {
+   "sub_ugrhi": "16.2",
+   "fonte": "superficial",
+   "n": 65,
+   "vazao_m3h": 5774.4,
+   "volume_anual_m3": 36046469.0
+  },
+  {
+   "sub_ugrhi": "17.1",
+   "fonte": "subterranea",
+   "n": 235,
+   "vazao_m3h": 26940.9,
+   "volume_anual_m3": 129241105.0
+  },
+  {
+   "sub_ugrhi": "17.1",
+   "fonte": "superficial",
+   "n": 198,
+   "vazao_m3h": 100908.9,
+   "volume_anual_m3": 320818910.0
+  },
+  {
+   "sub_ugrhi": "17.2",
+   "fonte": "subterranea",
+   "n": 53,
+   "vazao_m3h": 2288.9,
+   "volume_anual_m3": 15155099.0
+  },
+  {
+   "sub_ugrhi": "17.2",
+   "fonte": "superficial",
+   "n": 49,
+   "vazao_m3h": 2005.2,
+   "volume_anual_m3": 11603922.0
+  },
+  {
+   "sub_ugrhi": "5.6",
+   "fonte": "subterranea",
+   "n": 6,
+   "vazao_m3h": 299.5,
+   "volume_anual_m3": 2033280.0
+  },
+  {
+   "sub_ugrhi": "5.6",
+   "fonte": "superficial",
+   "n": 5,
+   "vazao_m3h": 2993.0,
+   "volume_anual_m3": 11098617.0
+  }
+ ],
+ "por_ano_validade": [
+  {
+   "ano_validade": "2004",
+   "fonte": "superficial",
+   "n": 5,
+   "vazao_m3h": 870.0,
+   "volume_anual_m3": 7164976.0
+  },
+  {
+   "ano_validade": "2008",
+   "fonte": "superficial",
+   "n": 1,
+   "vazao_m3h": 150.0,
+   "volume_anual_m3": 316800.0
+  },
+  {
+   "ano_validade": "2013",
+   "fonte": "superficial",
+   "n": 1,
+   "vazao_m3h": 294.2,
+   "volume_anual_m3": 621435.0
+  },
+  {
+   "ano_validade": "2017",
+   "fonte": "superficial",
+   "n": 14,
+   "vazao_m3h": 16087.0,
+   "volume_anual_m3": 136502305.0
+  },
+  {
+   "ano_validade": "2018",
+   "fonte": "superficial",
+   "n": 26,
+   "vazao_m3h": 4768.6,
+   "volume_anual_m3": 35700293.0
+  },
+  {
+   "ano_validade": "2019",
+   "fonte": "superficial",
+   "n": 36,
+   "vazao_m3h": 2383.4,
+   "volume_anual_m3": 7402713.0
+  },
+  {
+   "ano_validade": "2020",
+   "fonte": "superficial",
+   "n": 25,
+   "vazao_m3h": 4454.1,
+   "volume_anual_m3": 26271983.0
+  },
+  {
+   "ano_validade": "2021",
+   "fonte": "superficial",
+   "n": 13,
+   "vazao_m3h": 428.3,
+   "volume_anual_m3": 2175645.0
+  },
+  {
+   "ano_validade": "2022",
+   "fonte": "superficial",
+   "n": 8,
+   "vazao_m3h": 858.2,
+   "volume_anual_m3": 7288591.0
+  },
+  {
+   "ano_validade": "2023",
+   "fonte": "subterranea",
+   "n": 4,
+   "vazao_m3h": 47.0,
+   "volume_anual_m3": 196920.0
+  },
+  {
+   "ano_validade": "2023",
+   "fonte": "superficial",
+   "n": 44,
+   "vazao_m3h": 6099.5,
+   "volume_anual_m3": 27052311.0
+  },
+  {
+   "ano_validade": "2024",
+   "fonte": "subterranea",
+   "n": 10,
+   "vazao_m3h": 788.0,
+   "volume_anual_m3": 3379680.0
+  },
+  {
+   "ano_validade": "2024",
+   "fonte": "superficial",
+   "n": 145,
+   "vazao_m3h": 7764.2,
+   "volume_anual_m3": 28085607.0
+  },
+  {
+   "ano_validade": "2025",
+   "fonte": "subterranea",
+   "n": 17,
+   "vazao_m3h": 2499.6,
+   "volume_anual_m3": 16481628.0
+  },
+  {
+   "ano_validade": "2025",
+   "fonte": "superficial",
+   "n": 79,
+   "vazao_m3h": 7647.3,
+   "volume_anual_m3": 40083036.0
+  },
+  {
+   "ano_validade": "2026",
+   "fonte": "subterranea",
+   "n": 83,
+   "vazao_m3h": 7438.5,
+   "volume_anual_m3": 35563492.0
+  },
+  {
+   "ano_validade": "2026",
+   "fonte": "superficial",
+   "n": 101,
+   "vazao_m3h": 100930.6,
+   "volume_anual_m3": 345422660.0
+  },
+  {
+   "ano_validade": "2027",
+   "fonte": "subterranea",
+   "n": 122,
+   "vazao_m3h": 4321.3,
+   "volume_anual_m3": 22168899.0
+  },
+  {
+   "ano_validade": "2027",
+   "fonte": "superficial",
+   "n": 129,
+   "vazao_m3h": 24339.0,
+   "volume_anual_m3": 157432954.0
+  },
+  {
+   "ano_validade": "2028",
+   "fonte": "subterranea",
+   "n": 277,
+   "vazao_m3h": 19656.2,
+   "volume_anual_m3": 112623871.0
+  },
+  {
+   "ano_validade": "2028",
+   "fonte": "superficial",
+   "n": 2,
+   "vazao_m3h": 174.6,
+   "volume_anual_m3": 1525306.0
+  },
+  {
+   "ano_validade": "2029",
+   "fonte": "subterranea",
+   "n": 245,
+   "vazao_m3h": 13145.9,
+   "volume_anual_m3": 58522329.0
+  },
+  {
+   "ano_validade": "2029",
+   "fonte": "superficial",
+   "n": 3,
+   "vazao_m3h": 17.3,
+   "volume_anual_m3": 151132.0
+  },
+  {
+   "ano_validade": "2030",
+   "fonte": "subterranea",
+   "n": 114,
+   "vazao_m3h": 16929.0,
+   "volume_anual_m3": 104254670.0
+  },
+  {
+   "ano_validade": "2030",
+   "fonte": "superficial",
+   "n": 1,
+   "vazao_m3h": 720.0,
+   "volume_anual_m3": 6307200.0
+  },
+  {
+   "ano_validade": "2031",
+   "fonte": "subterranea",
+   "n": 2,
+   "vazao_m3h": 88.9,
+   "volume_anual_m3": 620486.0
+  },
+  {
+   "ano_validade": "2031",
+   "fonte": "superficial",
+   "n": 3,
+   "vazao_m3h": 174.3,
+   "volume_anual_m3": 1499746.0
+  },
+  {
+   "ano_validade": "2032",
+   "fonte": "subterranea",
+   "n": 6,
+   "vazao_m3h": 237.2,
+   "volume_anual_m3": 1529136.0
+  },
+  {
+   "ano_validade": "2032",
+   "fonte": "superficial",
+   "n": 9,
+   "vazao_m3h": 1060.0,
+   "volume_anual_m3": 6893200.0
+  },
+  {
+   "ano_validade": "2033",
+   "fonte": "subterranea",
+   "n": 16,
+   "vazao_m3h": 2373.3,
+   "volume_anual_m3": 18845964.0
+  },
+  {
+   "ano_validade": "2033",
+   "fonte": "superficial",
+   "n": 2,
+   "vazao_m3h": 19.6,
+   "volume_anual_m3": 170876.0
+  },
+  {
+   "ano_validade": "2034",
+   "fonte": "subterranea",
+   "n": 14,
+   "vazao_m3h": 2251.0,
+   "volume_anual_m3": 17105076.0
+  },
+  {
+   "ano_validade": "2035",
+   "fonte": "subterranea",
+   "n": 1,
+   "vazao_m3h": 472.2,
+   "volume_anual_m3": 4079981.0
+  },
+  {
+   "ano_validade": "2035",
+   "fonte": "superficial",
+   "n": 2,
+   "vazao_m3h": 16.0,
+   "volume_anual_m3": 139776.0
+  },
+  {
+   "ano_validade": "2037",
+   "fonte": "superficial",
+   "n": 1,
+   "vazao_m3h": 1.1,
+   "volume_anual_m3": 9610.0
+  },
+  {
+   "ano_validade": "2039",
+   "fonte": "superficial",
+   "n": 1,
+   "vazao_m3h": 1.4,
+   "volume_anual_m3": 12230.0
+  },
+  {
+   "ano_validade": "2040",
+   "fonte": "superficial",
+   "n": 2,
+   "vazao_m3h": 31.2,
+   "volume_anual_m3": 272563.0
+  },
+  {
+   "ano_validade": "2041",
+   "fonte": "superficial",
+   "n": 4,
+   "vazao_m3h": 167.9,
+   "volume_anual_m3": 1406976.0
+  },
+  {
+   "ano_validade": "2042",
+   "fonte": "superficial",
+   "n": 2,
+   "vazao_m3h": 41.2,
+   "volume_anual_m3": 359836.0
+  },
+  {
+   "ano_validade": "2043",
+   "fonte": "superficial",
+   "n": 3,
+   "vazao_m3h": 120.0,
+   "volume_anual_m3": 1030848.0
+  },
+  {
+   "ano_validade": "2044",
+   "fonte": "superficial",
+   "n": 2,
+   "vazao_m3h": 12.9,
+   "volume_anual_m3": 112694.0
+  },
+  {
+   "ano_validade": "2046",
+   "fonte": "superficial",
+   "n": 2,
+   "vazao_m3h": 7.5,
+   "volume_anual_m3": 10452.0
+  },
+  {
+   "ano_validade": null,
+   "fonte": "subterranea",
+   "n": 43,
+   "vazao_m3h": 125.8,
+   "volume_anual_m3": 229726.0
+  }
+ ],
+ "maiores_usuarios_pj": [
+  {
+   "cnpj": "08.070.508/0003-30",
+   "usuario": "Fazenda Pau D´Álho",
+   "n": 25,
+   "vazao_m3h": 23310.6,
+   "volume_anual_m3": 185638370.0,
+   "dist_km": 24.7
+  },
+  {
+   "cnpj": "07.614.088/0004-23",
+   "usuario": "Santa Cruz Geração De Energia S A",
+   "n": 1,
+   "vazao_m3h": 32370.0,
+   "volume_anual_m3": 116532000.0,
+   "dist_km": 49.3
+  },
+  {
+   "cnpj": "53.943.098/0001-87",
+   "usuario": "Bracell Sp Celulose Ltda",
+   "n": 125,
+   "vazao_m3h": 12771.3,
+   "volume_anual_m3": 97018610.0,
+   "dist_km": 0.3
+  },
+  {
+   "cnpj": "50.823.582/0001-84",
+   "usuario": "Agropecuaria Palmeira Da Serra Ltda - Epp",
+   "n": 2,
+   "vazao_m3h": 39568.0,
+   "volume_anual_m3": 71244432.0,
+   "dist_km": 30.5
+  },
+  {
+   "cnpj": "33.010.786/0122-74",
+   "usuario": "Citrosuco S.A. Agroindustria",
+   "n": 4,
+   "vazao_m3h": 4400.0,
+   "volume_anual_m3": 31856000.0,
+   "dist_km": 25.3
+  },
+  {
+   "cnpj": "61.649.810/0083-04",
+   "usuario": "Fazenda SãO Luis",
+   "n": 16,
+   "vazao_m3h": 4126.0,
+   "volume_anual_m3": 29024640.0,
+   "dist_km": 47.4
+  },
+  {
+   "cnpj": "08.070.508/0072-61",
+   "usuario": "Raizen Energia S.A.",
+   "n": 4,
+   "vazao_m3h": 3834.2,
+   "volume_anual_m3": 22561800.0,
+   "dist_km": 46.6
+  },
+  {
+   "cnpj": "43.776.517/0002-60",
+   "usuario": "Captação Superficial 02 - Mandacaru - Botucatu/Sede",
+   "n": 7,
+   "vazao_m3h": 2331.4,
+   "volume_anual_m3": 19839937.0,
+   "dist_km": 50.0
+  },
+  {
+   "cnpj": "46.139.952/0001-91",
+   "usuario": "Chácaras Cardoso",
+   "n": 7,
+   "vazao_m3h": 2300.0,
+   "volume_anual_m3": 17887400.0,
+   "dist_km": 33.0
+  },
+  {
+   "cnpj": "08.165.841/0008-37",
+   "usuario": "Fazenda Figueira.",
+   "n": 4,
+   "vazao_m3h": 2796.9,
+   "volume_anual_m3": 17127368.0,
+   "dist_km": 27.5
+  },
+  {
+   "cnpj": "51.422.988/0021-61",
+   "usuario": "Açucareira Zillo Lorenzetti S.A.",
+   "n": 3,
+   "vazao_m3h": 1740.8,
+   "volume_anual_m3": 15238229.0,
+   "dist_km": 6.3
+  },
+  {
+   "cnpj": "51.422.921/0012-36",
+   "usuario": "Usina Barra Grande De Lencois S.A.",
+   "n": 4,
+   "vazao_m3h": 1344.0,
+   "volume_anual_m3": 11741184.0,
+   "dist_km": 11.2
+  },
+  {
+   "cnpj": "55.734.909/0001-65",
+   "usuario": "Porto De Areia Irmaos Aguiar Ltda - Me",
+   "n": 3,
+   "vazao_m3h": 5397.8,
+   "volume_anual_m3": 11400196.0,
+   "dist_km": 34.1
+  },
+  {
+   "cnpj": "01.468.492/0001-07",
+   "usuario": "Aguas De Mandaguahy S.A.",
+   "n": 2,
+   "vazao_m3h": 1188.0,
+   "volume_anual_m3": 10321344.0,
+   "dist_km": 43.9
+  },
+  {
+   "cnpj": "60.855.574/0003-35",
+   "usuario": "Fazenda São José (Usj)",
+   "n": 2,
+   "vazao_m3h": 1265.8,
+   "volume_anual_m3": 10131523.0,
+   "dist_km": 6.4
+  },
+  {
+   "cnpj": "05.992.413/0001-13",
+   "usuario": "Fazenda Olhos D'Água-Superficial-1",
+   "n": 1,
+   "vazao_m3h": 2200.0,
+   "volume_anual_m3": 9504000.0,
+   "dist_km": 40.9
+  },
+  {
+   "cnpj": "51.426.849/0001-62",
+   "usuario": "Poço Villacittá",
+   "n": 6,
+   "vazao_m3h": 1062.5,
+   "volume_anual_m3": 8667756.0,
+   "dist_km": 4.1
+  },
+  {
+   "cnpj": "20.918.034/0001-77",
+   "usuario": "Aguas De Jahu S/A",
+   "n": 3,
+   "vazao_m3h": 1013.8,
+   "volume_anual_m3": 8599622.0,
+   "dist_km": 37.5
+  },
+  {
+   "cnpj": "33.010.786/0035-26",
+   "usuario": "Fazenda Rio Pardo",
+   "n": 43,
+   "vazao_m3h": 2181.0,
+   "volume_anual_m3": 8536880.0,
+   "dist_km": 33.9
+  },
+  {
+   "cnpj": "33.010.786/0121-93",
+   "usuario": "Fazenda Água Sumida",
+   "n": 2,
+   "vazao_m3h": 2348.7,
+   "volume_anual_m3": 8408382.0,
+   "dist_km": 51.7
+  },
+  {
+   "cnpj": "60.855.574/0004-16",
+   "usuario": "Aã§Ucareira Quatã¡ S A   Ubg",
+   "n": 5,
+   "vazao_m3h": 937.0,
+   "volume_anual_m3": 8208120.0,
+   "dist_km": 11.2
+  },
+  {
+   "cnpj": "43.776.517/0174-06",
+   "usuario": "Cia Saneamento Basico Estado Sao Paulo",
+   "n": 5,
+   "vazao_m3h": 880.2,
+   "volume_anual_m3": 7689864.0,
+   "dist_km": 49.2
+  },
+  {
+   "cnpj": "02.357.206/0001-07",
+   "usuario": "Duke Energy International Brasil Ltda.",
+   "n": 1,
+   "vazao_m3h": 818.0,
+   "volume_anual_m3": 7146048.0,
+   "dist_km": 19.6
+  },
+  {
+   "cnpj": "08.165.841/0001-60",
+   "usuario": "Agropecuária Figueira",
+   "n": 6,
+   "vazao_m3h": 1953.3,
+   "volume_anual_m3": 6784400.0,
+   "dist_km": 67.1
+  },
+  {
+   "cnpj": "43.776.517/0426-99",
+   "usuario": "Ca3 - Captação Superficial Don Vicente- São Manuel/Sede",
+   "n": 7,
+   "vazao_m3h": 747.2,
+   "volume_anual_m3": 5980629.0,
+   "dist_km": 29.1
+  },
+  {
+   "cnpj": "35.079.996/0001-57",
+   "usuario": "Fazenda Remanso",
+   "n": 4,
+   "vazao_m3h": 669.0,
+   "volume_anual_m3": 5780160.0,
+   "dist_km": 48.7
+  },
+  {
+   "cnpj": "46.344.354/0004-05",
+   "usuario": "Ajinomoto Do Brasil Indústria E Comércio De Alimentos Ltda.",
+   "n": 2,
+   "vazao_m3h": 800.0,
+   "volume_anual_m3": 5760000.0,
+   "dist_km": 22.5
+  },
+  {
+   "cnpj": "08.088.099/0001-37",
+   "usuario": "Júlio Márcio Pereira De Oliveira E Outros",
+   "n": 6,
+   "vazao_m3h": 767.5,
+   "volume_anual_m3": 5650800.0,
+   "dist_km": 20.9
+  },
+  {
+   "cnpj": "49.010.408/0002-14",
+   "usuario": "Fazenda Nossa Senhora Menina",
+   "n": 3,
+   "vazao_m3h": 700.0,
+   "volume_anual_m3": 5428800.0,
+   "dist_km": 45.0
+  },
+  {
+   "cnpj": "28.709.416/0001-00",
+   "usuario": "Fazenda Santa Gertrudes Ii",
+   "n": 3,
+   "vazao_m3h": 705.0,
+   "volume_anual_m3": 5329800.0,
+   "dist_km": 62.1
+  },
+  {
+   "cnpj": "08.070.508/0157-95",
+   "usuario": "Raizen Santa Cândida - Posto De Combustíveis",
+   "n": 6,
+   "vazao_m3h": 605.0,
+   "volume_anual_m3": 5263320.0,
+   "dist_km": 49.0
+  },
+  {
+   "cnpj": "07.526.557/0052-50",
+   "usuario": "Ambev S/A - Cervejaria Agudos",
+   "n": 2,
+   "vazao_m3h": 720.0,
+   "volume_anual_m3": 5184000.0,
+   "dist_km": 12.2
+  },
+  {
+   "cnpj": "07.861.587/0001-72",
+   "usuario": "Pb Produção De Energia Elétrica Eireli",
+   "n": 1,
+   "vazao_m3h": 588.0,
+   "volume_anual_m3": 5080320.0,
+   "dist_km": 55.4
+  },
+  {
+   "cnpj": "07.914.230/0003-77",
+   "usuario": "Tonon Bioenergia S.A.",
+   "n": 4,
+   "vazao_m3h": 600.0,
+   "volume_anual_m3": 4761120.0,
+   "dist_km": 57.3
+  },
+  {
+   "cnpj": "27.171.295/0001-15",
+   "usuario": "Termeletrica Lençois Paulista Ltda. - Poço Caldeira",
+   "n": 4,
+   "vazao_m3h": 700.0,
+   "volume_anual_m3": 4495000.0,
+   "dist_km": 8.0
+  },
+  {
+   "cnpj": "60.329.174/0001-24",
+   "usuario": "Usina Açucareira São Manoel S/A.",
+   "n": 5,
+   "vazao_m3h": 528.6,
+   "volume_anual_m3": 4441633.0,
+   "dist_km": 28.2
+  },
+  {
+   "cnpj": "08.070.508/0095-58",
+   "usuario": "Fazenda São José",
+   "n": 12,
+   "vazao_m3h": 1570.5,
+   "volume_anual_m3": 4371570.0,
+   "dist_km": 22.7
+  },
+  {
+   "cnpj": "00.831.373/0056-88",
+   "usuario": "Fazenda Maria Sophia",
+   "n": 3,
+   "vazao_m3h": 500.0,
+   "volume_anual_m3": 4320000.0,
+   "dist_km": 35.3
+  },
+  {
+   "cnpj": "33.739.303/0001-80",
+   "usuario": "Fazenda ÃGua Da Cachoeira",
+   "n": 2,
+   "vazao_m3h": 550.0,
+   "volume_anual_m3": 3960000.0,
+   "dist_km": 51.7
+  },
+  {
+   "cnpj": "09.285.874/0001-07",
+   "usuario": "Abs Bebidas E Alimentos Ltda.",
+   "n": 1,
+   "vazao_m3h": 424.0,
+   "volume_anual_m3": 3704064.0,
+   "dist_km": 57.4
+  }
+ ],
+ "por_raio": [
+  {
+   "raio_km": 1,
+   "n": 4,
+   "vazao_m3h": 655.0,
+   "volume_anual_m3": 4716000
+  },
+  {
+   "raio_km": 5,
+   "n": 24,
+   "vazao_m3h": 2684.9,
+   "volume_anual_m3": 19905548
+  },
+  {
+   "raio_km": 10,
+   "n": 59,
+   "vazao_m3h": 7138.0,
+   "volume_anual_m3": 53461049
+  },
+  {
+   "raio_km": 25,
+   "n": 220,
+   "vazao_m3h": 28816.4,
+   "volume_anual_m3": 210561286
+  },
+  {
+   "raio_km": 50,
+   "n": 1095,
+   "vazao_m3h": 196017.7,
+   "volume_anual_m3": 953088477
+  }
+ ]
+}

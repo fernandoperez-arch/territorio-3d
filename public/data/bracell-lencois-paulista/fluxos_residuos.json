@@ -1,0 +1,379 @@
+{
+ "gerado_em": "2026-12-23",
+ "fluxos": [
+  {
+   "origem": "Bauru",
+   "codigo_ibge": "3506003",
+   "ano_destino": 2025,
+   "iqr": 8.91,
+   "enquadramento": "adequado",
+   "destino": "Piratininga",
+   "unidade_destino": "Aterro Sanitário Estre Spi Ambiental S/A",
+   "de": [
+    -49.15503,
+    -22.2393
+   ],
+   "para": [
+    -49.1339,
+    -22.4142
+   ],
+   "t_ano": 137413.4,
+   "ano_t": 2023,
+   "km_reta": 19.5,
+   "nota": null
+  },
+  {
+   "origem": "Jaú",
+   "codigo_ibge": "3525300",
+   "ano_destino": 2025,
+   "iqr": 8.91,
+   "enquadramento": "adequado",
+   "destino": "Piratininga",
+   "unidade_destino": "Aterro Sanitário Estre Spi Ambiental S/A",
+   "de": [
+    -48.55997,
+    -22.30245
+   ],
+   "para": [
+    -49.1339,
+    -22.4142
+   ],
+   "t_ano": 76000,
+   "ano_t": 2023,
+   "km_reta": 60.4,
+   "nota": null
+  },
+  {
+   "origem": "Bariri",
+   "codigo_ibge": "3505203",
+   "ano_destino": 2025,
+   "iqr": 8.91,
+   "enquadramento": "adequado",
+   "destino": "Piratininga",
+   "unidade_destino": "Aterro Sanitário Estre Spi Ambiental S/A",
+   "de": [
+    -48.73397,
+    -22.0615
+   ],
+   "para": [
+    -49.1339,
+    -22.4142
+   ],
+   "t_ano": 10800,
+   "ano_t": 2023,
+   "km_reta": 56.8,
+   "nota": "Em 2023 o município declarou ao SINISA outro destino (Catanduva/SP); a tonelagem é a de 2023 e o destino, o da CETESB em 2025."
+  },
+  {
+   "origem": "Bocaina",
+   "codigo_ibge": "3506805",
+   "ano_destino": 2025,
+   "iqr": 8.91,
+   "enquadramento": "adequado",
+   "destino": "Piratininga",
+   "unidade_destino": "Aterro Sanitário Estre Spi Ambiental S/A",
+   "de": [
+    -48.52013,
+    -22.0927
+   ],
+   "para": [
+    -49.1339,
+    -22.4142
+   ],
+   "t_ano": 7200,
+   "ano_t": 2023,
+   "km_reta": 72.6,
+   "nota": null
+  },
+  {
+   "origem": "Itatinga",
+   "codigo_ibge": "3523503",
+   "ano_destino": 2025,
+   "iqr": 8.2,
+   "enquadramento": "adequado",
+   "destino": "Botucatu",
+   "unidade_destino": "Aterro Sanitário De Botucatu",
+   "de": [
+    -48.59861,
+    -23.14275
+   ],
+   "para": [
+    -48.49789,
+    -22.94901
+   ],
+   "t_ano": 4505,
+   "ano_t": 2023,
+   "km_reta": 23.8,
+   "nota": null
+  },
+  {
+   "origem": "Águas de Santa Bárbara",
+   "codigo_ibge": "3500550",
+   "ano_destino": 2025,
+   "iqr": 8.91,
+   "enquadramento": "adequado",
+   "destino": "Piratininga",
+   "unidade_destino": "Aterro Sanitário Estre Spi Ambiental S/A",
+   "de": [
+    -49.28647,
+    -22.8803
+   ],
+   "para": [
+    -49.1339,
+    -22.4142
+   ],
+   "t_ano": 1697.6,
+   "ano_t": 2023,
+   "km_reta": 53.9,
+   "nota": null
+  },
+  {
+   "origem": "Boracéia",
+   "codigo_ibge": "3507308",
+   "ano_destino": 2025,
+   "iqr": 8.91,
+   "enquadramento": "adequado",
+   "destino": "Piratininga",
+   "unidade_destino": "Aterro Sanitário Estre Spi Ambiental S/A",
+   "de": [
+    -48.79228,
+    -22.1679
+   ],
+   "para": [
+    -49.1339,
+    -22.4142
+   ],
+   "t_ano": 1362.7,
+   "ano_t": 2023,
+   "km_reta": 44.5,
+   "nota": null
+  },
+  {
+   "origem": "Cabrália Paulista",
+   "codigo_ibge": "3508306",
+   "ano_destino": 2025,
+   "iqr": 8.91,
+   "enquadramento": "adequado",
+   "destino": "Piratininga",
+   "unidade_destino": "Aterro Sanitário Estre Spi Ambiental S/A",
+   "de": [
+    -49.35621,
+    -22.4824
+   ],
+   "para": [
+    -49.1339,
+    -22.4142
+   ],
+   "t_ano": 974.4,
+   "ano_t": 2023,
+   "km_reta": 24.1,
+   "nota": null
+  },
+  {
+   "origem": "Paulistânia",
+   "codigo_ibge": "3536570",
+   "ano_destino": 2025,
+   "iqr": 8.91,
+   "enquadramento": "adequado",
+   "destino": "Piratininga",
+   "unidade_destino": "Aterro Sanitário Estre Spi Ambiental S/A",
+   "de": [
+    -49.31078,
+    -22.569
+   ],
+   "para": [
+    -49.1339,
+    -22.4142
+   ],
+   "t_ano": 948.9,
+   "ano_t": 2023,
+   "km_reta": 25.0,
+   "nota": "Em 2023 o município declarou ao SINISA outro destino (Paulistânia/SP); a tonelagem é a de 2023 e o destino, o da CETESB em 2025."
+  },
+  {
+   "origem": "Iaras",
+   "codigo_ibge": "3519253",
+   "ano_destino": 2025,
+   "iqr": 8.91,
+   "enquadramento": "adequado",
+   "destino": "Piratininga",
+   "unidade_destino": "Aterro Sanitário Estre Spi Ambiental S/A",
+   "de": [
+    -49.10228,
+    -22.8137
+   ],
+   "para": [
+    -49.1339,
+    -22.4142
+   ],
+   "t_ano": 900,
+   "ano_t": 2023,
+   "km_reta": 44.4,
+   "nota": null
+  }
+ ],
+ "disposicao_local": [
+  {
+   "origem": "Macatuba",
+   "codigo_ibge": "3528007",
+   "ano_destino": 2025,
+   "iqr": 7.9,
+   "enquadramento": "adequado",
+   "t_ano": 3088.8,
+   "tipo_unidade": "Aterro sanitário"
+  },
+  {
+   "origem": "Lençóis Paulista",
+   "codigo_ibge": "3526803",
+   "ano_destino": 2025,
+   "iqr": 7.6,
+   "enquadramento": "adequado",
+   "t_ano": 16460,
+   "tipo_unidade": "Aterro sanitário"
+  },
+  {
+   "origem": "Pederneiras",
+   "codigo_ibge": "3536703",
+   "ano_destino": 2025,
+   "iqr": 7.5,
+   "enquadramento": "adequado",
+   "t_ano": 7700,
+   "tipo_unidade": "Aterro sanitário"
+  },
+  {
+   "origem": "Agudos",
+   "codigo_ibge": "3500709",
+   "ano_destino": 2025,
+   "iqr": 7.2,
+   "enquadramento": "adequado",
+   "t_ano": 29000,
+   "tipo_unidade": "Aterro sanitário"
+  },
+  {
+   "origem": "Borebi",
+   "codigo_ibge": "3507456",
+   "ano_destino": 2025,
+   "iqr": 9.7,
+   "enquadramento": "adequado",
+   "t_ano": 150,
+   "tipo_unidade": "Aterro sanitário"
+  },
+  {
+   "origem": "Areiópolis",
+   "codigo_ibge": "3503604",
+   "ano_destino": 2025,
+   "iqr": 8.2,
+   "enquadramento": "adequado",
+   "t_ano": 5638,
+   "tipo_unidade": "Aterro sanitário"
+  },
+  {
+   "origem": "Igaraçu do Tietê",
+   "codigo_ibge": "3520004",
+   "ano_destino": 2025,
+   "iqr": 3.4,
+   "enquadramento": "inadequado",
+   "t_ano": 24860,
+   "tipo_unidade": "Lixão ou vazadouro"
+  },
+  {
+   "origem": "São Manuel",
+   "codigo_ibge": "3550100",
+   "ano_destino": 2025,
+   "iqr": 8,
+   "enquadramento": "adequado",
+   "t_ano": 16800,
+   "tipo_unidade": "Aterro sanitário"
+  },
+  {
+   "origem": "Barra Bonita",
+   "codigo_ibge": "3505302",
+   "ano_destino": 2025,
+   "iqr": 9.1,
+   "enquadramento": "adequado",
+   "t_ano": 7200,
+   "tipo_unidade": "Aterro sanitário"
+  },
+  {
+   "origem": "Pratânia",
+   "codigo_ibge": "3541059",
+   "ano_destino": 2025,
+   "iqr": 9,
+   "enquadramento": "adequado",
+   "t_ano": 1450,
+   "tipo_unidade": "Aterro sanitário"
+  },
+  {
+   "origem": "Itapuí",
+   "codigo_ibge": "3522901",
+   "ano_destino": 2025,
+   "iqr": 6.2,
+   "enquadramento": "inadequado",
+   "t_ano": 6732,
+   "tipo_unidade": "Aterro sanitário"
+  },
+  {
+   "origem": "Piratininga",
+   "codigo_ibge": "3539400",
+   "ano_destino": 2025,
+   "iqr": 8.91,
+   "enquadramento": "adequado",
+   "t_ano": 3569.3,
+   "tipo_unidade": "Aterro sanitário"
+  },
+  {
+   "origem": "Mineiros do Tietê",
+   "codigo_ibge": "3529807",
+   "ano_destino": 2025,
+   "iqr": 7.4,
+   "enquadramento": "adequado",
+   "t_ano": 4015,
+   "tipo_unidade": "Aterro sanitário"
+  },
+  {
+   "origem": "Avaré",
+   "codigo_ibge": "3504503",
+   "ano_destino": 2025,
+   "iqr": 9.3,
+   "enquadramento": "adequado",
+   "t_ano": 28926.9,
+   "tipo_unidade": "Aterro sanitário"
+  },
+  {
+   "origem": "Botucatu",
+   "codigo_ibge": "3507506",
+   "ano_destino": 2025,
+   "iqr": 8.2,
+   "enquadramento": "adequado",
+   "t_ano": 41445.8,
+   "tipo_unidade": "Aterro sanitário"
+  },
+  {
+   "origem": "Dois Córregos",
+   "codigo_ibge": "3514106",
+   "ano_destino": 2025,
+   "iqr": 8.2,
+   "enquadramento": "adequado",
+   "t_ano": 4500,
+   "tipo_unidade": "Aterro sanitário"
+  },
+  {
+   "origem": "Arealva",
+   "codigo_ibge": "3503406",
+   "ano_destino": 2025,
+   "iqr": 7.9,
+   "enquadramento": "adequado",
+   "t_ano": 1570,
+   "tipo_unidade": "Aterro controlado"
+  },
+  {
+   "origem": "Cerqueira César",
+   "codigo_ibge": "3511409",
+   "ano_destino": 2025,
+   "iqr": 6.1,
+   "enquadramento": "inadequado",
+   "t_ano": 900,
+   "tipo_unidade": "Lixão ou vazadouro"
+  }
+ ]
+}

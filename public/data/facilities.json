@@ -1,0 +1,22 @@
+[
+ {
+  "id": "bracell-lencois-paulista",
+  "empresa": "Bracell",
+  "unidade": "Bracell São Paulo — fábrica de celulose e papel tissue",
+  "tipo": "Indústria de celulose e papel",
+  "setor_cnae": "17.10-9 Fabricação de celulose e outras pastas para a fabricação de papel",
+  "municipio": "Lençóis Paulista",
+  "uf": "SP",
+  "codigo_ibge": "3526803",
+  "lat": -22.541913,
+  "lon": -48.810503,
+  "fonte_localizacao": "OpenStreetMap, way 757666954 (landuse=industrial, name=Bracell), centroide do polígono",
+  "raios_km": [
+   1,
+   5,
+   10,
+   25,
+   50
+  ]
+ }
+]

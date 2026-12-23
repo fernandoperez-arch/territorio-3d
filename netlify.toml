@@ -1,0 +1,3 @@
+[build]
+  command = "rsync -a node_modules/cesium/Build/Cesium/ public/cesium/ && npm run build"
+  publish = "out"

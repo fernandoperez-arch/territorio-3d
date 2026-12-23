@@ -1,0 +1,20 @@
+{
+ "terreno": {
+  "url": "terreno/tileset.json",
+  "altura_solo_m": 623.0,
+  "fonte": "Terrain Tiles (Mapzen/AWS) — SRTM, NASA/USGS"
+ },
+ "modelos": [
+  {
+   "id": "sitio",
+   "titulo": "Modelo do sítio (pegadas de satélite)",
+   "tipo": "modelo",
+   "url": "sitio/tileset.json",
+   "fonte": "Microsoft Global ML Building Footprints e OpenStreetMap",
+   "gerado_em": "2026-12-23",
+   "n_edificacoes": 292,
+   "n_alturas_medidas": 0,
+   "limitacoes": "Alturas ESTIMADAS por tipologia, exceto onde a ficha disser que foram medidas. Uso ilustrativo."
+  }
+ ]
+}

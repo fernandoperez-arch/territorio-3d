@@ -1,0 +1,24 @@
+/* só o código: por padrão o Tailwind varreria também data/, dados_secundarios_tese/ e pipeline/ (milhares de arquivos) */
+@import "tailwindcss" source(none);
+@source "../app";
+@source "../components";
+@source "../lib";
+
+@theme inline {
+  --font-sans: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #05080f;
+  --color-panel: #0b1220;
+  --color-line: rgba(255, 255, 255, 0.09);
+  --color-accent: #34d399;
+}
+
+html, body { background: #05080f; color: #e5e7eb; font-family: var(--font-figtree), ui-sans-serif, system-ui, sans-serif; }
+.cesium-viewer, .cesium-widget, .cesium-widget canvas { width: 100%; height: 100%; font-family: inherit; }
+.glass { background: rgba(9, 14, 26, 0.82); backdrop-filter: blur(16px) saturate(140%); border: 1px solid rgba(255, 255, 255, 0.09); box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45); }
+.scroll::-webkit-scrollbar { width: 8px; height: 8px; }
+.scroll::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.14); border-radius: 8px; }
+.scroll::-webkit-scrollbar-track { background: transparent; }
+input[type="range"] { accent-color: #34d399; }
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise 0.25s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .rise { animation: none; } }

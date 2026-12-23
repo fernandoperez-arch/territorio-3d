@@ -1,0 +1,760 @@
+{
+ "gerado_em": "2026-11-10",
+ "unidade": "bracell-lencois-paulista",
+ "metodo": {
+  "norma": "ISO 14091:2021 — Adaptação às mudanças climáticas: diretrizes para avaliação de vulnerabilidade, impactos e risco",
+  "sistema_em_risco": "O território compartilhado: componentes ambientais e sociais nos municípios do raio de análise. A unidade industrial é elemento exposto e fonte de pressão.",
+  "passos": [
+   {
+    "clausula": "5",
+    "nome": "Preparar",
+    "feito": "Contexto, objetivo, escopo (raios e bacia), horizonte 2026–2046 e reunião das informações disponíveis."
+   },
+   {
+    "clausula": "6.1",
+    "nome": "Cadeias de impacto",
+    "feito": "Uma cadeia por componente, com perigo, exposição, sensibilidade e capacidade adaptativa."
+   },
+   {
+    "clausula": "6.2–6.4",
+    "nome": "Indicadores e agregação",
+    "feito": "Indicadores de fontes oficiais; nível de atenção por regra explícita, sem índice composto."
+   },
+   {
+    "clausula": "6.5",
+    "nome": "Capacidade adaptativa",
+    "feito": "Instituições, instrumentos e monitoramento existentes; parte fica como lacuna."
+   },
+   {
+    "clausula": "6.6–6.8",
+    "nome": "Interpretar e revisar",
+    "feito": "Pontos de atenção e lacunas; revisão independente e participação ainda não realizadas."
+   },
+   {
+    "clausula": "7",
+    "nome": "Comunicar",
+    "feito": "Este painel e a pasta de dados; base para o planejamento de adaptação."
+   }
+  ],
+  "nao_feito": "A norma pede abordagem participativa e revisão independente (5.9 e 6.8): esta análise é de gabinete, com dados secundários, e os níveis são juízos explícitos a validar."
+ },
+ "cadeias": [
+  {
+   "id": "agua_superficial",
+   "titulo": "Água superficial",
+   "cor": "#38bdf8",
+   "nivel": "crítico",
+   "regra": "Crítico quando a vazão outorgada da sub-bacia supera 100 % da Q95; alto acima de 50 %; médio acima de 30 %.",
+   "sintese": "A sub-bacia Rio Tietê/ Rio Lençóis tem 145,6 % da Q95 outorgada. O componente já opera além da vazão de referência antes de qualquer novo empreendimento.",
+   "perigo": [
+    {
+     "texto": "Risco de estresse hídrico (AdaptaBrasil), índice de 0 a 1",
+     "valor": "0,57 em 2020; 0,67–0,74 nos cenários de 2030 e 2050",
+     "fonte": "MCTI — AdaptaBrasil"
+    },
+    {
+     "texto": "Demanda sobre a microbacia do sítio (ANA)",
+     "valor": "202 % da Q95 em 2020; 235 % em 2040; 224 % em 2040 com mudança do clima",
+     "fonte": "ANA — balanço hídrico por microbacia"
+    }
+   ],
+   "exposicao": [
+    {
+     "texto": "Captações vigentes a até 10 km",
+     "valor": "59 pontos, 53,5 milhões m³/ano outorgados",
+     "fonte": "ANA — CNARH"
+    },
+    {
+     "texto": "Volume outorgado à unidade",
+     "valor": "97,0 milhões m³/ano; relatou captar 57,3 milhões m³ em 2025",
+     "fonte": "ANA — CNARH; relatório de sustentabilidade da empresa"
+    }
+   ],
+   "sensibilidade": [
+    {
+     "texto": "Vazão outorgada sobre a Q95 da sub-bacia",
+     "valor": "145,6 % (2024)",
+     "fonte": "CRHi/SEMIL-SP"
+    },
+    {
+     "texto": "Qualidade da água (IQA) a até 10 km",
+     "valor": "média 70 em 2025; era 64 em 2014",
+     "fonte": "CETESB"
+    },
+    {
+     "texto": "Enquadramento legal",
+     "valor": "Rio Lençóis a jusante da captação municipal até o Tietê: Classe 3; demais corpos d'água não listados: Classe 2",
+     "fonte": "Decreto estadual 10.755/1977"
+    }
+   ],
+   "capacidade": [
+    {
+     "texto": "Comitê de bacia instalado, com cobrança pelo uso",
+     "valor": "CBH Tietê-Jacaré (UGRHI 13)",
+     "fonte": "Lei estadual 7.663/1991"
+    },
+    {
+     "texto": "No tronco do Tietê, a 16 km, o comprometimento é baixo",
+     "valor": "2,1 % da Q95 em 2020",
+     "fonte": "ANA"
+    },
+    {
+     "texto": "Perdas na distribuição urbana em queda",
+     "valor": "43,5 % em 2006 para 22,4 % em 2022",
+     "fonte": "SNIS"
+    }
+   ],
+   "gatilhos": [
+    {
+     "indicador": "Vazão outorgada ÷ Q95 da sub-bacia",
+     "gatilho": "acima de 100 % (já atingido); alerta a cada novo pedido de outorga acima de 100 m³/h",
+     "limiar": "faixas de criticidade dos Relatórios de Situação de SP (30 % e 50 %)"
+    },
+    {
+     "indicador": "IQA nos pontos a jusante",
+     "gatilho": "classe Regular ou pior (IQA ≤ 51) por dois anos seguidos",
+     "limiar": "classes do IQA da CETESB; padrões da classe de enquadramento (CONAMA 357/2005)"
+    },
+    {
+     "indicador": "Estiagem",
+     "gatilho": "declaração de escassez hídrica pelo órgão gestor ou vazão abaixo da de referência no posto fluviométrico",
+     "limiar": "ato do órgão gestor (SP Águas)"
+    }
+   ],
+   "contingencia": [
+    {
+     "medida": "Regra de alocação negociada: redução escalonada das captações dos grandes usuários em estiagem, com prioridade ao abastecimento público.",
+     "responsavel": "Grandes usuários, no âmbito do CBH Tietê-Jacaré",
+     "base_legal": "Lei 9.433/1997 (usos prioritários); Lei estadual 7.663/1991"
+    },
+    {
+     "medida": "Medição contínua e divulgação das vazões captadas e lançadas pelos maiores usuários.",
+     "responsavel": "Empresas outorgadas; SP Águas",
+     "base_legal": "Condicionante de outorga e de licença de operação"
+    },
+    {
+     "medida": "Reúso e redução de captação específica como meta condicionada à renovação da licença.",
+     "responsavel": "Empresa; CETESB",
+     "base_legal": "Lei estadual 997/1976 e Decreto 8.468/1976"
+    },
+    {
+     "medida": "Reavaliar o efeito total a cada renovação de outorga na sub-bacia, não só o pedido individual.",
+     "responsavel": "SP Águas; CBH-TJ",
+     "base_legal": "Resolução CONAMA 001/1986 (impactos cumulativos e sinérgicos)"
+    }
+   ],
+   "lacunas": [
+    "Q95 oficial por sub-bacia (a usada aqui é implícita).",
+    "Vazões efetivamente captadas pelos demais usuários.",
+    "Carga de efluentes lançada (DBO, DQO, AOX) por fonte."
+   ],
+   "cor_nivel": "#dc2626"
+  },
+  {
+   "id": "agua_subterranea",
+   "titulo": "Água subterrânea",
+   "cor": "#818cf8",
+   "nivel": "alto",
+   "regra": "Alto quando há concentração de poços profundos de grande vazão no mesmo aquífero e área contaminada cadastrada no entorno; crítico se houver rebaixamento medido.",
+   "sintese": "O cadastro registra 6 poços outorgados ao CNPJ da unidade a até 5 km do sítio, somando 8,4 milhões m³/ano, e há 2 área(s) contaminada(s) cadastrada(s) a até 10 km.",
+   "perigo": [
+    {
+     "texto": "Risco de estresse hídrico em alta nos cenários",
+     "valor": "0,57 em 2020; 0,67–0,74",
+     "fonte": "MCTI — AdaptaBrasil"
+    }
+   ],
+   "exposicao": [
+    {
+     "texto": "Aquífero dos poços do sítio, conforme o cadastro",
+     "valor": "Guarani",
+     "fonte": "ANA — CNARH"
+    },
+    {
+     "texto": "Outorgas da unidade a vencer (cadastro)",
+     "valor": "2027, 2029",
+     "fonte": "ANA — CNARH"
+    },
+    {
+     "texto": "Outorgas com validade já expirada no cadastro",
+     "valor": "2023, 2025 — conferir se foram renovadas",
+     "fonte": "ANA — CNARH"
+    }
+   ],
+   "sensibilidade": [
+    {
+     "texto": "Áreas contaminadas a até 10 km",
+     "valor": "Bracell Sp Celulose Ltda (Área em Processo de Monitoramento para Encerramento (AME)); Solvay Indupa Do Brasil S.A (Área Contaminada em Processo de Remediação (ACRe))",
+     "fonte": "CETESB"
+    },
+    {
+     "texto": "Recarga lenta do aquífero confinado",
+     "valor": "não quantificada nesta plataforma",
+     "fonte": null
+    }
+   ],
+   "capacidade": [
+    {
+     "texto": "Restrição legal a novas outorgas no raio de 500 m de áreas contaminadas",
+     "valor": "em vigor",
+     "fonte": "CETESB / SP Águas"
+    },
+    {
+     "texto": "Rede pública de monitoramento de nível",
+     "valor": "não localizada para o entorno",
+     "fonte": null
+    }
+   ],
+   "gatilhos": [
+    {
+     "indicador": "Nível estático nos poços de produção e de observação",
+     "gatilho": "rebaixamento persistente em relação à série do próprio poço (valor a pactuar com o órgão gestor)",
+     "limiar": "a definir; não há limiar legal numérico"
+    },
+    {
+     "indicador": "Qualidade da água subterrânea",
+     "gatilho": "ultrapassagem de valor orientador de intervenção",
+     "limiar": "valores orientadores da CETESB; Resolução CONAMA 396/2008"
+    }
+   ],
+   "contingencia": [
+    {
+     "medida": "Rede compartilhada de poços de observação entre os usuários do mesmo aquífero, com dados públicos.",
+     "responsavel": "Grandes usuários; SP Águas; CBH-TJ",
+     "base_legal": "Lei estadual 7.663/1991"
+    },
+    {
+     "medida": "Substituição temporária de fonte (rio por poço ou o inverso) conforme o gatilho acionado.",
+     "responsavel": "Empresa",
+     "base_legal": "Condicionante de outorga"
+    },
+    {
+     "medida": "Renovações de outorga dos poços analisadas em conjunto, por aquífero.",
+     "responsavel": "SP Águas",
+     "base_legal": "Lei 9.433/1997"
+    }
+   ],
+   "lacunas": [
+    "Níveis e vazões medidos nos poços.",
+    "Reserva explotável oficial do aquífero na UGRHI.",
+    "Separação, no relato da empresa, entre volume de rio e de poços."
+   ],
+   "cor_nivel": "#f97316"
+  },
+  {
+   "id": "qualidade_ar",
+   "titulo": "Qualidade do ar e queimadas",
+   "cor": "#cbd5e1",
+   "nivel": "alto",
+   "regra": "Alto quando a média é de 20 ou mais focos por ano a até 10 km, ou quando não há estação de qualidade do ar a menos de 25 km.",
+   "sintese": "Média de 3 focos de queimada por ano a até 10 km (pico de 6 em 2020); a estação de qualidade do ar mais próxima fica a 37 km.",
+   "perigo": [
+    {
+     "texto": "Focos de queimada a até 10 km, 2015–2025",
+     "valor": "média 3 por ano; máximo 6 em 2020",
+     "fonte": "INPE — Programa Queimadas"
+    },
+    {
+     "texto": "Fontes fixas de combustão no entorno",
+     "valor": "11 termelétricas a até 10 km (bagaço, licor negro, biomassa)",
+     "fonte": "ANEEL"
+    }
+   ],
+   "exposicao": [
+    {
+     "texto": "População do município-sede",
+     "valor": "68.724 habitantes (2026)",
+     "fonte": "IBGE"
+    },
+    {
+     "texto": "Emergências químicas atendidas a até 10 km",
+     "valor": "4 entre 2014 e 2026",
+     "fonte": "CETESB"
+    }
+   ],
+   "sensibilidade": [
+    {
+     "texto": "Tema 'qualidade do ar' ficou fora do corte material da empresa",
+     "valor": "relevante, não material (matriz de 2024)",
+     "fonte": "Relatório de sustentabilidade"
+    },
+    {
+     "texto": "Odor e material particulado: sem série pública local",
+     "valor": "lacuna",
+     "fonte": null
+    }
+   ],
+   "capacidade": [
+    {
+     "texto": "Estação de monitoramento mais próxima",
+     "valor": "Jaú a 37 km",
+     "fonte": "CETESB — QUALAR"
+    },
+    {
+     "texto": "Eliminação gradativa da queima da palha da cana",
+     "valor": "em vigor",
+     "fonte": "Lei estadual 11.241/2002"
+    }
+   ],
+   "gatilhos": [
+    {
+     "indicador": "Focos de queimada a até 10 km",
+     "gatilho": "mais de 5 focos no ano (1,5 vez a média)",
+     "limiar": "estatístico, a pactuar"
+    },
+    {
+     "indicador": "Material particulado e ozônio",
+     "gatilho": "ultrapassagem do padrão diário",
+     "limiar": "Decreto estadual 59.113/2013; Resolução CONAMA 491/2018"
+    },
+    {
+     "indicador": "Reclamações de odor registradas",
+     "gatilho": "mais de um episódio por mês",
+     "limiar": "a pactuar; não há limiar legal numérico para odor"
+    }
+   ],
+   "contingencia": [
+    {
+     "medida": "Plano de auxílio mútuo contra incêndios entre a fábrica, as usinas e os municípios, com brigadas e aceiros coordenados na estiagem.",
+     "responsavel": "Empresas; Defesa Civil; Corpo de Bombeiros",
+     "base_legal": "Lei 12.608/2012 (proteção e defesa civil)"
+    },
+    {
+     "medida": "Instalar estação de qualidade do ar no eixo Lençóis Paulista–Macatuba, com dados públicos.",
+     "responsavel": "CETESB; empresas emissoras",
+     "base_legal": "Condicionante de licença de operação"
+    },
+    {
+     "medida": "Canal único de registro de odor e fumaça, com resposta em prazo definido.",
+     "responsavel": "Empresas; prefeituras",
+     "base_legal": "Lei 12.527/2011 (acesso à informação)"
+    }
+   ],
+   "lacunas": [
+    "Emissões atmosféricas da fábrica (MP, SOx, NOx, TRS) não constam do relato.",
+    "Concentrações medidas no entorno."
+   ],
+   "cor_nivel": "#f97316"
+  },
+  {
+   "id": "biodiversidade",
+   "titulo": "Biodiversidade e uso do solo",
+   "cor": "#4ade80",
+   "nivel": "alto",
+   "regra": "Alto quando a vegetação nativa cobre menos de 10 % do município-sede e a ameaça climática ao bioma cresce nos cenários.",
+   "sintese": "A vegetação nativa de Lençóis Paulista caiu de 18,4 % (1985) para 8,3 % (2025); a silvicultura nos municípios do raio foi de 71,5 mil para 215,5 mil hectares.",
+   "perigo": [
+    {
+     "texto": "Ameaça climática à integridade do bioma (0 a 1)",
+     "valor": "0,26 em 2017; 0,68–0,86 em 2040",
+     "fonte": "MCTI — AdaptaBrasil"
+    },
+    {
+     "texto": "Expansão da silvicultura nos municípios do raio de 50 km",
+     "valor": "71,5 mil ha (1985) para 215,5 mil ha",
+     "fonte": "MapBiomas Coleção 11"
+    }
+   ],
+   "exposicao": [
+    {
+     "texto": "Unidades de conservação a até 25 km",
+     "valor": "3; a mais próxima é Floresta Estadual Pederneiras (20,7 km)",
+     "fonte": "MMA — CNUC"
+    }
+   ],
+   "sensibilidade": [
+    {
+     "texto": "Vegetação nativa remanescente no município-sede",
+     "valor": "8,3 % da área",
+     "fonte": "MapBiomas Coleção 11"
+    },
+    {
+     "texto": "Cana-de-açúcar no município-sede",
+     "valor": "52,9 % da área",
+     "fonte": "MapBiomas Coleção 11"
+    }
+   ],
+   "capacidade": [
+    {
+     "texto": "Áreas de conservação e de alto valor declaradas pela empresa",
+     "valor": "hectares em SP não informados no relato",
+     "fonte": "Relatório de sustentabilidade"
+    }
+   ],
+   "gatilhos": [
+    {
+     "indicador": "Vegetação nativa no município e nas microbacias de captação",
+     "gatilho": "qualquer perda líquida anual",
+     "limiar": "Lei 12.651/2012 (APP e reserva legal, por imóvel); meta territorial a pactuar"
+    },
+    {
+     "indicador": "Conversão de pastagem ou nativa em silvicultura ou cana",
+     "gatilho": "acima da tendência de 10 anos",
+     "limiar": "estatístico, a pactuar"
+    }
+   ],
+   "contingencia": [
+    {
+     "medida": "Restauração de APPs em corredor ao longo do Rio Lençóis e afluentes, com metas compartilhadas entre silvicultura e cana.",
+     "responsavel": "Empresas com base florestal e canavieira; comitê de bacia",
+     "base_legal": "Lei 12.651/2012; cobrança pelo uso da água (Lei estadual 12.183/2005)"
+    },
+    {
+     "medida": "Publicar por município os hectares plantados, conservados e em restauração.",
+     "responsavel": "Empresas",
+     "base_legal": "Relato GRI 304/101"
+    }
+   ],
+   "lacunas": [
+    "Raster de uso do solo em resolução nativa.",
+    "Hectares de eucalipto e de conservação da empresa por município."
+   ],
+   "cor_nivel": "#f97316"
+  },
+  {
+   "id": "comunidades",
+   "titulo": "Comunidades, habitação e serviços públicos",
+   "cor": "#f472b6",
+   "nivel": "alto",
+   "regra": "Alto quando o pico de trabalhadores de uma obra equivale a 10 % ou mais da população do município-sede.",
+   "sintese": "O pico da última grande obra variou de 5.000 trabalhadores (previsto no RIMA) a 14.766 (imprensa): entre 7 % e 21 % da população de Lençóis Paulista.",
+   "perigo": [
+    {
+     "texto": "Novas obras licenciadas, em análise ou anunciadas no entorno",
+     "valor": "40 registros",
+     "fonte": "CETESB, ANEEL, ARTESP e outros"
+    },
+    {
+     "texto": "Pico de mão de obra da última grande obra",
+     "valor": "5.000 previstos; 14.766 relatados (fontes divergentes)",
+     "fonte": "RIMA; imprensa — ver registro"
+    }
+   ],
+   "exposicao": [
+    {
+     "texto": "População do município-sede",
+     "valor": "68.724 (2026)",
+     "fonte": "IBGE"
+    },
+    {
+     "texto": "Moradores a até 5 km e a até 10 km da fábrica",
+     "valor": "13.735 e 75.323 pessoas (Censo 2022, por setor censitário)",
+     "fonte": "IBGE — Censo 2022"
+    },
+    {
+     "texto": "Em setores de vulnerabilidade alta ou muito alta a até 10 km",
+     "valor": "6.493 pessoas; a até 5 km, 855",
+     "fonte": "SEADE — IPVS 2022"
+    },
+    {
+     "texto": "Alojamento disperso em municípios vizinhos na última obra",
+     "valor": "Abril/2021 (empresa): cerca de 7 mil trabalhadores alojados em Lençóis Paulista e outras dez cidades vizinhas (não nominadas), dos quais 2.800 em Lençóis Paulista, distribuídos em 407 alojamentos; ocupação limitada a 70% da capacidade; três tipos de alojamento (positivos, suspeitos, demais). Em setembro/2021 havia operários alojados em Lençóis Paulista e Bauru (MPT). Casas extras alugadas em Lençóis e outros municípios para quarentena (empresa, junho/2020).",
+     "fonte": "empresa / imprensa"
+    }
+   ],
+   "sensibilidade": [
+    {
+     "texto": "Emprego na construção no município-sede",
+     "valor": "856 ocupados em 2018; 5.957 em 2020; 1.379 em 2022",
+     "fonte": "IBGE — CEMPRE"
+    },
+    {
+     "texto": "Leitos SUS por mil habitantes",
+     "valor": "0,92 em 2018; 0,64 em 2026",
+     "fonte": "DATASUS — CNES"
+    },
+    {
+     "texto": "Arrecadação de ITBI, em valores reais (indicador de aquecimento imobiliário)",
+     "valor": "3,9 milhões/ano em 2014–2018; 7,1 em 2019–2021; 7,3 em 2022–2025",
+     "fonte": "Tesouro Nacional — Siconfi"
+    },
+    {
+     "texto": "Domicílios alugados e vagos",
+     "valor": "alugados 18,7 % (2010) para 24,3 % (2022); vagos 6,0 % para 10,4 %",
+     "fonte": "IBGE — Censos"
+    },
+    {
+     "texto": "Atendimento em creche (matrículas sobre a população de 0 a 3 anos)",
+     "valor": "40,1 % (2010) para 59,5 % (2022)",
+     "fonte": "INEP; IBGE"
+    },
+    {
+     "texto": "Terra indígena mais próxima",
+     "valor": "61,6 km (Terena,Guarani Kaiowá)",
+     "fonte": "FUNAI"
+    }
+   ],
+   "capacidade": [
+    {
+     "texto": "Pessoal ocupado formal no município",
+     "valor": "22.319 em 2019 para 38.329 em 2024",
+     "fonte": "IBGE — CEMPRE"
+    },
+    {
+     "texto": "Canais de engajamento da empresa",
+     "valor": "existentes (ver relato)",
+     "fonte": "Relatório de sustentabilidade"
+    }
+   ],
+   "gatilhos": [
+    {
+     "indicador": "Pico de mão de obra previsto no pedido de licença",
+     "gatilho": "acima de 5 % da população do município-sede, somado a outras obras no mesmo período",
+     "limiar": "a pactuar; não há limiar legal"
+    },
+    {
+     "indicador": "Ocupação de leitos, vagas em creche e preço de aluguel",
+     "gatilho": "variação acima da tendência nos 12 meses seguintes ao início da obra",
+     "limiar": "linha de base municipal"
+    },
+    {
+     "indicador": "Desmobilização",
+     "gatilho": "desligamentos acima de 500 trabalhadores em 90 dias",
+     "limiar": "a pactuar"
+    }
+   ],
+   "contingencia": [
+    {
+     "medida": "Plano de afluxo de mão de obra por obra: alojamento planejado, contratação local com meta, reforço temporário de saúde e creche custeado pelo empreendedor.",
+     "responsavel": "Empreendedor; prefeituras; CETESB",
+     "base_legal": "Condicionante de licença de instalação; Lei 10.257/2001 (impacto de vizinhança)"
+    },
+    {
+     "medida": "Plano de desmobilização com garantia de verbas rescisórias das contratadas e recolocação.",
+     "responsavel": "Empreendedor; contratadas; Ministério Público do Trabalho",
+     "base_legal": "Legislação trabalhista; termo de compromisso"
+    },
+    {
+     "medida": "Painel público mensal durante a obra: trabalhadores alojados por município, atendimentos de saúde, ocorrências.",
+     "responsavel": "Empreendedor; prefeituras",
+     "base_legal": "Lei 12.527/2011"
+    }
+   ],
+   "lacunas": [
+    "Preço de aluguel durante as obras (não há série pública; o ITBI é só um indicador indireto e Bauru também subiu no período).",
+    "Fila de creche (não é pública).",
+    "Percentual de mão de obra local.",
+    "Renda por setor censitário de 2022 (o IBGE ainda não publicou; a disponível é de 2010).",
+    "Consulta à Terra Indígena Araribá: sem protocolo, segundo o relato de 2023."
+   ],
+   "cor_nivel": "#f97316"
+  },
+  {
+   "id": "malha_viaria",
+   "titulo": "Malha viária e logística",
+   "cor": "#fde68a",
+   "nivel": "médio",
+   "regra": "Médio por falta de dado de tráfego: o nível só pode ser graduado com contagem de veículos pesados e sinistros.",
+   "sintese": "A empresa relata que cerca de 92 % da celulose segue de caminhão até Pederneiras. Não há série pública de tráfego pesado nem de sinistros nos trechos usados.",
+   "perigo": [
+    {
+     "texto": "Tráfego de madeira e de celulose",
+     "valor": "volume não informado",
+     "fonte": "Relatório de sustentabilidade"
+    }
+   ],
+   "exposicao": [
+    {
+     "texto": "Emergências químicas em rodovia ou indústria a até 10 km",
+     "valor": "4 (2014–2026)",
+     "fonte": "CETESB"
+    },
+    {
+     "texto": "Frota de caminhões-trator registrada no município-sede",
+     "valor": "377 em 2018; 875 em 2025",
+     "fonte": "SENATRAN"
+    },
+    {
+     "texto": "Sinistros de trânsito com caminhão no município-sede",
+     "valor": "8 em 2019, 12 em 2021, 12 em 2023, 8 em 2025",
+     "fonte": "Infosiga-SP"
+    }
+   ],
+   "sensibilidade": [
+    {
+     "texto": "Trechos compartilhados com cana, combustíveis e tráfego urbano",
+     "valor": "não quantificado",
+     "fonte": null
+    }
+   ],
+   "capacidade": [
+    {
+     "texto": "Alternativa ferroviária e hidroviária",
+     "valor": "terminal intermodal de Pederneiras; ferrovia em uso parcial",
+     "fonte": "IBGE BC250; relato da empresa"
+    }
+   ],
+   "gatilhos": [
+    {
+     "indicador": "Sinistros com veículos pesados nos trechos de acesso",
+     "gatilho": "acima da média de 5 anos",
+     "limiar": "linha de base do Infosiga-SP"
+    }
+   ],
+   "contingencia": [
+    {
+     "medida": "Plano logístico conjunto na safra e em obras: janelas de tráfego, rotas alternativas e meta de transferência para a ferrovia.",
+     "responsavel": "Empresas; concessionária; ARTESP; prefeituras",
+     "base_legal": "Contrato de concessão; condicionante de licença"
+    }
+   ],
+   "lacunas": [
+    "Contagem de veículos pesados por trecho.",
+    "Sinistros não fatais só existem a partir de 2019: não há 'antes' da obra para comparar."
+   ],
+   "cor_nivel": "#facc15"
+  },
+  {
+   "id": "clima",
+   "titulo": "Clima",
+   "cor": "#fb923c",
+   "nivel": "alto",
+   "regra": "Alto quando o índice de risco de estresse hídrico do AdaptaBrasil é de 0,5 ou mais no ano-base e cresce nos cenários.",
+   "sintese": "Risco de estresse hídrico de 0,57 em 2020, subindo para 0,67–0,74 nos cenários; ameaça de inundações e alagamentos em 0,76.",
+   "perigo": [
+    {
+     "texto": "Risco de estresse hídrico (0 a 1)",
+     "valor": "0,57 (2020); 0,67–0,74 (2030–2050)",
+     "fonte": "MCTI — AdaptaBrasil"
+    },
+    {
+     "texto": "Ameaça de inundações, enxurradas e alagamentos (0 a 1)",
+     "valor": "0,76 (2015); 0,79–0,79",
+     "fonte": "MCTI — AdaptaBrasil"
+    }
+   ],
+   "exposicao": [
+    {
+     "texto": "Área urbanizada em risco de inundação no município-sede",
+     "valor": "0,91 ha",
+     "fonte": "MapBiomas — risco climático"
+    }
+   ],
+   "sensibilidade": [
+    {
+     "texto": "Dependência de água da indústria e da agricultura irrigada",
+     "valor": "53,5 milhões m³/ano outorgados a até 10 km",
+     "fonte": "ANA — CNARH"
+    }
+   ],
+   "capacidade": [
+    {
+     "texto": "Defesa civil municipal e plano de contingência",
+     "valor": "não localizado nas leis coletadas",
+     "fonte": null
+    }
+   ],
+   "gatilhos": [
+    {
+     "indicador": "Precipitação acumulada na estação seca",
+     "gatilho": "abaixo do percentil 20 da série histórica",
+     "limiar": "série do posto pluviométrico (HidroWeb)"
+    }
+   ],
+   "contingencia": [
+    {
+     "medida": "Plano municipal de contingência de estiagem articulado ao comitê de bacia e aos grandes usuários.",
+     "responsavel": "Defesa Civil municipal; CBH-TJ",
+     "base_legal": "Lei 12.608/2012; Lei 12.187/2009"
+    }
+   ],
+   "lacunas": [
+    "Planos municipais de contingência e de adaptação.",
+    "Série de vazões nos postos fluviométricos (arquivos baixados vieram vazios)."
+   ],
+   "cor_nivel": "#f97316"
+  }
+ ],
+ "renovacao_lo": {
+  "vencimento": "2026-08-18",
+  "pendentes": [
+   {
+    "empreendimento": "Bracell – pedido de Licença Prévia (objeto não divulgado)",
+    "tipo": "LP",
+    "fonte": "https://admin.cms.sp.gov.br/files/202_2450/Licen%C3%A7as%20Concedidas%20e%20Pendentes%20-%20setembro%202026.xlsx?rendition=Original"
+   },
+   {
+    "empreendimento": "Bracell – pedido de Licença Prévia de 2026 (objeto não divulgado)",
+    "tipo": "LP",
+    "fonte": "https://admin.cms.sp.gov.br/files/202_2450/Licen%C3%A7as%20Concedidas%20e%20Pendentes%20-%20setembro%202026.xlsx?rendition=Original"
+   },
+   {
+    "empreendimento": "Bracell – pedido de renovação de Licença de Operação",
+    "tipo": "renovação",
+    "fonte": "https://admin.cms.sp.gov.br/files/202_2450/Licen%C3%A7as%20Concedidas%20e%20Pendentes%20-%20setembro%202026.xlsx?rendition=Original"
+   }
+  ],
+  "outorgas_vencem": [
+   "2027",
+   "2029"
+  ],
+  "outorgas_expiradas_no_cadastro": [
+   "2023",
+   "2025"
+  ],
+  "contribuicao": [
+   "Situa o pedido individual no efeito total: sub-bacia, aquífero e demais usuários.",
+   "Indica condicionantes verificáveis: medição pública de vazões, estação de qualidade do ar, plano de afluxo de mão de obra.",
+   "Mostra o que o relato corporativo não informa e o órgão pode requisitar.",
+   "É triagem com dados secundários: não substitui monitoramento nem estudo hidrológico."
+  ]
+ },
+ "comite": {
+  "proposta": "Grupo de grandes usuários de recursos naturais vinculado ao Comitê da Bacia Tietê-Jacaré, e não um fórum só de empresas.",
+  "porque": "O comitê de bacia é o fórum legal de gestão compartilhada, com assento de usuários, municípios e sociedade civil; um grupo paralelo só de indústrias teria menos legitimidade e nenhum poder de decisão sobre outorgas.",
+  "composicao": [
+   {
+    "quem": "Fazenda Pau D´Álho",
+    "porque": "185,6 milhões m³/ano outorgados; 25 km"
+   },
+   {
+    "quem": "Santa Cruz Geração De Energia S A",
+    "porque": "116,5 milhões m³/ano outorgados; 49 km"
+   },
+   {
+    "quem": "Bracell Sp Celulose Ltda",
+    "porque": "97,0 milhões m³/ano outorgados; 0 km"
+   },
+   {
+    "quem": "Agropecuaria Palmeira Da Serra Ltda - Epp",
+    "porque": "71,2 milhões m³/ano outorgados; 30 km"
+   },
+   {
+    "quem": "Citrosuco S.A. Agroindustria",
+    "porque": "31,9 milhões m³/ano outorgados; 25 km"
+   },
+   {
+    "quem": "Fazenda SãO Luis",
+    "porque": "29,0 milhões m³/ano outorgados; 47 km"
+   },
+   {
+    "quem": "Raizen Energia S.A.",
+    "porque": "22,6 milhões m³/ano outorgados; 47 km"
+   },
+   {
+    "quem": "Captação Superficial 02 - Mandacaru - Botucatu/Sede",
+    "porque": "19,8 milhões m³/ano outorgados; 50 km"
+   },
+   {
+    "quem": "Prefeituras e serviços de água e esgoto dos municípios do raio de 10 km",
+    "porque": "abastecimento público é uso prioritário"
+   },
+   {
+    "quem": "CETESB e SP Águas",
+    "porque": "licenciam e outorgam; detêm os dados de monitoramento"
+   },
+   {
+    "quem": "Comunidades, sindicatos rurais e povos indígenas com vínculo ao território",
+    "porque": "são os afetados; conferem legitimidade ao limiar"
+   }
+  ],
+  "pauta": [
+   "Pactuar limiares de atenção por componente e publicá-los.",
+   "Compartilhar dados de captação, lançamento, emissões e mão de obra de obras.",
+   "Coordenar contingências de estiagem e de incêndio.",
+   "Avaliar em conjunto novos empreendimentos antes do licenciamento."
+  ],
+  "base_legal": "Lei 9.433/1997; Lei estadual 7.663/1991"
+ },
+ "aviso": "Contingências e composição do grupo são proposta da plataforma, derivada de dados secundários. Não são planos oficiais e precisam de validação com os atores do território."
+}

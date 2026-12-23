@@ -1,0 +1,4131 @@
+{
+  "meta": {
+    "caso": "Bracell – sítio industrial de Lençóis Paulista (SP): celulose kraft/solúvel e papel tissue",
+    "finalidade": "Extração estruturada para Avaliação de Impactos Cumulativos (AIC) e dupla materialidade",
+    "fontes": "Três PDFs locais (Relatórios de Sustentabilidade 2023, 2024 e 2025); nenhuma consulta à internet",
+    "data_da_extracao": "2026-11-10",
+    "convencoes": {
+      "pagina": "página do PDF (marcador \"=== p. N ===\" em rsAAAA.txt)",
+      "pagina_impressa": "par de páginas impresso no relatório (2N−2 e 2N−1)",
+      "escopo": "lencois_paulista = sítio industrial; sao_paulo = operações paulistas (inclui floresta e logística); bahia; consolidado = Bracell",
+      "numeros": "valores transcritos como impressos (vírgula decimal convertida em ponto); nenhum valor foi estimado, somado ou interpolado pelo extrator; \"nota\" registra qualificadores como \"cerca de\" e \"mais de\"",
+      "fonte_em_serie": "quando um ponto da série vem de outro relatório/página que não o do registro, o campo \"fonte\" do ponto indica a origem",
+      "citacao": "trecho literal de até 25 palavras, conferido automaticamente contra o texto extraído da página",
+      "territorialmente_mediado": "classificação do extrator segundo o critério da tese; não é informação do relatório"
+    },
+    "textos_extraidos": [
+      "data/processed/bracell/rs2025.txt",
+      "data/processed/bracell/rs2024.txt",
+      "data/processed/bracell/rs2023.txt"
+    ],
+    "problemas_de_extracao": [
+      "Os três PDFs têm camada de texto em todas as páginas de conteúdo; páginas com menos de 200 caracteres são capas, aberturas de capítulo e contracapas (2025: p. 1, 5, 30, 40, 44, 62, 71, 80, 92, 105; 2024: p. 1, 5, 28, 39, 52, 70, 82, 93, 102, 114; 2023: p. 1, 4, 16, 22, 29, 38, 43, 48, 68). Não foi necessário OCR.",
+      "Cada página do PDF é uma página dupla (spread); o campo \"pagina\" é a página do PDF (igual ao marcador \"=== p. N ===\" dos arquivos rsAAAA.txt) e \"pagina_impressa\" é o par de páginas impresso (2N−2 e 2N−1).",
+      "Tabelas e gráficos saem com as colunas embaralhadas na extração linear; as tabelas de água (2025 p. 65; 2024 p. 76), empregados (2025 p. 49; 2024 p. 59), investimento social (2025 p. 61), resíduos (2025 p. 68), GEE (2025 p. 89; 2024 p. 98), energia (2024 p. 99-100; 2023 p. 54) e os mapas de municípios foram reconstruídos pelas coordenadas das palavras e conferidos por somas.",
+      "Informação só em imagem: ícones de ODS da tabela de materialidade (2024 p. 50-51, lidos visualmente); categorias dos gráficos de rosca de resíduos (2024 p. 79, associadas pela cor – aterro, recuperação energética, compostagem e \"outras\" em São Paulo são leitura visual); posição dos 18 temas no gráfico da matriz (2025 p. 43; 2024 p. 49), não extraída; caixas de nível de confiança das declarações de GEE (conferidas na imagem).",
+      "A maior parte dos indicadores GRI/SASB quantitativos (303-4, 303-5, 305-7, 306, 304, 413, 2-25, 2-27, RR-PP-140a.1, RR-PP-000.C) não está nos PDFs: os relatórios remetem à \"Central de Indicadores\" on-line, que não fazia parte do material fornecido.",
+      "Divergências entre relatórios registradas em \"observacao\": Escopo 3 de 2024 (917.739,41 × 971.739,41); total de empregados de 2023 (7.931 impresso × 7.391); linha de totais de projetos sociais em 2025; resíduos em aterro (três valores para 2024 e dois para 2025); devolução ao Tietê (95% × 92%); energia renovável (197,97 × 57 milhões de GJ; 39,72% × 90%); residências atendidas pelo excedente elétrico (750 mil × 405 mil)."
+    ]
+  },
+  "relatorios": [
+    {
+      "ano": 2025,
+      "titulo": "Relatório de Sustentabilidade 2025 (Bracell)",
+      "ano_base": 2025,
+      "periodo": "1º de janeiro a 31 de dezembro de 2025",
+      "paginas": 105,
+      "paginas_impressas": "até 207 (PDF em páginas duplas)",
+      "normas_de_relato": [
+        "GRI 2021 (inclui conteúdos GRI 101 Biodiversidade, GRI 102 Mudanças climáticas e GRI 103 Energia listados no anexo de asseguração)",
+        "SASB (Pulp & Paper Products, códigos RR-PP)",
+        "Comunicação de Progresso do Pacto Global da ONU"
+      ],
+      "asseguracao": "EY (Ernst & Young Auditores Independentes) – asseguração limitada (NBC TO 3000/ISAE 3000) dos indicadores GRI, SASB e próprios, datada de 30/03/2026 (p. 99-103); EY – asseguração limitada do Compromisso Um-Para-Um (p. 97-98); RINA Brasil – verificação do inventário de GEE, declaração nº 2026BQCE325 de 13/03/2026, nível de confiança LIMITADO (caixa assinalada conferida na imagem da p. 94).",
+      "url": null,
+      "arquivo_local": "data/raw/bracell/rs2025/Bracell-Relatorio-de-Sustentabilidade-2025.pdf",
+      "observacao": "URL não consta no PDF e não foi buscada (trabalho offline). O PDF não traz sumário de conteúdo GRI nem a maior parte dos indicadores quantitativos: remete à \"Central de Indicadores\" e ao \"Sumário GRI e SASB\" externos."
+    },
+    {
+      "ano": 2024,
+      "titulo": "Relatório de Sustentabilidade 2024 (Bracell)",
+      "ano_base": 2024,
+      "periodo": "1º de janeiro a 31 de dezembro de 2024",
+      "paginas": 114,
+      "paginas_impressas": "até 225 (PDF em páginas duplas)",
+      "normas_de_relato": [
+        "GRI 2021",
+        "SASB (códigos RR-PP)",
+        "Comunicação de Progresso do Pacto Global da ONU"
+      ],
+      "asseguracao": "EY (Ernst & Young Auditores Independentes) – asseguração limitada (NBC TO 3000/ISAE 3000) dos indicadores GRI, SASB e próprios, 15/07/2025 (p. 104-108); EY – asseguração limitada do Compromisso Um-Para-Um (p. 111-112); RINA – verificação do inventário de GEE, nível de confiança LIMITADO, 04/06/2025 (p. 109-110; caixa assinalada conferida na imagem).",
+      "url": null,
+      "arquivo_local": "data/raw/bracell/rs2024/Bracell-Relatorio-de-Sustentabilidade-2024.pdf",
+      "observacao": "Primeiro relatório com a Bracell Papéis (tissue) e primeiro ciclo de medição das metas Bracell 2030. Sem sumário GRI no PDF."
+    },
+    {
+      "ano": 2023,
+      "titulo": "Relatório de Sustentabilidade 2023 (Bracell)",
+      "ano_base": 2023,
+      "periodo": "1º de janeiro a 31 de dezembro de 2023",
+      "paginas": 68,
+      "paginas_impressas": "até 135 (PDF em páginas duplas)",
+      "normas_de_relato": [
+        "GRI 2021",
+        "SASB (códigos RR-PP)"
+      ],
+      "asseguracao": "Bureau Veritas Certification Brasil – verificação independente do relatório, nível limitado, ISAE 3000 (p. 61-62); BVQI do Brasil – verificação do inventário de GEE, Declaração nº 110/2024, nível de confiança limitado (p. 63-64); Bureau Veritas – verificação do Compromisso Um-Para-Um, nível limitado, agosto de 2024 (p. 65-66).",
+      "url": null,
+      "arquivo_local": "data/raw/bracell/rs2023/Bracell-Relatorio-Sustentabilidade-2023.pdf",
+      "central_de_indicadores_citada": "https://centraldeindicadores2023.bracell.com/",
+      "observacao": "Cobre apenas celulose em São Paulo e Bahia (Bracell SP Celulose Ltda. e Bracell Bahia Specialty Cellulose S.A.). Traz sumário de conteúdo GRI (p. 56-60)."
+    }
+  ],
+  "materialidade": {
+    "ano_da_matriz": 2024,
+    "metodologia": "Dupla materialidade. (i) Materialidade financeira: entrevistas com a liderança e avaliação de riscos e oportunidades por probabilidade e magnitude; (ii) materialidade de impacto: reuniões com especialistas internos e entrevistas com especialistas externos, por probabilidade, intensidade, extensão e reversibilidade; (iii) consulta a stakeholders priorizados (comunidades e parceiros florestais, fornecedores, associações setoriais, ONGs/organizações ambientais e colaboradores em liderança); (iv) análise de documentos internos e benchmarks (SASB Pulp & Paper Products, MSCI ESG Industry Materiality Map – Paper products, S&P Sustainability Yearbook 2024). Do cruzamento saíram 18 temas relevantes, dos quais sete foram priorizados como materiais; aprovação pelo vice-presidente de Sustentabilidade e pelo presidente.",
+    "consultoria": "Grupo Report (créditos: \"Materialidade: Grupo Report\")",
+    "ciclo": "Bienal: matriz anterior de 2022; matriz vigente aprovada em 2024 e usada nos relatórios de 2024 e 2025; próxima atualização prevista para 2026.",
+    "fontes": [
+      {
+        "ano_relatorio": 2025,
+        "pagina": 43,
+        "pagina_impressa": "84-85"
+      },
+      {
+        "ano_relatorio": 2024,
+        "paginas": [
+          47,
+          48,
+          49,
+          50,
+          51
+        ],
+        "pagina_impressa": "92-101"
+      },
+      {
+        "ano_relatorio": 2025,
+        "pagina": 104,
+        "pagina_impressa": "206-207",
+        "nota": "créditos"
+      }
+    ],
+    "citacao": "foram identificados 18 temas relevantes. Desse conjunto, foram priorizados sete temas materiais",
+    "resumo_contagem": {
+      "temas_relevantes": 18,
+      "temas_materiais": 7,
+      "itens_da_lista_de_18_cobertos_pelos_7_materiais": 8,
+      "territorialmente_mediados_entre_os_18": 7,
+      "territorialmente_mediados_entre_os_materiais": 4,
+      "territorialmente_mediados_fora_do_corte_material": [
+        "Gestão de resíduos e rejeitos",
+        "Direitos humanos e direito à terra",
+        "Qualidade do ar"
+      ]
+    },
+    "observacao": "A classificação \"territorialmente mediado\" é do extrator (critério da tese), não do relatório. A matriz é publicada só como gráfico de dispersão (eixos \"Impacto socioambiental\" e \"Efeito financeiro\"); as notas de cada tema não são tabuladas. A tabela tema × GRI × SASB × ODS × Pacto Global só existe no relatório de 2024 (p. 50-51) e cobre apenas os sete temas materiais e dois \"temas estratégicos\". Transporte/malha viária não aparece como tema na lista de 18.",
+    "temas": [
+      {
+        "numero_na_matriz": 1,
+        "tema": "Gestão de água e efluentes",
+        "material": true,
+        "territorialmente_mediado": true,
+        "justificativa_classificacao": "Captação e lançamento ocorrem no Rio Tietê e em aquíferos usados por outros atores da bacia; o efeito depende do estado do receptor compartilhado.",
+        "gri": [
+          "3-3",
+          "303-1",
+          "303-2",
+          "303-3",
+          "303-4",
+          "303-5"
+        ],
+        "ods": [
+          6,
+          12
+        ],
+        "sasb": [
+          "RR-PP-140a.1",
+          "RR-PP-140a.2"
+        ],
+        "pacto_global": [
+          7,
+          8
+        ],
+        "pagina": 43,
+        "pagina_impressa": "84-85",
+        "ano_relatorio": 2025,
+        "fonte_gri_ods": {
+          "ano_relatorio": 2024,
+          "paginas": [
+            50,
+            51
+          ],
+          "paginas_impressas": "98-101",
+          "nota": "ODS lidos visualmente nos ícones (imagem) da tabela; não constam como texto no PDF."
+        }
+      },
+      {
+        "numero_na_matriz": 2,
+        "tema": "Mudanças climáticas",
+        "material": true,
+        "territorialmente_mediado": true,
+        "justificativa_classificacao": "Emissões e remoções atuam sobre a atmosfera/clima, receptor compartilhado global, e os riscos físicos (seca, incêndio) se manifestam no território florestal.",
+        "gri": [
+          "3-3",
+          "201-2",
+          "302-1",
+          "302-2",
+          "302-3",
+          "302-4",
+          "302-5",
+          "305-1",
+          "305-2",
+          "305-3",
+          "305-4",
+          "305-5",
+          "305-6",
+          "305-7"
+        ],
+        "ods": [
+          3,
+          7,
+          12,
+          13,
+          14,
+          15
+        ],
+        "sasb": [
+          "RR-PP-110a.1",
+          "RR-PP-110a.2",
+          "RR-PP-120a.1",
+          "RR-PP-130a.1"
+        ],
+        "pacto_global": [
+          7,
+          8,
+          9
+        ],
+        "pagina": 43,
+        "pagina_impressa": "84-85",
+        "ano_relatorio": 2025,
+        "fonte_gri_ods": {
+          "ano_relatorio": 2024,
+          "paginas": [
+            50,
+            51
+          ],
+          "paginas_impressas": "98-101",
+          "nota": "ODS lidos visualmente nos ícones (imagem) da tabela; não constam como texto no PDF."
+        },
+        "observacao": "Na tabela de 2024 os conteúdos de energia (302) e de emissões atmosféricas não-GEE (305-7) ficam sob este tema; em 2025 o relato passa a usar GRI 102 e GRI 103."
+      },
+      {
+        "numero_na_matriz": 3,
+        "tema": "Biodiversidade e ecossistemas",
+        "material": true,
+        "territorialmente_mediado": true,
+        "justificativa_classificacao": "O mosaico eucalipto–vegetação nativa e as unidades de conservação apoiadas compõem paisagens compartilhadas com outros usos do solo.",
+        "gri": [
+          "3-3",
+          "101-1",
+          "101-2",
+          "101-4",
+          "304-1",
+          "304-2",
+          "304-3",
+          "304-4"
+        ],
+        "ods": [
+          6,
+          14,
+          15
+        ],
+        "sasb": [],
+        "pacto_global": [
+          8
+        ],
+        "pagina": 43,
+        "pagina_impressa": "84-85",
+        "ano_relatorio": 2025,
+        "fonte_gri_ods": {
+          "ano_relatorio": 2024,
+          "paginas": [
+            50,
+            51
+          ],
+          "paginas_impressas": "98-101",
+          "nota": "ODS lidos visualmente nos ícones (imagem) da tabela; não constam como texto no PDF."
+        }
+      },
+      {
+        "numero_na_matriz": 4,
+        "tema": "Gestão da cadeia de fornecedores",
+        "material": true,
+        "territorialmente_mediado": false,
+        "justificativa_classificacao": "Impacto mediado por relações contratuais e critérios de homologação, não por um receptor físico compartilhado (embora a compra de madeira tenha expressão territorial).",
+        "gri": [
+          "3-3",
+          "308-1",
+          "308-2",
+          "407-1",
+          "408-1",
+          "409-1",
+          "414-1",
+          "414-2"
+        ],
+        "ods": [
+          5,
+          8,
+          12,
+          16
+        ],
+        "sasb": [
+          "RR-PP-430a.1"
+        ],
+        "pacto_global": [
+          1,
+          2,
+          4,
+          5,
+          7,
+          8
+        ],
+        "pagina": 43,
+        "pagina_impressa": "84-85",
+        "ano_relatorio": 2025,
+        "fonte_gri_ods": {
+          "ano_relatorio": 2024,
+          "paginas": [
+            50,
+            51
+          ],
+          "paginas_impressas": "98-101",
+          "nota": "ODS lidos visualmente nos ícones (imagem) da tabela; não constam como texto no PDF."
+        }
+      },
+      {
+        "numero_na_matriz": 5,
+        "tema": "Relacionamento com comunidades e desenvolvimento local",
+        "material": true,
+        "territorialmente_mediado": true,
+        "justificativa_classificacao": "Os impactos (odor, ruído, poeira, tráfego, acesso a áreas) recaem sobre comunidades vizinhas, inclusive a TI Araribá, que também recebem pressões de outros atores.",
+        "gri": [
+          "3-3",
+          "202-2",
+          "203-1",
+          "203-2",
+          "204-1",
+          "411-1",
+          "413-1",
+          "413-2"
+        ],
+        "ods": [
+          1,
+          2,
+          3,
+          5,
+          8,
+          9,
+          11
+        ],
+        "sasb": [],
+        "pacto_global": [
+          1,
+          2,
+          7,
+          8,
+          9
+        ],
+        "pagina": 43,
+        "pagina_impressa": "84-85",
+        "ano_relatorio": 2025,
+        "fonte_gri_ods": {
+          "ano_relatorio": 2024,
+          "paginas": [
+            50,
+            51
+          ],
+          "paginas_impressas": "98-101",
+          "nota": "ODS lidos visualmente nos ícones (imagem) da tabela; não constam como texto no PDF."
+        }
+      },
+      {
+        "numero_na_matriz": 6,
+        "tema": "Atração, desenvolvimento e retenção de colaboradores",
+        "material": true,
+        "territorialmente_mediado": false,
+        "justificativa_classificacao": "Tema de gestão interna de pessoas; o efeito se realiza na relação de emprego, não em receptor físico compartilhado.",
+        "gri": [
+          "3-3",
+          "201-3",
+          "202-1",
+          "401-1",
+          "401-2",
+          "401-3",
+          "404-1",
+          "404-2",
+          "404-3",
+          "405-1",
+          "405-2",
+          "406-1"
+        ],
+        "ods": [
+          3,
+          4,
+          5,
+          8,
+          10
+        ],
+        "sasb": [],
+        "pacto_global": [
+          3,
+          6
+        ],
+        "pagina": 43,
+        "pagina_impressa": "84-85",
+        "ano_relatorio": 2025,
+        "fonte_gri_ods": {
+          "ano_relatorio": 2024,
+          "paginas": [
+            50,
+            51
+          ],
+          "paginas_impressas": "98-101",
+          "nota": "ODS lidos visualmente nos ícones (imagem) da tabela; não constam como texto no PDF."
+        }
+      },
+      {
+        "numero_na_matriz": 7,
+        "tema": "Saúde e bem-estar",
+        "material": true,
+        "territorialmente_mediado": false,
+        "justificativa_classificacao": "Refere-se à saúde ocupacional de trabalhadores próprios e terceiros, dentro das operações.",
+        "gri": [
+          "3-3",
+          "403-1",
+          "403-2",
+          "403-3",
+          "403-4",
+          "403-5",
+          "403-6",
+          "403-7",
+          "403-8",
+          "403-9",
+          "403-10"
+        ],
+        "ods": [
+          3,
+          8,
+          9,
+          16
+        ],
+        "sasb": [],
+        "pacto_global": [
+          1,
+          2,
+          3
+        ],
+        "pagina": 43,
+        "pagina_impressa": "84-85",
+        "ano_relatorio": 2025,
+        "fonte_gri_ods": {
+          "ano_relatorio": 2024,
+          "paginas": [
+            50,
+            51
+          ],
+          "paginas_impressas": "98-101",
+          "nota": "ODS lidos visualmente nos ícones (imagem) da tabela; não constam como texto no PDF."
+        },
+        "observacao": "Na lista de 18 temas aparece separado de \"Segurança do trabalho\" (nº 8); na lista de sete temas materiais os dois são fundidos em \"Saúde, bem-estar e segurança do trabalho\"."
+      },
+      {
+        "numero_na_matriz": 8,
+        "tema": "Segurança do trabalho",
+        "material": true,
+        "territorialmente_mediado": false,
+        "justificativa_classificacao": "Risco ocupacional interno às operações; não depende de receptor físico compartilhado.",
+        "gri": [
+          "3-3",
+          "403-1",
+          "403-2",
+          "403-3",
+          "403-4",
+          "403-5",
+          "403-6",
+          "403-7",
+          "403-8",
+          "403-9",
+          "403-10"
+        ],
+        "ods": [
+          3,
+          8,
+          9,
+          16
+        ],
+        "sasb": [],
+        "pacto_global": [
+          1,
+          2,
+          3
+        ],
+        "pagina": 43,
+        "pagina_impressa": "84-85",
+        "ano_relatorio": 2025,
+        "fonte_gri_ods": {
+          "ano_relatorio": 2024,
+          "paginas": [
+            50,
+            51
+          ],
+          "paginas_impressas": "98-101",
+          "nota": "ODS lidos visualmente nos ícones (imagem) da tabela; não constam como texto no PDF."
+        },
+        "observacao": "Fundido com o tema nº 7 no tema material \"Saúde, bem-estar e segurança do trabalho\"."
+      },
+      {
+        "numero_na_matriz": 9,
+        "tema": "Eficiência energética",
+        "material": false,
+        "territorialmente_mediado": false,
+        "justificativa_classificacao": "Tema de desempenho interno do processo industrial; o vínculo territorial é indireto, via clima.",
+        "gri": [],
+        "ods": [],
+        "pagina": 43,
+        "pagina_impressa": "84-85",
+        "ano_relatorio": 2025,
+        "observacao": "Era tema material na matriz anterior (2022); em 2024 ficou fora dos sete priorizados. Conteúdos GRI 302 são relatados sob Mudanças climáticas."
+      },
+      {
+        "numero_na_matriz": 10,
+        "tema": "Gestão de resíduos e rejeitos",
+        "material": false,
+        "territorialmente_mediado": true,
+        "justificativa_classificacao": "A destinação a aterros (mais de 100 mil t/ano em SP) ocupa solo e capacidade de aterro regionais compartilhados com outros geradores.",
+        "gri": [
+          "306-1",
+          "306-2",
+          "306-3",
+          "306-4",
+          "306-5"
+        ],
+        "ods": [
+          3,
+          6,
+          8,
+          11,
+          12,
+          15
+        ],
+        "sasb": [],
+        "pacto_global": [
+          7,
+          8
+        ],
+        "pagina": 43,
+        "pagina_impressa": "84-85",
+        "ano_relatorio": 2025,
+        "fonte_gri_ods": {
+          "ano_relatorio": 2024,
+          "paginas": [
+            50,
+            51
+          ],
+          "paginas_impressas": "98-101",
+          "nota": "ODS lidos visualmente nos ícones (imagem) da tabela; não constam como texto no PDF."
+        },
+        "observacao": "Classificado pelo relatório como \"tema estratégico\" (não material) na tabela de 2024, p. 50; era material na matriz anterior (2022)."
+      },
+      {
+        "numero_na_matriz": 11,
+        "tema": "Ética, integridade e compliance",
+        "material": false,
+        "territorialmente_mediado": false,
+        "justificativa_classificacao": "Tema de governança corporativa, sem receptor físico.",
+        "gri": [
+          "2-27",
+          "205-1",
+          "205-2",
+          "205-3",
+          "206-1"
+        ],
+        "ods": [
+          16
+        ],
+        "sasb": [],
+        "pacto_global": [
+          8,
+          10
+        ],
+        "pagina": 43,
+        "pagina_impressa": "84-85",
+        "ano_relatorio": 2025,
+        "fonte_gri_ods": {
+          "ano_relatorio": 2024,
+          "paginas": [
+            50,
+            51
+          ],
+          "paginas_impressas": "98-101",
+          "nota": "ODS lidos visualmente nos ícones (imagem) da tabela; não constam como texto no PDF."
+        },
+        "observacao": "Listado como \"tema estratégico\" (Conformidade, conduta ética, integridade e transparência) na tabela de 2024, p. 51. É onde se aloja o GRI 2-27 (multas e não conformidades)."
+      },
+      {
+        "numero_na_matriz": 12,
+        "tema": "Inovação e tecnologia",
+        "material": false,
+        "territorialmente_mediado": false,
+        "justificativa_classificacao": "Tema de gestão do negócio, sem receptor físico compartilhado.",
+        "gri": [],
+        "ods": [],
+        "pagina": 43,
+        "pagina_impressa": "84-85",
+        "ano_relatorio": 2025
+      },
+      {
+        "numero_na_matriz": 13,
+        "tema": "Diversidade, inclusão e equidade",
+        "material": false,
+        "territorialmente_mediado": false,
+        "justificativa_classificacao": "Tema de gestão interna de pessoas.",
+        "gri": [],
+        "ods": [],
+        "pagina": 43,
+        "pagina_impressa": "84-85",
+        "ano_relatorio": 2025,
+        "observacao": "Os conteúdos 405-1/405-2/406-1 são relatados sob o tema material de colaboradores."
+      },
+      {
+        "numero_na_matriz": 14,
+        "tema": "Direitos humanos e direito à terra",
+        "material": false,
+        "territorialmente_mediado": true,
+        "justificativa_classificacao": "Direito à terra, deslocamento de moradores de propriedades arrendadas e acesso indígena a áreas de pesca se realizam no território de expansão florestal.",
+        "gri": [],
+        "ods": [],
+        "pagina": 43,
+        "pagina_impressa": "84-85",
+        "ano_relatorio": 2025,
+        "observacao": "Não priorizado como material em 2024, embora o relatório de 2023 descreva deslocamento de pessoas e a TI Araribá; o GRI 411-1 é relatado sob Relacionamento com comunidades."
+      },
+      {
+        "numero_na_matriz": 15,
+        "tema": "Qualidade do ar",
+        "material": false,
+        "territorialmente_mediado": true,
+        "justificativa_classificacao": "Emissões atmosféricas e odor da fábrica kraft afetam a bacia aérea local, compartilhada com outras fontes industriais e a população.",
+        "gri": [],
+        "ods": [],
+        "pagina": 43,
+        "pagina_impressa": "84-85",
+        "ano_relatorio": 2025,
+        "observacao": "Não priorizado como material. O conteúdo GRI 305-7 (NOx, SOx e outras emissões) é relatado sob Mudanças climáticas e só na Central de Indicadores; nenhum dos três PDFs traz valores."
+      },
+      {
+        "numero_na_matriz": 16,
+        "tema": "Relacionamento com órgãos do governo e organizações da sociedade civil",
+        "material": false,
+        "territorialmente_mediado": false,
+        "justificativa_classificacao": "Tema institucional, sem receptor físico.",
+        "gri": [],
+        "ods": [],
+        "pagina": 43,
+        "pagina_impressa": "84-85",
+        "ano_relatorio": 2025
+      },
+      {
+        "numero_na_matriz": 17,
+        "tema": "Qualidade e segurança dos produtos",
+        "material": false,
+        "territorialmente_mediado": false,
+        "justificativa_classificacao": "O efeito se realiza no produto e no cliente, fora do território.",
+        "gri": [],
+        "ods": [],
+        "pagina": 43,
+        "pagina_impressa": "84-85",
+        "ano_relatorio": 2025
+      },
+      {
+        "numero_na_matriz": 18,
+        "tema": "Transparência com os clientes",
+        "material": false,
+        "territorialmente_mediado": false,
+        "justificativa_classificacao": "Tema de relação comercial, sem receptor físico.",
+        "gri": [],
+        "ods": [],
+        "pagina": 43,
+        "pagina_impressa": "84-85",
+        "ano_relatorio": 2025
+      }
+    ],
+    "matriz_anterior": {
+      "ano_da_matriz": 2022,
+      "ano_relatorio": 2023,
+      "pagina": 27,
+      "pagina_impressa": "52-53",
+      "citacao": "No início de 2022, a Bracell conduziu um processo para atualização de sua materialidade",
+      "observacao": "Dez temas, todos apresentados como \"tema material\" e correlacionados aos pilares do Bracell 2030. A coluna de ODS é composta de ícones (não extraídos).",
+      "temas": [
+        {
+          "tema": "Mudanças climáticas",
+          "territorialmente_mediado": true,
+          "gri": [
+            "3-3",
+            "201-2",
+            "305-1",
+            "305-2",
+            "305-3",
+            "305-4",
+            "305-5"
+          ],
+          "sasb": [
+            "RR-PP-110a.1",
+            "RR-PP-110a.2",
+            "RR-PP-120a.1"
+          ],
+          "pacto_global": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "tema": "Eficiência energética",
+          "territorialmente_mediado": false,
+          "gri": [
+            "3-3",
+            "302-1",
+            "302-2",
+            "302-3",
+            "302-4",
+            "302-5"
+          ],
+          "sasb": [
+            "RR-PP-130a.1"
+          ],
+          "pacto_global": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "tema": "Biodiversidade",
+          "territorialmente_mediado": true,
+          "gri": [
+            "3-3",
+            "304-1",
+            "304-2",
+            "304-3",
+            "304-4",
+            "101-1",
+            "101-2",
+            "101-4"
+          ],
+          "pacto_global": [
+            8
+          ]
+        },
+        {
+          "tema": "Água e efluentes",
+          "territorialmente_mediado": true,
+          "gri": [
+            "3-3",
+            "303-1",
+            "303-2",
+            "303-3",
+            "303-4",
+            "303-5"
+          ],
+          "sasb": [
+            "RR-PP-140a.1",
+            "RR-PP-140a.2"
+          ],
+          "pacto_global": [
+            7,
+            8
+          ]
+        },
+        {
+          "tema": "Gestão de resíduos",
+          "territorialmente_mediado": true,
+          "gri": [
+            "3-3",
+            "306-1",
+            "306-2",
+            "306-3",
+            "306-4",
+            "306-5"
+          ],
+          "pacto_global": [
+            7,
+            8
+          ]
+        },
+        {
+          "tema": "Avaliação socioambiental de fornecedores",
+          "territorialmente_mediado": false,
+          "gri": [
+            "3-3",
+            "2-8",
+            "204-1",
+            "308-1",
+            "308-2",
+            "408-1",
+            "409-1",
+            "414-1",
+            "414-2"
+          ],
+          "sasb": [
+            "RR-PP-430a.1"
+          ],
+          "pacto_global": [
+            1,
+            2,
+            4,
+            5,
+            7,
+            8
+          ]
+        },
+        {
+          "tema": "Direitos humanos na cadeia de valor",
+          "territorialmente_mediado": true,
+          "gri": [
+            "3-3",
+            "403-1",
+            "403-2",
+            "403-3",
+            "403-4",
+            "403-5",
+            "403-6",
+            "403-7",
+            "403-8",
+            "403-9",
+            "403-10",
+            "405-1",
+            "405-2",
+            "406-1"
+          ],
+          "pacto_global": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "observacao": "Inclui o deslocamento de pessoas pela expansão florestal em SP (p. 33); os GRI associados são de saúde/segurança e diversidade."
+        },
+        {
+          "tema": "Relacionamento com comunidades",
+          "territorialmente_mediado": true,
+          "gri": [
+            "3-3",
+            "203-1",
+            "203-2",
+            "411-1",
+            "413-1",
+            "413-2"
+          ],
+          "pacto_global": [
+            1
+          ]
+        },
+        {
+          "tema": "Valorização do capital humano",
+          "territorialmente_mediado": false,
+          "gri": [
+            "3-3",
+            "2-7",
+            "404-1",
+            "404-2",
+            "404-3"
+          ],
+          "pacto_global": [
+            6
+          ]
+        },
+        {
+          "tema": "Conformidade (compliance), conduta ética, integridade e transparência",
+          "territorialmente_mediado": false,
+          "gri": [
+            "2-27",
+            "205-1",
+            "205-2",
+            "205-3",
+            "206-1"
+          ],
+          "pacto_global": [
+            8,
+            10
+          ]
+        }
+      ]
+    }
+  },
+  "indicadores": [
+    {
+      "vec": "agua_superficial",
+      "vec_secundario": "agua_subterranea",
+      "indicador": "Captação de água – São Paulo Celulose, operação industrial (fontes primárias da fábrica de Lençóis Paulista: Rio Tietê + 6 poços)",
+      "gri": "303-3",
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2020,
+          "valor": 6832,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2021,
+          "valor": 20019,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2022,
+          "valor": 55744,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2023,
+          "valor": 56359,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2024,
+          "valor": 54204,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2025,
+          "valor": 57277,
+          "unidade": "ML"
+        }
+      ],
+      "citacao": "seis poços subterrâneos e uma captação superficial no Rio Tietê",
+      "ano_relatorio": 2025,
+      "pagina": 65,
+      "pagina_impressa": "128-129",
+      "observacao": "O relatório NÃO separa o volume superficial (Tietê) do subterrâneo (poços); o salto 2021→2022 reflete a partida das linhas flexíveis (ago/2021). Em 2024 e 2025 o volume da fábrica de tissue é apresentado à parte (Papéis Sudeste)."
+    },
+    {
+      "vec": "agua_superficial",
+      "vec_secundario": "agua_subterranea",
+      "indicador": "Captação de água – Papéis Sudeste (fábrica de tissue em Lençóis Paulista), operação industrial",
+      "gri": "303-3",
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 1145,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2025,
+          "valor": 1232,
+          "unidade": "ML"
+        }
+      ],
+      "citacao": "A Bracell Papéis Sudeste não possui pontos de captação próprios (superficial e subterrânea), utilizando água já captada pelo site industrial da Bracell",
+      "ano_relatorio": 2025,
+      "pagina": 65,
+      "pagina_impressa": "128-129",
+      "observacao": "Usa a mesma captação da fábrica de celulose; a soma industrial do sítio seria celulose + tissue, mas o relatório não imprime esse total."
+    },
+    {
+      "vec": "agua_superficial",
+      "vec_secundario": "agua_subterranea",
+      "indicador": "Captação de água – São Paulo Celulose, operação florestal (pontos outorgados em SP, MG e PR)",
+      "gri": "303-3",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2020,
+          "valor": 592,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2021,
+          "valor": 724,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2022,
+          "valor": 720,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2023,
+          "valor": 1014,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2024,
+          "valor": 1037,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2025,
+          "valor": 1468,
+          "unidade": "ML"
+        }
+      ],
+      "citacao": "considera a captação dos pontos outorgados nos estados de Minas Gerais e Paraná, além do estado de São Paulo",
+      "ano_relatorio": 2025,
+      "pagina": 65,
+      "pagina_impressa": "128-129",
+      "observacao": "Fonte (superficial ou subterrânea), número e localização dos pontos outorgados não informados. Inclui captações fora de SP geridas pela unidade paulista."
+    },
+    {
+      "vec": "agua_superficial",
+      "vec_secundario": "agua_subterranea",
+      "indicador": "Captação de água – São Paulo Celulose, total (industrial + florestal)",
+      "gri": "303-3",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2020,
+          "valor": 7423,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2021,
+          "valor": 20743,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2022,
+          "valor": 56464,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2023,
+          "valor": 57373,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2024,
+          "valor": 55240,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2025,
+          "valor": 58746,
+          "unidade": "ML"
+        }
+      ],
+      "citacao": "Volume total de água captada (ML) GRI 303-3",
+      "ano_relatorio": 2025,
+      "pagina": 65,
+      "pagina_impressa": "128-129"
+    },
+    {
+      "vec": "agua_superficial",
+      "vec_secundario": "agua_subterranea",
+      "indicador": "Captação de água – São Paulo, em m³ (total | industrial | florestal)",
+      "gri": "303-3",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2020,
+          "valor": 7423475,
+          "unidade": "m³",
+          "industrial": 6831882,
+          "florestal": 591593
+        },
+        {
+          "ano": 2021,
+          "valor": 20742850,
+          "unidade": "m³",
+          "industrial": 20019108,
+          "florestal": 723742
+        },
+        {
+          "ano": 2022,
+          "valor": 56464209,
+          "unidade": "m³",
+          "industrial": 55744386,
+          "florestal": 719823
+        },
+        {
+          "ano": 2023,
+          "valor": 57373072,
+          "unidade": "m³",
+          "industrial": 56358642,
+          "florestal": 1014430
+        },
+        {
+          "ano": 2024,
+          "valor": 55241599,
+          "unidade": "m³",
+          "industrial": 54203709,
+          "florestal": 1037890
+        }
+      ],
+      "citacao": "Produção de celulose: total de água captada por operação (m³) GRI 303-3",
+      "ano_relatorio": 2024,
+      "pagina": 76,
+      "pagina_impressa": "150-151",
+      "observacao": "Mesma série do relatório de 2025 em outra unidade. Pequena diferença para 2024: 55.241.599 m³ aqui contra 55.240 ML no relatório de 2025 (arredondamento da soma)."
+    },
+    {
+      "vec": "agua_superficial",
+      "indicador": "Captação de água – Papéis Sudeste (tissue, Lençóis Paulista), em m³",
+      "gri": "303-3",
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 1144604,
+          "unidade": "m³"
+        }
+      ],
+      "citacao": "A Bracell Papéis São Paulo não realiza captação direta de água (superficial ou subterrânea)",
+      "ano_relatorio": 2024,
+      "pagina": 76,
+      "pagina_impressa": "150-151"
+    },
+    {
+      "vec": "agua_subterranea",
+      "indicador": "Captação de água – Bahia Celulose, total (11 poços subterrâneos em Camaçari + operação florestal)",
+      "gri": "303-3",
+      "escopo": "bahia",
+      "serie": [
+        {
+          "ano": 2020,
+          "valor": 15613,
+          "unidade": "ML",
+          "industrial": 14721,
+          "florestal": 892
+        },
+        {
+          "ano": 2021,
+          "valor": 15461,
+          "unidade": "ML",
+          "industrial": 14560,
+          "florestal": 902
+        },
+        {
+          "ano": 2022,
+          "valor": 16002,
+          "unidade": "ML",
+          "industrial": 15145,
+          "florestal": 857
+        },
+        {
+          "ano": 2023,
+          "valor": 16678,
+          "unidade": "ML",
+          "industrial": 15739,
+          "florestal": 939
+        },
+        {
+          "ano": 2024,
+          "valor": 16533,
+          "unidade": "ML",
+          "industrial": 15681,
+          "florestal": 852
+        },
+        {
+          "ano": 2025,
+          "valor": 15520,
+          "unidade": "ML",
+          "industrial": 14846,
+          "florestal": 674
+        }
+      ],
+      "citacao": "Volume total de água captada (ML) GRI 303-3",
+      "ano_relatorio": 2025,
+      "pagina": 65,
+      "pagina_impressa": "128-129",
+      "observacao": "Registro de contraste; não pertence ao sítio de Lençóis Paulista."
+    },
+    {
+      "vec": "agua_superficial",
+      "vec_secundario": "agua_subterranea",
+      "indicador": "Captação de água – total Bracell (celulose SP + BA; a partir de 2024 inclui Papéis)",
+      "gri": "303-3",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2020,
+          "valor": 23036,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2021,
+          "valor": 36204,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2022,
+          "valor": 72466,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2023,
+          "valor": 74051,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2024,
+          "valor": 73133,
+          "unidade": "ML"
+        },
+        {
+          "ano": 2025,
+          "valor": 75675,
+          "unidade": "ML"
+        }
+      ],
+      "citacao": "Volume total de água captada (ML) GRI 303-3",
+      "ano_relatorio": 2025,
+      "pagina": 65,
+      "pagina_impressa": "128-129"
+    },
+    {
+      "vec": "agua_superficial",
+      "indicador": "Consumo de água (captação menos descarte) – São Paulo (total | industrial | florestal)",
+      "gri": "303-5",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 8063395.64,
+          "unidade": "m³",
+          "industrial": 7048965.34,
+          "florestal": 1014430.3
+        }
+      ],
+      "citacao": "Volume total de água consumida em 2023 (m³)",
+      "ano_relatorio": 2023,
+      "pagina": 40,
+      "pagina_impressa": "78-79",
+      "observacao": "Atribuição das barras a Bahia/São Paulo/Bracell conferida pelas coordenadas do gráfico e pelas somas (1.014.430,30 + 7.048.965,34 = 8.063.395,64). Único ano com consumo (303-5) impresso no PDF; 2024 e 2025 remetem à Central de Indicadores. Bahia: 3.364.938,47 m³; Bracell: 11.428.334,11 m³."
+    },
+    {
+      "vec": "agua_superficial",
+      "indicador": "Consumo específico de água da fábrica de São Paulo (consumo por tonelada)",
+      "gri": "303-5",
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 2.34,
+          "unidade": "m³/ADT"
+        }
+      ],
+      "citacao": "o consumo específico da Bahia foi de 5,14 m3/ADT (medida de celulose produzida) e o de São Paulo foi de 2,34 m3/ADT",
+      "ano_relatorio": 2023,
+      "pagina": 40,
+      "pagina_impressa": "78-79",
+      "observacao": "Métrica de CONSUMO líquido, diferente da meta Bracell 2030, que mede CAPTAÇÃO por tonelada (20,69 m³/adt consolidado em 2023). Os dois números convivem no mesmo ano-base e não são comparáveis. Bahia: 5,14 m³/ADT."
+    },
+    {
+      "vec": "agua_superficial",
+      "indicador": "Intensidade hídrica – água captada por tonelada de celulose (KPI Bracell 2030)",
+      "gri": "303-3",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2020,
+          "valor": 31.1,
+          "unidade": "m³/adt",
+          "nota": "baseline"
+        },
+        {
+          "ano": 2024,
+          "valor": 19.2,
+          "unidade": "m³/adt"
+        },
+        {
+          "ano": 2025,
+          "valor": 19.9,
+          "unidade": "m³/adt"
+        },
+        {
+          "ano": 2025,
+          "valor": 18.5,
+          "unidade": "m³/adt",
+          "nota": "meta 2025 (não atingida)"
+        },
+        {
+          "ano": 2030,
+          "valor": 16.6,
+          "unidade": "m³/adt",
+          "nota": "meta 2030"
+        }
+      ],
+      "citacao": "Redução de 47% na captação de água nas operações industriais",
+      "ano_relatorio": 2025,
+      "pagina": 63,
+      "pagina_impressa": "124-125",
+      "observacao": "Escopo da meta: celulose (SP + BA), sem as unidades de papel. Piora de 3,77% de 2024 para 2025 (p. 27). Não há intensidade hídrica separada para Lençóis Paulista."
+    },
+    {
+      "vec": "agua_superficial",
+      "indicador": "Intensidade hídrica – água captada por tonelada de celulose",
+      "gri": "303-3",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 20.69,
+          "unidade": "m³/adt"
+        },
+        {
+          "ano": 2024,
+          "valor": 19.2,
+          "unidade": "m³/adt"
+        }
+      ],
+      "citacao": "(20,69 m3/adt em 2023 e 19,20 m3/adt em 2024)",
+      "ano_relatorio": 2024,
+      "pagina": 25,
+      "pagina_impressa": "48-49"
+    },
+    {
+      "vec": "agua_superficial",
+      "indicador": "Parcela da água captada do Rio Tietê devolvida ao rio como efluente tratado",
+      "gri": "303-4",
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 95,
+          "unidade": "%"
+        }
+      ],
+      "citacao": "a água é captada do Rio Tietê, sendo 95% do volume captado devolvido ao rio, após o tratamento terciário de efluentes",
+      "ano_relatorio": 2023,
+      "pagina": 39,
+      "pagina_impressa": "76-77",
+      "observacao": "Diverge do relatório de 2024 (cerca de 92%). Volume absoluto de efluente (GRI 303-4) não é impresso em nenhum dos três PDFs."
+    },
+    {
+      "vec": "agua_superficial",
+      "indicador": "Parcela da água captada do Rio Tietê devolvida ao rio como efluente tratado",
+      "gri": "303-4",
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 92,
+          "unidade": "%",
+          "nota": "\"cerca de\""
+        }
+      ],
+      "citacao": "cerca de 92% da água captada do Tietê é devolvida ao rio após o processo industrial como efluente tratado",
+      "ano_relatorio": 2024,
+      "pagina": 74,
+      "pagina_impressa": "146-147",
+      "observacao": "Diverge do relatório de 2023 (95%); não é possível saber se é mudança real ou de critério."
+    },
+    {
+      "vec": "agua_superficial",
+      "indicador": "Eficiência de remoção de carga orgânica (DBO) na estação de tratamento de efluentes",
+      "gri": "303-2",
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 98,
+          "unidade": "%"
+        }
+      ],
+      "citacao": "eficiência de remoção de carga orgânica, medida através da Demanda Bioquímica de Oxigênio (DBO), em 98%",
+      "ano_relatorio": 2024,
+      "pagina": 74,
+      "pagina_impressa": "146-147",
+      "observacao": "Único parâmetro de qualidade de efluente nos três PDFs. Não há carga nem concentração de DBO, DQO, AOX, sólidos, cor, nutrientes ou temperatura."
+    },
+    {
+      "vec": "agua_superficial",
+      "indicador": "Nota CDP – Segurança hídrica",
+      "gri": null,
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": "B",
+          "unidade": "nota CDP"
+        },
+        {
+          "ano": 2025,
+          "valor": "C",
+          "unidade": "nota CDP"
+        }
+      ],
+      "citacao": "Em 2025, recebemos as notas reportadas na tabela abaixo",
+      "ano_relatorio": 2025,
+      "pagina": 25,
+      "pagina_impressa": "48-49",
+      "observacao": "Nota de 2024 (B nos três temas) vem do relatório de 2024, p. 96. Em 2025: Clima C, Floresta B, Segurança hídrica C."
+    },
+    {
+      "vec": "qualidade_ar",
+      "indicador": "Emissões atmosféricas (MP, SOx, NOx, TRS/odor) – alegação qualitativa, sem valores",
+      "gri": "305-7",
+      "escopo": "lencois_paulista",
+      "serie": [],
+      "citacao": "As mais baixas emissões atmosféricas do setor, sem percepção de odor",
+      "ano_relatorio": 2024,
+      "pagina": 12,
+      "pagina_impressa": "22-23",
+      "tipo": "qualitativo",
+      "observacao": "A mesma frase aparece no relatório de 2023 (p. 9). Nenhum dos três PDFs imprime emissões de MP, SOx, NOx, TRS ou COV; o GRI 305-7 e o SASB RR-PP-120a.1 são remetidos à Central de Indicadores. No relatório de 2024 a frase é seguida de \"1,7 mi tCO2e em 2024\", que é GEE, não poluente atmosférico local."
+    },
+    {
+      "vec": "clima",
+      "indicador": "Emissões de GEE – Escopo 1",
+      "gri": "305-1",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 597454.0,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2024,
+          "valor": 731362.8,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2025,
+          "valor": 976020.89,
+          "unidade": "tCO2e"
+        }
+      ],
+      "citacao": "Em 2025, a Bracell aumentou em aproximadamente 19,5% sua intensidade de emissões de GEE dos escopos 1 e 2 em relação a 2024",
+      "ano_relatorio": 2025,
+      "pagina": 89,
+      "pagina_impressa": "176-177",
+      "observacao": "Inventário corporativo (controle operacional): celulose e papel em SP e BA, florestas em SP, BA e MS e logística. Não há abertura por sítio; a organização inventariante é a Bracell SP Celulose Ltda."
+    },
+    {
+      "vec": "clima",
+      "indicador": "Emissões de GEE – Escopo 2 (localização)",
+      "gri": "305-2",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 9611.0,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2024,
+          "valor": 13213.63,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2025,
+          "valor": 23917.2,
+          "unidade": "tCO2e"
+        }
+      ],
+      "citacao": "Emissões (escopos 1, 2 e 3) (tCO2e) GRI 305-1, 305-2, 305-3",
+      "ano_relatorio": 2025,
+      "pagina": 89,
+      "pagina_impressa": "176-177"
+    },
+    {
+      "vec": "clima",
+      "indicador": "Emissões de GEE – Escopo 3",
+      "gri": "305-3",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 1094603.0,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2024,
+          "valor": 971739.41,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2025,
+          "valor": 888888.57,
+          "unidade": "tCO2e"
+        }
+      ],
+      "citacao": "Emissões (escopos 1, 2 e 3) (tCO2e) GRI 305-1, 305-2, 305-3",
+      "ano_relatorio": 2025,
+      "pagina": 89,
+      "pagina_impressa": "176-177",
+      "observacao": "REAPRESENTAÇÃO/ERRO: o relatório de 2024 (p. 98) imprime 917.739,41 para 2024; o de 2025 imprime 971.739,41, valor que fecha com o total (731.362,80 + 13.213,63 + 971.739,41 = 1.716.315,84) e com a declaração da RINA (971.739,415; rel. 2024, p. 109). O número de 2024 parece erro de digitação."
+    },
+    {
+      "vec": "clima",
+      "indicador": "Emissões de GEE – Escopo 3 (valor impresso no relatório de 2024)",
+      "gri": "305-3",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2022,
+          "valor": 935183.0,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2023,
+          "valor": 1094603.0,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2024,
+          "valor": 917739.41,
+          "unidade": "tCO2e"
+        }
+      ],
+      "citacao": "Em 2024, nossas remoções foram maiores do que as emissões.",
+      "ano_relatorio": 2024,
+      "pagina": 98,
+      "pagina_impressa": "194-195",
+      "observacao": "Ver registro anterior: 917.739,41 diverge de 971.739,41 (relatório de 2025 e declaração RINA)."
+    },
+    {
+      "vec": "clima",
+      "indicador": "Emissões de GEE – total dos escopos 1, 2 e 3",
+      "gri": "305-1/305-2/305-3",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 1701669.0,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2024,
+          "valor": 1716315.84,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2025,
+          "valor": 1888826.66,
+          "unidade": "tCO2e"
+        }
+      ],
+      "citacao": "Emissões (escopos 1, 2 e 3) (tCO2e) GRI 305-1, 305-2, 305-3",
+      "ano_relatorio": 2025,
+      "pagina": 89,
+      "pagina_impressa": "176-177"
+    },
+    {
+      "vec": "clima",
+      "indicador": "Emissões de GEE – série 2021-2023 (total | E1 | E2 | E3)",
+      "gri": "305-1/305-2/305-3",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2021,
+          "valor": 636549,
+          "unidade": "tCO2e",
+          "escopo1": 365172,
+          "escopo2": 35283,
+          "escopo3": 236094
+        },
+        {
+          "ano": 2022,
+          "valor": 1555114,
+          "unidade": "tCO2e",
+          "escopo1": 614673,
+          "escopo2": 5258,
+          "escopo3": 935183
+        },
+        {
+          "ano": 2023,
+          "valor": 1701669,
+          "unidade": "tCO2e",
+          "escopo1": 597454,
+          "escopo2": 9611,
+          "escopo3": 1094603
+        }
+      ],
+      "citacao": "Em 2023, o balanço de carbono da Bracell totalizou 4.355.619 tCO2e",
+      "ano_relatorio": 2023,
+      "pagina": 51,
+      "pagina_impressa": "100-101",
+      "observacao": "2021 é o ano de partida das linhas flexíveis de Lençóis Paulista; o relatório atribui o aumento do Escopo 2 em 2023 também à inclusão das bombas de captação de água da unidade de São Paulo."
+    },
+    {
+      "vec": "clima",
+      "indicador": "Emissões biogênicas LULUCF (colheita/manejo do eucalipto)",
+      "gri": "305-1",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2021,
+          "valor": 0,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2022,
+          "valor": 3793831,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2023,
+          "valor": 3940391,
+          "unidade": "tCO2e"
+        }
+      ],
+      "citacao": "Desse valor, 3.940.391 tCO2e são oriundos de emissões biogênicas LULUCF, do ciclo manejo do eucalipto, especificamente da colheita florestal",
+      "ano_relatorio": 2023,
+      "pagina": 51,
+      "pagina_impressa": "100-101"
+    },
+    {
+      "vec": "clima",
+      "indicador": "Emissões biogênicas LULUCF",
+      "gri": "305-1",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 3940391.0,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2024,
+          "valor": 2227222.45,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2025,
+          "valor": 11315321.66,
+          "unidade": "tCO2e"
+        }
+      ],
+      "citacao": "Balanço de carbono (tCO2e)",
+      "ano_relatorio": 2025,
+      "pagina": 89,
+      "pagina_impressa": "176-177",
+      "observacao": "Salto de 5 vezes entre 2024 e 2025, acompanhado de salto equivalente nas remoções, sem explicação metodológica no texto."
+    },
+    {
+      "vec": "clima",
+      "indicador": "Remoções biogênicas de CO2 (florestas plantadas e nativas)",
+      "gri": "305-5",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2021,
+          "valor": -5970852,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2022,
+          "valor": -1309842,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2023,
+          "valor": -1286441,
+          "unidade": "tCO2e"
+        }
+      ],
+      "citacao": "BALANÇO DE CARBONO (tCO2e) GRI 305-1, 305-2, 305-3",
+      "ano_relatorio": 2023,
+      "pagina": 51,
+      "pagina_impressa": "100-101"
+    },
+    {
+      "vec": "clima",
+      "indicador": "Remoções biogênicas de CO2 (florestas plantadas e nativas)",
+      "gri": "305-5",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": -1286441.0,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2024,
+          "valor": -4119009.65,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2025,
+          "valor": 14748445.83,
+          "unidade": "tCO2e",
+          "nota": "impresso sem sinal negativo"
+        }
+      ],
+      "citacao": "Balanço de carbono (tCO2e)",
+      "ano_relatorio": 2025,
+      "pagina": 89,
+      "pagina_impressa": "176-177",
+      "observacao": "2025 impresso como 14.748.445,83 (sem sinal); a declaração RINA confirma 14.748.445,830 tCO2e de remoção (p. 95). O destaque \"3,4 milhões de tCO2e de remoções\" (p. 27) corresponde ao líquido de remoções menos LULUCF."
+    },
+    {
+      "vec": "clima",
+      "indicador": "Saldo do balanço de carbono (emissões fósseis + LULUCF − remoções)",
+      "gri": "305-5",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2021,
+          "valor": -5334303,
+          "unidade": "tCO2e",
+          "fonte": "rel. 2023, p. 51"
+        },
+        {
+          "ano": 2022,
+          "valor": 4039103,
+          "unidade": "tCO2e",
+          "fonte": "rel. 2023, p. 51"
+        },
+        {
+          "ano": 2023,
+          "valor": 4355619.0,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2024,
+          "valor": -175471.36,
+          "unidade": "tCO2e"
+        },
+        {
+          "ano": 2025,
+          "valor": -1544297.51,
+          "unidade": "tCO2e"
+        }
+      ],
+      "citacao": "desconsideram-se as emissões dessas unidades, que juntas somam 103.659,33 tCO2e, obtendo-se o saldo anual de -1.647.956,84",
+      "ano_relatorio": 2025,
+      "pagina": 89,
+      "pagina_impressa": "176-177",
+      "observacao": "Valores de 2021 e 2022 vêm do relatório de 2023 (p. 51). Para a meta 2030 o saldo de 2025 exclui Papéis: -1.647.956,84 tCO2e. Saldo positivo = emissor líquido (2022 e 2023)."
+    },
+    {
+      "vec": "clima",
+      "indicador": "Remoções de 2024 por tipo de floresta (plantada | nativa | total bruto)",
+      "gri": "305-5",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 4119010,
+          "unidade": "tCO2e",
+          "plantadas": 2745849,
+          "nativas": 1373161
+        }
+      ],
+      "citacao": "nossas florestas plantadas removeram 2.745.849 tCO₂e e as florestas nativas que preservamos removeram 1.373.161 tCO₂e",
+      "ano_relatorio": 2024,
+      "pagina": 25,
+      "pagina_impressa": "48-49"
+    },
+    {
+      "vec": "clima",
+      "indicador": "Remoções de 2025 por tipo de floresta (plantada | nativa | total)",
+      "gri": "305-5",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2025,
+          "valor": 3.4,
+          "unidade": "milhões de tCO2e",
+          "plantadas": 1.8,
+          "nativas": 1.6
+        }
+      ],
+      "citacao": "Nossas florestas plantadas removeram 1,8 milhão de tCO2e e as florestas nativas que preservamos removeram 1,6 milhão de tCO2e",
+      "ano_relatorio": 2025,
+      "pagina": 27,
+      "pagina_impressa": "52-53",
+      "observacao": "Valores arredondados e líquidos; não comparáveis diretamente com os 4.119.010 tCO2e brutos de 2024."
+    },
+    {
+      "vec": "clima",
+      "indicador": "Intensidade de emissões de GEE, escopos 1 e 2 (KPI Bracell 2030)",
+      "gri": "305-4",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 0.174,
+          "unidade": "tCO2e/adt"
+        },
+        {
+          "ano": 2024,
+          "valor": 0.208,
+          "unidade": "tCO2e/adt"
+        },
+        {
+          "ano": 2025,
+          "valor": 0.255,
+          "unidade": "tCO2e/adt"
+        }
+      ],
+      "citacao": "Em 2025, a Bracell aumentou em aproximadamente 19,5% sua intensidade de emissões de GEE dos escopos 1 e 2 em relação a 2024",
+      "ano_relatorio": 2025,
+      "pagina": 89,
+      "pagina_impressa": "176-177",
+      "observacao": "Baseline 2020: 0,482; meta 2025: 0,141 (não atingida); meta 2030: 0,122 tCO2e/adt (rel. 2025, p. 81). 2022: 0,181 (rel. 2024, p. 98). Intensidade crescente desde 2023, atribuída a combustíveis fósseis na logística florestal e na indústria. Curiosidade a verificar: o relatório de 2023 (p. 51) mostra 0,4822 tCO2e/t como intensidade dos escopos 1, 2 e 3 em 2023, número igual ao baseline 2020 da meta de escopos 1 e 2."
+    },
+    {
+      "vec": "clima",
+      "indicador": "Balanço de carbono acumulado desde 2020 (KPI Bracell 2030: 25 MtCO2e removidos até 2030)",
+      "gri": "305-5",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 4.3,
+          "unidade": "MtCO2e acumulados 2020-2024",
+          "fonte": "rel. 2024, p. 94; meta 2024 era 22,19"
+        },
+        {
+          "ano": 2025,
+          "valor": 6,
+          "unidade": "MtCO2e acumulados 2020-2025",
+          "nota": "meta 2025 era 13,9"
+        }
+      ],
+      "citacao": "De 2020 a 2025, removemos 6 MtCO2e",
+      "ano_relatorio": 2025,
+      "pagina": 82,
+      "pagina_impressa": "162-163"
+    },
+    {
+      "vec": "clima",
+      "indicador": "CO2 biogênico do Escopo 1 (queima de biomassa/licor), conforme declarações de verificação",
+      "gri": "305-1",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 10810512.982,
+          "unidade": "tCO2e",
+          "fonte": "rel. 2023, p. 63"
+        },
+        {
+          "ano": 2024,
+          "valor": 9156105.507,
+          "unidade": "tCO2e",
+          "fonte": "rel. 2024, p. 109"
+        },
+        {
+          "ano": 2025,
+          "valor": 18096569.749,
+          "unidade": "tCO2e"
+        }
+      ],
+      "citacao": "Total de emissões verificadas em toda a organização, conforme abordagem de Controle Operacional",
+      "ano_relatorio": 2025,
+      "pagina": 95,
+      "pagina_impressa": "188-189"
+    },
+    {
+      "vec": "clima",
+      "indicador": "Energia gerada – São Paulo (apenas energia elétrica até 2023)",
+      "gri": "302-1",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2021,
+          "valor": 1784658.89,
+          "unidade": "GJ"
+        },
+        {
+          "ano": 2022,
+          "valor": 8896430.99,
+          "unidade": "GJ"
+        },
+        {
+          "ano": 2023,
+          "valor": 9387409.61,
+          "unidade": "GJ"
+        }
+      ],
+      "citacao": "Energia gerada (GJ)",
+      "ano_relatorio": 2023,
+      "pagina": 54,
+      "pagina_impressa": "106-107"
+    },
+    {
+      "vec": "clima",
+      "indicador": "Energia gerada – São Paulo (nova metodologia: todos os tipos de energia)",
+      "gri": "302-1",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 180045408.44,
+          "unidade": "GJ"
+        }
+      ],
+      "citacao": "O novo método inclui todos os tipos de energia consumidos nos processos produtivos",
+      "ano_relatorio": 2024,
+      "pagina": 99,
+      "pagina_impressa": "196-197",
+      "observacao": "Quebra de série: 2024 não é comparável com 2021-2023 (mudança de metodologia declarada). Papéis Sudeste: 380.731,13 GJ."
+    },
+    {
+      "vec": "clima",
+      "indicador": "Energia elétrica vendida (exportada à rede) – São Paulo",
+      "gri": "302-1",
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2021,
+          "valor": 438207.54,
+          "unidade": "GJ",
+          "fonte": "rel. 2023, p. 54"
+        },
+        {
+          "ano": 2022,
+          "valor": 3180704.16,
+          "unidade": "GJ"
+        },
+        {
+          "ano": 2023,
+          "valor": 3506216.24,
+          "unidade": "GJ"
+        },
+        {
+          "ano": 2024,
+          "valor": 2707612.52,
+          "unidade": "GJ"
+        }
+      ],
+      "citacao": "a redução da venda de energia pelo site de Lençóis Paulista (SP) se explica pela redução de",
+      "ano_relatorio": 2024,
+      "pagina": 100,
+      "pagina_impressa": "198-199",
+      "observacao": "A venda cai 23% em 2024 pelo aumento do consumo interno (entrada da fábrica de tissue). 2025: só o consolidado arredondado (2 milhões de GJ comercializados; rel. 2025, p. 91)."
+    },
+    {
+      "vec": "clima",
+      "indicador": "Energia elétrica comprada – São Paulo",
+      "gri": "302-1",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2021,
+          "valor": 608902.91,
+          "unidade": "GJ",
+          "fonte": "rel. 2023, p. 54"
+        },
+        {
+          "ano": 2022,
+          "valor": 112990.6,
+          "unidade": "GJ"
+        },
+        {
+          "ano": 2023,
+          "valor": 367038.0,
+          "unidade": "GJ"
+        },
+        {
+          "ano": 2024,
+          "valor": 332659.68,
+          "unidade": "GJ"
+        }
+      ],
+      "citacao": "Energia elétrica comprada (GJ)",
+      "ano_relatorio": 2024,
+      "pagina": 100,
+      "pagina_impressa": "198-199"
+    },
+    {
+      "vec": "clima",
+      "indicador": "Consumo de energia dentro da organização – São Paulo",
+      "gri": "302-1",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2022,
+          "valor": 5828717.43,
+          "unidade": "GJ"
+        },
+        {
+          "ano": 2023,
+          "valor": 6248231.36,
+          "unidade": "GJ"
+        },
+        {
+          "ano": 2024,
+          "valor": 177670455.6,
+          "unidade": "GJ",
+          "nota": "nova metodologia"
+        }
+      ],
+      "citacao": "Histórico do consumo de energia dentro da organização (GJ) GRI 302-1",
+      "ano_relatorio": 2024,
+      "pagina": 99,
+      "pagina_impressa": "196-197",
+      "observacao": "Quebra de série em 2024. 2021 (rel. 2023, p. 54): 1.955.354,26 GJ."
+    },
+    {
+      "vec": "clima",
+      "indicador": "Energia consumida por tipo em 2024 – São Paulo (não renováveis | renováveis | eletricidade e vapor)",
+      "gri": "302-1",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 180045408.44,
+          "unidade": "GJ",
+          "combustiveis_nao_renovaveis": 1312265.36,
+          "combustiveis_renovaveis": 64775904.8,
+          "eletricidade_aquecimento_vapor": 113957238.28,
+          "venda_excedente": 2707612.52
+        }
+      ],
+      "citacao": "Total de energia consumida dentro da organização, por tipo de energia (GJ) em 2024",
+      "ano_relatorio": 2024,
+      "pagina": 100,
+      "pagina_impressa": "198-199"
+    },
+    {
+      "vec": "clima",
+      "indicador": "Intensidade energética da operação industrial – São Paulo",
+      "gri": "302-3",
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 2.07,
+          "unidade": "GJ/adt"
+        }
+      ],
+      "citacao": "no estado de São Paulo foi de 2,07 GJ/adt",
+      "ano_relatorio": 2023,
+      "pagina": 54,
+      "pagina_impressa": "106-107",
+      "observacao": "Bahia: 3,27 GJ/adt. Base: energia elétrica."
+    },
+    {
+      "vec": "clima",
+      "indicador": "Energia renovável gerada – Bracell",
+      "gri": "302-1",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 197974875.12,
+          "unidade": "GJ",
+          "fonte": "rel. 2024, p. 100"
+        },
+        {
+          "ano": 2025,
+          "valor": 57,
+          "unidade": "milhões de GJ"
+        }
+      ],
+      "citacao": "No ano, geramos 57 milhões de GJ de energia renovável",
+      "ano_relatorio": 2025,
+      "pagina": 91,
+      "pagina_impressa": "180-181",
+      "observacao": "Inconsistência entre relatórios: 197,97 milhões de GJ \"de energia renovável\" em 2024 contra 57 milhões em 2025, e participação renovável de 39,72% (2024, p. 12) contra 90% (2025, p. 12), sem nota de reapresentação."
+    },
+    {
+      "vec": "outro",
+      "indicador": "Produção de celulose – São Paulo (fábrica de Lençóis Paulista)",
+      "gri": "RR-PP-000.A",
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 3012405,
+          "unidade": "t"
+        },
+        {
+          "ano": 2025,
+          "valor": 3,
+          "unidade": "milhões de t",
+          "fonte": "rel. 2025, p. 26"
+        }
+      ],
+      "citacao": "O valor considera a produção total de 471.817 toneladas na Bahia e 3.012.405 toneladas em São Paulo",
+      "ano_relatorio": 2023,
+      "pagina": 54,
+      "pagina_impressa": "106-107",
+      "observacao": "2024 não é divulgado (\"Por razão de confidencialidade, a Bracell não reporta dados de produção\", rel. 2024, p. 101); só a participação de 87%. Bahia: 471.817 t (2023) e 0,46 milhão de t (2025)."
+    },
+    {
+      "vec": "outro",
+      "indicador": "Participação das duas linhas flexíveis de Lençóis Paulista na produção de celulose da Bracell",
+      "gri": null,
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 80,
+          "unidade": "%",
+          "nota": "\"mais de 80%\"",
+          "fonte": "rel. 2023, p. 9"
+        },
+        {
+          "ano": 2024,
+          "valor": 87,
+          "unidade": "%",
+          "fonte": "rel. 2024, p. 12"
+        },
+        {
+          "ano": 2025,
+          "valor": 87,
+          "unidade": "%"
+        }
+      ],
+      "citacao": "87% da celulose produzida em 2025 foi fabricada nas duas linhas flexíveis do site de Lençóis Paulista (SP)",
+      "ano_relatorio": 2025,
+      "pagina": 12,
+      "pagina_impressa": "22-23"
+    },
+    {
+      "vec": "uso_do_solo",
+      "indicador": "Municípios paulistas com operação florestal sob manejo próprio da Bracell",
+      "gri": "2-6",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 115,
+          "unidade": "municípios",
+          "fonte": "rel. 2023, p. 8"
+        },
+        {
+          "ano": 2024,
+          "valor": 109,
+          "unidade": "municípios",
+          "fonte": "rel. 2024, p. 15"
+        },
+        {
+          "ano": 2025,
+          "valor": 77,
+          "unidade": "municípios"
+        }
+      ],
+      "citacao": "nossas operações florestais se distribuíram em 145 municípios, sendo 117 de manejo próprio da Bracell",
+      "ano_relatorio": 2025,
+      "pagina": 15,
+      "pagina_impressa": "28-29",
+      "observacao": "Critério muda entre anos: em 2024 contam-se \"as áreas de colheita de madeira realizada ao longo do ano\"; em 2023 fala-se em \"cidades\" com operações florestais. A queda de 109 para 77 pode ser de critério, não de base. Em 2025 há ainda 8 municípios paulistas só de compra de madeira. Nenhum relatório lista os municípios."
+    },
+    {
+      "vec": "uso_do_solo",
+      "indicador": "Municípios com operação florestal – total Bracell e compra de madeira",
+      "gri": "2-6",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 159,
+          "unidade": "municípios (SP 115, BA 41, SE 3)",
+          "fonte": "rel. 2023, p. 8"
+        },
+        {
+          "ano": 2024,
+          "valor": null,
+          "unidade": "manejo próprio: SP 109, BA 41, SE 3; compra de madeira: MG 14, MS 7, GO 2, PR 2",
+          "fonte": "rel. 2024, p. 15"
+        },
+        {
+          "ano": 2025,
+          "valor": 145,
+          "unidade": "municípios (manejo próprio 117: SP 77, BA 37, SE 3; compra de madeira 28: MG 12, SP 8, PR 4, MS 3, GO 1)"
+        }
+      ],
+      "citacao": "outros 28 nos quais adquirimos madeira, localizados nas regiões Centro-Oeste, Sudeste e Sul do Brasil",
+      "ano_relatorio": 2025,
+      "pagina": 15,
+      "pagina_impressa": "28-29",
+      "observacao": "A madeira para Lençóis Paulista vem também de MG, MS, GO e PR; volumes por origem não informados."
+    },
+    {
+      "vec": "uso_do_solo",
+      "indicador": "Parcela das áreas da operação florestal destinada à preservação e conservação de vegetação nativa",
+      "gri": "304-1",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 35,
+          "unidade": "%",
+          "nota": "\"mais de 35%\"",
+          "fonte": "rel. 2023, p. 47"
+        },
+        {
+          "ano": 2024,
+          "valor": 35,
+          "unidade": "%",
+          "nota": "\"mais de 35%\"",
+          "fonte": "rel. 2024, p. 14"
+        },
+        {
+          "ano": 2025,
+          "valor": 30,
+          "unidade": "%",
+          "nota": "\"mais de 30%\""
+        }
+      ],
+      "citacao": "Destinamos mais de 30% das áreas de nossa operação florestal à preservação e conservação da vegetação nativa",
+      "ano_relatorio": 2025,
+      "pagina": 16,
+      "pagina_impressa": "30-31",
+      "observacao": "Queda de \"mais de 35%\" para \"mais de 30%\" sem explicação. Nenhum relatório informa a área absoluta (ha) de eucalipto, de conservação ou total, nem a divisão por estado."
+    },
+    {
+      "vec": "biodiversidade",
+      "indicador": "Compromisso Um-Para-Um – hectares de conservação por hectare plantado de eucalipto",
+      "gri": "304-3",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2022,
+          "valor": 82,
+          "unidade": "%"
+        },
+        {
+          "ano": 2023,
+          "valor": 92,
+          "unidade": "%"
+        },
+        {
+          "ano": 2024,
+          "valor": 97,
+          "unidade": "%"
+        },
+        {
+          "ano": 2025,
+          "valor": 107,
+          "unidade": "%"
+        }
+      ],
+      "citacao": "Para cada 1 hectare de eucalipto plantado, a Bracell compromete-se a apoiar 1 hectare de áreas de conservação",
+      "ano_relatorio": 2025,
+      "pagina": 77,
+      "pagina_impressa": "152-153",
+      "observacao": "O numerador soma APP e reserva legal próprias com áreas PÚBLICAS apoiadas por termos de cooperação; o denominador (área plantada) não é divulgado."
+    },
+    {
+      "vec": "biodiversidade",
+      "indicador": "Áreas públicas de conservação apoiadas pelo Compromisso Um-Para-Um",
+      "gri": "304-3",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2022,
+          "valor": 67,
+          "unidade": "mil ha",
+          "fonte": "rel. 2025, p. 72"
+        },
+        {
+          "ano": 2023,
+          "valor": 105,
+          "unidade": "mil ha",
+          "nota": "\"mais de 105 mil\"",
+          "fonte": "rel. 2023, p. 3"
+        },
+        {
+          "ano": 2024,
+          "valor": 186,
+          "unidade": "mil ha",
+          "fonte": "rel. 2024, p. 83"
+        },
+        {
+          "ano": 2025,
+          "valor": 301,
+          "unidade": "mil ha"
+        }
+      ],
+      "citacao": "301 mil hectares de áreas públicas de conservação",
+      "ano_relatorio": 2025,
+      "pagina": 77,
+      "pagina_impressa": "152-153",
+      "observacao": "Em 2025: 13 UCs em São Paulo, 6 em Mato Grosso do Sul e 1 na Bahia. Muitas UCs apoiadas ficam fora da área de influência da fábrica (ex.: Pantanal do Rio Negro, Carlos Botelho)."
+    },
+    {
+      "vec": "biodiversidade",
+      "indicador": "Área e número de unidades de conservação apoiadas no estado de São Paulo (Um-Para-Um)",
+      "gri": "304-3",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 69,
+          "unidade": "mil ha",
+          "nota": "\"mais de 69 mil hectares\", 11 UCs"
+        },
+        {
+          "ano": 2025,
+          "valor": 13,
+          "unidade": "UCs",
+          "fonte": "rel. 2025, p. 77"
+        }
+      ],
+      "citacao": "o Compromisso Um-Para-Um já contempla mais de 69 mil hectares, abrangendo 11 unidades de conservação",
+      "ano_relatorio": 2024,
+      "pagina": 86,
+      "pagina_impressa": "170-171",
+      "observacao": "UCs paulistas listadas (rel. 2024, p. 88): EE Sebastião Aleixo e RVS Aimorés (Bauru), EE Caetetus (Gália), EE Santa Bárbara (Águas de Santa Bárbara), EE Barreiro Rico (Anhembi), PE Carlos Botelho (São Miguel Arcanjo), PE Nascentes do Paranapanema (Capão Bonito), EE Avaré, EE Paranapanema, EE Angatuba, EE Itapeva."
+    },
+    {
+      "vec": "biodiversidade",
+      "indicador": "Áreas de Alto Valor de Conservação (AVC) identificadas",
+      "gri": "304-1",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 2,
+          "unidade": "AVCs em SP",
+          "nota": "seis na Bahia"
+        }
+      ],
+      "citacao": "temos identificadas duas AVCs no estado de São Paulo e seis na Bahia",
+      "ano_relatorio": 2023,
+      "pagina": 47,
+      "pagina_impressa": "92-93",
+      "observacao": "Sem nome, área ou localização. O relatório informa que as AVCs estavam em revisão pela expansão florestal (critérios Proforest). Não há atualização em 2024 nem em 2025."
+    },
+    {
+      "vec": "biodiversidade",
+      "indicador": "Restauração de áreas degradadas nas operações de São Paulo",
+      "gri": "304-3",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 188,
+          "unidade": "ha (atividades no ano)",
+          "fonte": "rel. 2023, p. 47"
+        },
+        {
+          "ano": 2025,
+          "valor": 569,
+          "unidade": "ha em restauração (estoque, \"aproximadamente\")"
+        }
+      ],
+      "citacao": "a Bracell possui aproximadamente 569 hectares em restauração em São Paulo",
+      "ano_relatorio": 2025,
+      "pagina": 78,
+      "pagina_impressa": "154-155"
+    },
+    {
+      "vec": "biodiversidade",
+      "indicador": "Áreas de soltura de animais silvestres (Asas) certificadas",
+      "gri": "304-3",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 3,
+          "unidade": "áreas",
+          "nota": "baseline"
+        },
+        {
+          "ano": 2024,
+          "valor": 4,
+          "unidade": "áreas"
+        },
+        {
+          "ano": 2025,
+          "valor": 5,
+          "unidade": "áreas",
+          "nota": "4 na Bahia e 1 em Bauru (SP)"
+        }
+      ],
+      "citacao": "Uma delas, localizada em Bauru, já recebeu certificação oficial",
+      "ano_relatorio": 2025,
+      "pagina": 76,
+      "pagina_impressa": "150-151"
+    },
+    {
+      "vec": "biodiversidade",
+      "indicador": "Nota CDP – Florestas",
+      "gri": null,
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": "B",
+          "unidade": "nota CDP"
+        },
+        {
+          "ano": 2025,
+          "valor": "B",
+          "unidade": "nota CDP"
+        }
+      ],
+      "citacao": "Em 2025, recebemos as notas reportadas na tabela abaixo",
+      "ano_relatorio": 2025,
+      "pagina": 25,
+      "pagina_impressa": "48-49"
+    },
+    {
+      "vec": "uso_do_solo",
+      "indicador": "Inimigos naturais produzidos para controle biológico nas florestas de eucalipto (SP, BA e MS)",
+      "gri": null,
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 95,
+          "unidade": "milhões"
+        },
+        {
+          "ano": 2025,
+          "valor": 145,
+          "unidade": "milhões"
+        }
+      ],
+      "citacao": "Esse controle biológico já diminuiu em 80% o uso de defensivos químicos",
+      "ano_relatorio": 2025,
+      "pagina": 18,
+      "pagina_impressa": "34-35",
+      "observacao": "Volume de defensivos aplicados (kg de ingrediente ativo) não é informado, embora o relatório de 2023 liste \"riscos à saúde por uso de defensivos agrícolas\" entre os impactos às comunidades."
+    },
+    {
+      "vec": "malha_viaria",
+      "indicador": "Parcela da celulose de Lençóis Paulista levada por caminhão até o terminal rodoferroviário de Pederneiras (e daí por trem a Santos)",
+      "gri": "2-6",
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 98,
+          "unidade": "%",
+          "fonte": "rel. 2024, p. 17"
+        },
+        {
+          "ano": 2025,
+          "valor": 92,
+          "unidade": "%",
+          "nota": "\"cerca de\""
+        }
+      ],
+      "citacao": "Cerca de 92% do volume de celulose expedido é transportado do Distrito Industrial de Lençóis Paulista (SP) até o terminal rodoferroviário de Pederneiras (SP)",
+      "ano_relatorio": 2025,
+      "pagina": 20,
+      "pagina_impressa": "38-39",
+      "observacao": "Frota de caminhões própria; vagões próprios e locomotivas do concessionário. Distância, rota (rodovias usadas), número de viagens/dia e tonelagem não informados. Bases diferentes: \"produzido\" (2024) e \"expedido\" (2025)."
+    },
+    {
+      "vec": "malha_viaria",
+      "indicador": "Viagens de caminhão evitadas pelo modal ferroviário Pederneiras–Santos",
+      "gri": "2-6",
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2025,
+          "valor": 46,
+          "unidade": "mil viagens",
+          "nota": "\"mais de\""
+        }
+      ],
+      "citacao": "Em 2025, o uso desse modal logístico evitou mais de 46 mil viagens de caminhão",
+      "ano_relatorio": 2025,
+      "pagina": 20,
+      "pagina_impressa": "38-39",
+      "observacao": "Viagens evitadas no trecho longo; as viagens efetivamente feitas no trecho Lençóis–Pederneiras não são informadas."
+    },
+    {
+      "vec": "malha_viaria",
+      "indicador": "Celulose de Lençóis Paulista transportada em contêiner por caminhão",
+      "gri": "2-6",
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 2,
+          "unidade": "%",
+          "nota": "ao mercado doméstico",
+          "fonte": "rel. 2024, p. 17"
+        },
+        {
+          "ano": 2025,
+          "valor": 1.7,
+          "unidade": "%",
+          "nota": "até o Porto de Santos"
+        }
+      ],
+      "citacao": "1,7% são transportados por meio de contêineres, via caminhões, até o Porto de Santos (SP)",
+      "ano_relatorio": 2025,
+      "pagina": 20,
+      "pagina_impressa": "38-39"
+    },
+    {
+      "vec": "malha_viaria",
+      "indicador": "Exportação da celulose paulista em navios breakbulk pelo terminal próprio no Porto de Santos",
+      "gri": "2-6",
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 90,
+          "unidade": "%",
+          "fonte": "rel. 2024, p. 17"
+        },
+        {
+          "ano": 2025,
+          "valor": 98,
+          "unidade": "%",
+          "nota": "\"cerca de\""
+        }
+      ],
+      "citacao": "cerca de 98% da celulose foi exportada, em 2025, em navios breakbulks",
+      "ano_relatorio": 2025,
+      "pagina": 20,
+      "pagina_impressa": "38-39"
+    },
+    {
+      "vec": "malha_viaria",
+      "indicador": "Tissue de Lençóis Paulista: contêineres exportados por caminhão terceirizado até Santos",
+      "gri": "2-6",
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 1.8,
+          "unidade": "mil contêineres"
+        },
+        {
+          "ano": 2025,
+          "valor": 6,
+          "unidade": "mil contêineres",
+          "nota": "\"aproximadamente\""
+        }
+      ],
+      "citacao": "ampliamos o volume exportado de 1,8 mil para aproximadamente 6 mil contêineres",
+      "ano_relatorio": 2025,
+      "pagina": 20,
+      "pagina_impressa": "38-39",
+      "observacao": "Em 2025, cerca de 70% do volume de jumbo rolls sai em contêiner para exportação e cerca de 30% por rodovia (24% mercado doméstico, 6% América Latina). Tráfego novo, em frota terceirizada, somado ao da celulose."
+    },
+    {
+      "vec": "malha_viaria",
+      "indicador": "Eficiência da frota própria de caminhões (consumo de diesel)",
+      "gri": "302-1",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 2.57,
+          "unidade": "km/l"
+        },
+        {
+          "ano": 2024,
+          "valor": 2.76,
+          "unidade": "km/l"
+        }
+      ],
+      "citacao": "atingimos a melhor eficiência energética da frota própria, alcançando média geral de 2,76 km/l no consumo de diesel, versus 2,57 km/l em 2023",
+      "ano_relatorio": 2024,
+      "pagina": 17,
+      "pagina_impressa": "32-33"
+    },
+    {
+      "vec": "malha_viaria",
+      "indicador": "Caminhões elétricos em teste no trecho fábrica–Pederneiras",
+      "gri": "305-5",
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 33.2,
+          "unidade": "mil t transportadas",
+          "km_rodados_mil": 91.5,
+          "fonte": "rel. 2024, p. 100"
+        },
+        {
+          "ano": 2025,
+          "valor": 17,
+          "unidade": "mil km (um caminhão)",
+          "tco2e_evitadas": 16
+        }
+      ],
+      "citacao": "testamos um caminhão elétrico que percorreu 17 mil km, evitando a emissão de 16 tCO2e",
+      "ano_relatorio": 2025,
+      "pagina": 90,
+      "pagina_impressa": "178-179",
+      "observacao": "Novo caminhão leva 52 t, contra 28-30 t dos anteriores (rel. 2025, p. 90): mais carga por eixo/viagem, com efeito sobre pavimento não discutido."
+    },
+    {
+      "vec": "malha_viaria",
+      "indicador": "Transporte de madeira (floresta → fábrica) – impacto reconhecido, sem indicador",
+      "gri": "413-2",
+      "escopo": "sao_paulo",
+      "serie": [],
+      "citacao": "destacam-se odores, ruídos, poeira por tráfego de caminhões, máquinas e equipamentos, degradação de estradas, além de riscos à saúde por uso de defensivos agrícolas",
+      "ano_relatorio": 2023,
+      "pagina": 35,
+      "pagina_impressa": "68-69",
+      "tipo": "qualitativo",
+      "observacao": "Único trecho dos três PDFs que nomeia os impactos reais sobre comunidades. Não há volume de madeira, raio médio, número de viagens, rotas, municípios atravessados nem estradas mantidas."
+    },
+    {
+      "vec": "comunidades",
+      "indicador": "Investimento social – Bracell Social",
+      "gri": "203-1",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2021,
+          "valor": 4133173,
+          "unidade": "R$",
+          "fonte": "rel. 2023, p. 36"
+        },
+        {
+          "ano": 2022,
+          "valor": 4434934.23,
+          "unidade": "R$",
+          "fonte": "rel. 2024, p. 69"
+        },
+        {
+          "ano": 2023,
+          "valor": 9039549.32,
+          "unidade": "R$"
+        },
+        {
+          "ano": 2024,
+          "valor": 8471107.89,
+          "unidade": "R$"
+        },
+        {
+          "ano": 2025,
+          "valor": 9992386.45,
+          "unidade": "R$"
+        }
+      ],
+      "citacao": "R$ 9,9 milhões em projetos de Educação, de Estar Bem e de Empoderamento",
+      "ano_relatorio": 2025,
+      "pagina": 59,
+      "pagina_impressa": "116-117",
+      "observacao": "Tabela na p. 61 do relatório de 2025. Sem divisão por estado ou município; não é possível isolar o investido em Lençóis Paulista e região."
+    },
+    {
+      "vec": "comunidades",
+      "indicador": "Pessoas alcançadas pelo Bracell Social",
+      "gri": "203-1",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2021,
+          "valor": 102065,
+          "unidade": "pessoas",
+          "fonte": "rel. 2023, p. 36"
+        },
+        {
+          "ano": 2022,
+          "valor": 121840,
+          "unidade": "pessoas",
+          "fonte": "rel. 2023, p. 36"
+        },
+        {
+          "ano": 2023,
+          "valor": 164008,
+          "unidade": "pessoas"
+        },
+        {
+          "ano": 2024,
+          "valor": 152140,
+          "unidade": "pessoas"
+        },
+        {
+          "ano": 2025,
+          "valor": 159827,
+          "unidade": "pessoas"
+        }
+      ],
+      "citacao": "Os eventos do Casa Bracell Social consideram iniciativas sociais da Bracell direcionadas às comunidades locais",
+      "ano_relatorio": 2025,
+      "pagina": 61,
+      "pagina_impressa": "120-121",
+      "observacao": "O relatório de 2024 (p. 69) imprime 152.138 para 2024; o de 2025 imprime 152.140 (soma das três linhas)."
+    },
+    {
+      "vec": "comunidades",
+      "indicador": "Número de projetos do Bracell Social",
+      "gri": "203-1",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2021,
+          "valor": 26,
+          "unidade": "projetos",
+          "fonte": "rel. 2023, p. 36"
+        },
+        {
+          "ano": 2022,
+          "valor": 31,
+          "unidade": "projetos",
+          "fonte": "rel. 2023, p. 36"
+        },
+        {
+          "ano": 2023,
+          "valor": 39,
+          "unidade": "projetos",
+          "fonte": "rel. 2024, p. 69"
+        },
+        {
+          "ano": 2024,
+          "valor": 34,
+          "unidade": "projetos"
+        },
+        {
+          "ano": 2025,
+          "valor": 28,
+          "unidade": "projetos",
+          "fonte": "rel. 2025, p. 61"
+        }
+      ],
+      "citacao": "Número de projetos (Bracell Social)",
+      "ano_relatorio": 2024,
+      "pagina": 69,
+      "pagina_impressa": "136-137",
+      "observacao": "DIVERGÊNCIA: a tabela do relatório de 2025 (p. 61) traz na linha TOTAL 31 (2023), 39 (2024) e 28 (2025), mas as linhas por pilar somam 39 em 2023 (11+10+18) e 34 em 2024 (10+9+15), como no relatório de 2024. A linha de totais de 2025 parece deslocada um ano."
+    },
+    {
+      "vec": "comunidades",
+      "indicador": "Iniciativa \"Relacionamento – TI Araribá\" (projetos | pessoas alcançadas | investimento)",
+      "gri": "411-1",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2025,
+          "valor": 403036.0,
+          "unidade": "R$",
+          "projetos": 1,
+          "pessoas_alcancadas": 55
+        }
+      ],
+      "citacao": "As iniciativas para a comunidade indígena Araribá são focadas em atividades de escuta e engajamento da comunidade local",
+      "ano_relatorio": 2025,
+      "pagina": 61,
+      "pagina_impressa": "120-121",
+      "observacao": "Primeira vez que a TI Araribá aparece na tabela de investimento social (não há linha em 2023 nem 2024). Atribuição das colunas conferida pelo layout da tabela."
+    },
+    {
+      "vec": "comunidades",
+      "indicador": "Casa Bracell Social (Lençóis Paulista) – público e investimento",
+      "gri": "203-1",
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2025,
+          "valor": 1347,
+          "unidade": "beneficiários diretos",
+          "visitantes": "mais de 4 mil",
+          "investimento_rs": 395000.0
+        }
+      ],
+      "citacao": "o espaço recebeu mais de 4 mil pessoas, dos quais 1.347 foram beneficiários diretos",
+      "ano_relatorio": 2025,
+      "pagina": 60,
+      "pagina_impressa": "118-119",
+      "observacao": "Investimento de R$ 395.000,00 na tabela da p. 61. Inaugurada em 13/11/2024."
+    },
+    {
+      "vec": "comunidades",
+      "indicador": "Fornecedores contratados localmente – operações de São Paulo (celulose e papel)",
+      "gri": "204-1",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 91,
+          "unidade": "%",
+          "fonte": "rel. 2024, p. 80"
+        },
+        {
+          "ano": 2025,
+          "valor": 69,
+          "unidade": "%"
+        }
+      ],
+      "citacao": "Contratamos localmente 69% dos fornecedores de São Paulo",
+      "ano_relatorio": 2025,
+      "pagina": 69,
+      "pagina_impressa": "136-137",
+      "observacao": "Queda de 91% para 69% sem explicação nem definição de \"local\". Fornecedores cadastrados/ativos em SP: 1.914 (2024) e 1.513 (2025)."
+    },
+    {
+      "vec": "comunidades",
+      "indicador": "Aumento da renda das famílias em projetos de geração de renda (KPI Bracell 2030)",
+      "gri": "203-2",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2025,
+          "valor": 10,
+          "unidade": "%",
+          "nota": "desde 2023; meta 2025 era 4%; meta 2030 é 20%"
+        }
+      ],
+      "citacao": "O baseline da meta considera o incremento da renda média mensal de todos os projetos em 2023, qual seja de R$ 1.240,00",
+      "ano_relatorio": 2025,
+      "pagina": 46,
+      "pagina_impressa": "90-91",
+      "observacao": "O relatório de 2024 destaca \"70,54% de aumento na renda\" (p. 25), métrica aparentemente distinta e não conciliada."
+    },
+    {
+      "vec": "comunidades",
+      "indicador": "Empregados próprios – São Paulo Celulose (inclui floresta, indústria e logística)",
+      "gri": "2-7",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2022,
+          "valor": 4127,
+          "unidade": "empregados",
+          "mulheres": 715,
+          "homens": 3412,
+          "fonte": "rel. 2024, p. 59"
+        },
+        {
+          "ano": 2023,
+          "valor": 5487,
+          "unidade": "empregados",
+          "mulheres": 986,
+          "homens": 4501
+        },
+        {
+          "ano": 2024,
+          "valor": 6578,
+          "unidade": "empregados",
+          "mulheres": 1313,
+          "homens": 5265
+        },
+        {
+          "ano": 2025,
+          "valor": 7053,
+          "unidade": "empregados",
+          "mulheres": 1332,
+          "homens": 5721
+        }
+      ],
+      "citacao": "Nas unidades de negócio de celulose, totalizamos 8.948 colaboradores próprios",
+      "ano_relatorio": 2025,
+      "pagina": 49,
+      "pagina_impressa": "96-97",
+      "observacao": "Sem abertura por município (Lençóis Paulista e demais) nem por floresta/indústria."
+    },
+    {
+      "vec": "comunidades",
+      "indicador": "Empregados próprios – Papéis Sudeste (tissue, Lençóis Paulista e escritório de São Paulo)",
+      "gri": "2-7",
+      "escopo": "lencois_paulista",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 619,
+          "unidade": "empregados",
+          "mulheres": 143,
+          "homens": 476
+        },
+        {
+          "ano": 2025,
+          "valor": 522,
+          "unidade": "empregados",
+          "mulheres": 122,
+          "homens": 400
+        }
+      ],
+      "citacao": "Número de empregados por região e gênero GRI 2-7",
+      "ano_relatorio": 2025,
+      "pagina": 49,
+      "pagina_impressa": "96-97"
+    },
+    {
+      "vec": "comunidades",
+      "indicador": "Empregados próprios – total Bracell",
+      "gri": "2-7",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2022,
+          "valor": 5905,
+          "unidade": "empregados",
+          "fonte": "rel. 2024, p. 59"
+        },
+        {
+          "ano": 2023,
+          "valor": 7391,
+          "unidade": "empregados",
+          "nota": "tabela imprime 7.931",
+          "fonte": "rel. 2023, p. 5"
+        },
+        {
+          "ano": 2024,
+          "valor": 10235,
+          "unidade": "empregados"
+        },
+        {
+          "ano": 2025,
+          "valor": 10533,
+          "unidade": "empregados"
+        }
+      ],
+      "citacao": "Número de empregados por região e gênero GRI 2-7",
+      "ano_relatorio": 2025,
+      "pagina": 49,
+      "pagina_impressa": "96-97",
+      "observacao": "ERRO DE IMPRESSÃO: as tabelas de 2024 (p. 59) e 2025 (p. 49) trazem 7.931 como total de 2023, mas as parcelas (1.904 + 5.487; 1.456 + 5.935) somam 7.391, valor que o relatório de 2023 confirma no texto (p. 5)."
+    },
+    {
+      "vec": "comunidades",
+      "indicador": "Trabalhadores terceiros atuantes nas operações de celulose e papel",
+      "gri": "2-8",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 17350,
+          "unidade": "terceiros"
+        }
+      ],
+      "citacao": "10.235 colaboradores próprios (8.547 da Bracell e 1.673 da Bracell Papéis) e 17.350 terceiros atuantes diretamente nas operações de celulose e papel",
+      "ano_relatorio": 2024,
+      "pagina": 24,
+      "pagina_impressa": "46-47",
+      "observacao": "Único número de terceiros nos três PDFs; sem abertura por estado. Inconsistência interna: 8.547 + 1.673 = 10.220, e a p. 58 fala em 1.688 na Bracell Papéis."
+    },
+    {
+      "vec": "outro",
+      "indicador": "Resíduos destinados a aterro – São Paulo",
+      "gri": "306-5",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 260147.71,
+          "unidade": "t",
+          "nota": "florestal + industrial, classes I e II",
+          "fonte": "rel. 2023, p. 41"
+        },
+        {
+          "ano": 2024,
+          "valor": 84836.39,
+          "unidade": "t",
+          "nota": "resíduo industrial; categoria lida pela cor do gráfico",
+          "fonte": "rel. 2024, p. 79"
+        },
+        {
+          "ano": 2025,
+          "valor": 111647.81,
+          "unidade": "t",
+          "nota": "florestal 35,53 + industrial 111.612,28"
+        }
+      ],
+      "citacao": "Total de resíduos gerados e destinados para aterro, por unidade de negócio e operação em 2025",
+      "ano_relatorio": 2025,
+      "pagina": 68,
+      "pagina_impressa": "134-135",
+      "observacao": "Em 2025, 30,48% dos resíduos gerados em SP foram para aterro. O relatório não identifica os aterros (próprio ou de terceiros, município)."
+    },
+    {
+      "vec": "outro",
+      "indicador": "Resíduos gerados – São Paulo",
+      "gri": "306-3",
+      "escopo": "sao_paulo",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 268716.04,
+          "unidade": "t",
+          "nota": "resíduo industrial, soma das destinações",
+          "fonte": "rel. 2024, p. 79"
+        },
+        {
+          "ano": 2025,
+          "valor": 366350.44,
+          "unidade": "t",
+          "nota": "florestal 280,83 + industrial 366.069,61"
+        }
+      ],
+      "citacao": "Total de resíduos gerados e destinados para aterro, por unidade de negócio e operação em 2025",
+      "ano_relatorio": 2025,
+      "pagina": 68,
+      "pagina_impressa": "134-135"
+    },
+    {
+      "vec": "outro",
+      "indicador": "Resíduos destinados a aterro – total Bracell (celulose)",
+      "gri": "306-5",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2023,
+          "valor": 271553.87,
+          "unidade": "t",
+          "fonte": "rel. 2023, p. 41"
+        },
+        {
+          "ano": 2024,
+          "valor": 98961.37,
+          "unidade": "t",
+          "fonte": "rel. 2024, p. 79"
+        },
+        {
+          "ano": 2025,
+          "valor": 123402.92,
+          "unidade": "t"
+        }
+      ],
+      "citacao": "Total de resíduos gerados e destinados para aterro, por unidade de negócio e operação em 2025",
+      "ano_relatorio": 2025,
+      "pagina": 68,
+      "pagina_impressa": "134-135",
+      "observacao": "DIVERGÊNCIAS: (a) o relatório de 2024 também imprime \"260.147 t em 2023 e 85.612 t em 2024\" (p. 25), diferente de 271.553,87 e 98.961,37 (p. 79); (b) o relatório de 2025 imprime 125.822,92 t para 2025 nos destaques (p. 27) e 123.402,92 t na tabela (p. 68)."
+    },
+    {
+      "vec": "outro",
+      "indicador": "Resíduos sólidos industriais classe II enviados a aterro por tonelada de celulose (KPI Bracell 2030)",
+      "gri": "306-5",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2020,
+          "valor": 51.7,
+          "unidade": "kg/adt",
+          "nota": "baseline"
+        },
+        {
+          "ano": 2024,
+          "valor": 27.1,
+          "unidade": "kg/adt"
+        },
+        {
+          "ano": 2025,
+          "valor": 33.1,
+          "unidade": "kg/adt"
+        },
+        {
+          "ano": 2025,
+          "valor": 22.5,
+          "unidade": "kg/adt",
+          "nota": "meta 2025 (não atingida)"
+        },
+        {
+          "ano": 2030,
+          "valor": 5,
+          "unidade": "kg/adt",
+          "nota": "meta 2030"
+        }
+      ],
+      "citacao": "Redução de 90% nos resíduos sólidos industriais classe II enviados para aterros",
+      "ano_relatorio": 2025,
+      "pagina": 63,
+      "pagina_impressa": "124-125"
+    },
+    {
+      "vec": "outro",
+      "indicador": "Recuperação química de cal e soda (KPI Bracell 2030)",
+      "gri": "306-2",
+      "escopo": "consolidado",
+      "serie": [
+        {
+          "ano": 2024,
+          "valor": 96.2,
+          "unidade": "%"
+        },
+        {
+          "ano": 2025,
+          "valor": 95.8,
+          "unidade": "%"
+        },
+        {
+          "ano": 2030,
+          "valor": 97,
+          "unidade": "%",
+          "nota": "meta"
+        }
+      ],
+      "citacao": "Em 2025, atingimos 95,8%",
+      "ano_relatorio": 2025,
+      "pagina": 68,
+      "pagina_impressa": "134-135"
+    }
+  ],
+  "sitio_lencois": {
+    "capacidade_producao": [
+      {
+        "texto": "Capacidade industrial de celulose da Bracell (duas fábricas; as linhas flexíveis de Lençóis respondem por 87% da produção)",
+        "valor": 3,
+        "unidade": "milhões de t/ano de celulose kraft OU 2 milhões de t/ano de celulose solúvel",
+        "citacao": "produzir, por ano, até 3 milhões de toneladas de celulose kraft ou 2 milhões de toneladas de celulose solúvel",
+        "escopo": "consolidado",
+        "pagina": 11,
+        "pagina_impressa": "20-21",
+        "ano_relatorio": 2025,
+        "observacao": "Capacidade declarada para a empresa, não só para Lençóis; a capacidade licenciada do sítio não é informada."
+      },
+      {
+        "texto": "Produção de celulose em São Paulo em 2025",
+        "valor": 3,
+        "unidade": "milhões de t",
+        "citacao": "produzimos 0,46 milhão de toneladas na unidade da Bahia e 3 milhões de toneladas em São Paulo",
+        "escopo": "lencois_paulista",
+        "pagina": 26,
+        "pagina_impressa": "50-51",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Produção de celulose em São Paulo em 2023",
+        "valor": 3012405,
+        "unidade": "t",
+        "citacao": "O valor considera a produção total de 471.817 toneladas na Bahia e 3.012.405 toneladas em São Paulo",
+        "escopo": "lencois_paulista",
+        "pagina": 54,
+        "pagina_impressa": "106-107",
+        "ano_relatorio": 2023
+      },
+      {
+        "texto": "Duas linhas flexíveis (kraft/solúvel), construídas no Projeto Star, em operação desde agosto de 2021 e projetadas segundo o BREF/BAT europeu",
+        "citacao": "As duas linhas flexíveis de Lençóis Paulista (SP), em operação desde agosto de 2021",
+        "escopo": "lencois_paulista",
+        "pagina": 9,
+        "pagina_impressa": "16-17",
+        "ano_relatorio": 2023
+      },
+      {
+        "texto": "Capacidade de papel tissue da Bracell Papéis (quatro fábricas: Lençóis Paulista, Feira de Santana, São Gonçalo dos Campos e Pombos)",
+        "valor": 300,
+        "unidade": "mil t/ano de papel",
+        "citacao": "nossas fábricas possuem capacidade para produzir 300 mil toneladas por ano",
+        "escopo": "consolidado",
+        "pagina": 11,
+        "pagina_impressa": "20-21",
+        "ano_relatorio": 2025,
+        "observacao": "Capacidade da unidade de Lençóis não é separada."
+      },
+      {
+        "texto": "Fábrica de tissue no mesmo sítio: quatro máquinas de papel de dupla largura e três rebobinadeiras; operação total desde abril de 2024; nova máquina de produtos em rolo em 2025",
+        "valor": 4,
+        "unidade": "máquinas de papel tissue",
+        "citacao": "Quatro máquinas de papel Tissue de dupla largura",
+        "escopo": "lencois_paulista",
+        "pagina": 14,
+        "pagina_impressa": "26-27",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "100% da celulose produzida em Lençóis Paulista é destinada à exportação (2025)",
+        "valor": 100,
+        "unidade": "%",
+        "citacao": "E 100% dessa produção é destinada à exportação",
+        "escopo": "lencois_paulista",
+        "pagina": 20,
+        "pagina_impressa": "38-39",
+        "ano_relatorio": 2025,
+        "observacao": "Frase ligada à parcela transportada em contêiner; a p. 11 mostra os destinos da celulose paulista por região."
+      }
+    ],
+    "captacoes": [
+      {
+        "texto": "Fontes da fábrica: seis poços tubulares e captação superficial no Rio Tietê, a 22 km da fábrica; há também captação de água de chuva",
+        "valor": 22,
+        "unidade": "km (distância da captação)",
+        "citacao": "É proveniente de seis poços tubulares e de água superficial do Rio Tietê, localizados a 22 km da fábrica",
+        "escopo": "lencois_paulista",
+        "pagina": 74,
+        "pagina_impressa": "146-147",
+        "ano_relatorio": 2024,
+        "observacao": "Ponto de captação (município, trecho/reservatório do Tietê), vazão outorgada e aquífero explotado não informados."
+      },
+      {
+        "texto": "Captação industrial de São Paulo Celulose em 2025 (Tietê + poços, sem separação por fonte)",
+        "valor": 57277,
+        "unidade": "ML",
+        "citacao": "seis poços subterrâneos e uma captação superficial no Rio Tietê",
+        "escopo": "lencois_paulista",
+        "pagina": 65,
+        "pagina_impressa": "128-129",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Captação atribuída à fábrica de tissue (Papéis Sudeste) em 2025, pela mesma captação da celulose",
+        "valor": 1232,
+        "unidade": "ML",
+        "escopo": "lencois_paulista",
+        "pagina": 65,
+        "pagina_impressa": "128-129",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Captação subterrânea nos dois viveiros paulistas: um no sítio de Lençóis Paulista e outro em Avaí (SP)",
+        "citacao": "captação de água subterrânea em nossos dois viveiros localizados em São Paulo, um no site de Lençóis Paulista (SP) e outro no município de Avaí",
+        "escopo": "sao_paulo",
+        "pagina": 74,
+        "pagina_impressa": "146-147",
+        "ano_relatorio": 2024,
+        "observacao": "Avaí é o município da Terra Indígena Araribá; volume do viveiro não informado."
+      },
+      {
+        "texto": "A fábrica de tissue reaproveita a água contida na polpa, recebida por tubulação da fábrica de celulose",
+        "citacao": "utilizamos a água contida na própria polpa do produto, que é transportada de uma unidade a outra por meio de tubulação",
+        "escopo": "lencois_paulista",
+        "pagina": 75,
+        "pagina_impressa": "148-149",
+        "ano_relatorio": 2024
+      },
+      {
+        "texto": "Captação de água por tonelada de celulose (consolidado SP + BA) em 2025",
+        "valor": 19.9,
+        "unidade": "m³/adt",
+        "citacao": "19,9 m³/adt de água captada por tonelada de celulose produzida",
+        "escopo": "consolidado",
+        "pagina": 12,
+        "pagina_impressa": "22-23",
+        "ano_relatorio": 2025
+      }
+    ],
+    "lancamento_efluentes": [
+      {
+        "texto": "Corpo receptor: Rio Tietê. ETE única para celulose e tissue, com tratamento em três etapas (remoção de fibras, tratamento de matéria orgânica e flotação química – terciário)",
+        "citacao": "Os efluentes são lançados no rio Tietê após passarem por um sistema de tratamento em três etapas",
+        "escopo": "lencois_paulista",
+        "pagina": 75,
+        "pagina_impressa": "148-149",
+        "ano_relatorio": 2024,
+        "observacao": "Ponto de lançamento, vazão, enquadramento do trecho e padrões de lançamento não informados."
+      },
+      {
+        "texto": "Eficiência de remoção de DBO",
+        "valor": 98,
+        "unidade": "%",
+        "citacao": "eficiência de remoção de carga orgânica, medida através da Demanda Bioquímica de Oxigênio (DBO), em 98%",
+        "escopo": "lencois_paulista",
+        "pagina": 74,
+        "pagina_impressa": "146-147",
+        "ano_relatorio": 2024
+      },
+      {
+        "texto": "Parcela da água captada do Tietê devolvida ao rio como efluente tratado",
+        "valor": 92,
+        "unidade": "% (\"cerca de\")",
+        "citacao": "cerca de 92% da água captada do Tietê é devolvida ao rio após o processo industrial como efluente tratado",
+        "escopo": "lencois_paulista",
+        "pagina": 74,
+        "pagina_impressa": "146-147",
+        "ano_relatorio": 2024,
+        "observacao": "O relatório de 2023 (p. 39) informa 95%."
+      },
+      {
+        "texto": "Alegação de que o efluente devolvido tem qualidade superior à da água captada",
+        "citacao": "são tratados e devolvidos para o rio com qualidade superior a do efluente captado",
+        "escopo": "lencois_paulista",
+        "pagina": 14,
+        "pagina_impressa": "26-27",
+        "ano_relatorio": 2023,
+        "observacao": "Sem parâmetros que sustentem a alegação."
+      },
+      {
+        "texto": "Primeira empresa de celulose do estado de São Paulo com tratamento terciário",
+        "citacao": "A Bracell é a primeira empresa do setor de celulose no estado de São Paulo a adotar tratamento terciário de efluentes",
+        "escopo": "lencois_paulista",
+        "pagina": 75,
+        "pagina_impressa": "148-149",
+        "ano_relatorio": 2024
+      }
+    ],
+    "area_florestal": [
+      {
+        "texto": "Área de eucalipto e de conservação em São Paulo: NÃO INFORMADA em hectares em nenhum dos três relatórios; só percentuais e razões",
+        "valor": 30,
+        "unidade": "% das áreas da operação florestal em conservação (\"mais de\")",
+        "citacao": "Destinamos mais de 30% das áreas de nossa operação florestal à preservação e conservação da vegetação nativa",
+        "escopo": "consolidado",
+        "pagina": 16,
+        "pagina_impressa": "30-31",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Plantio apenas em áreas já antropizadas (pastagens de baixa produtividade e/ou degradadas), sem conversão de floresta nativa",
+        "citacao": "Não realizamos conversão de áreas de floresta nativa para plantio do eucalipto",
+        "escopo": "consolidado",
+        "pagina": 16,
+        "pagina_impressa": "30-31",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Expansão da base florestal paulista após a partida das linhas flexíveis",
+        "citacao": "a Bracell tem avançado em seu processo de expansão da operação Florestal na região",
+        "escopo": "sao_paulo",
+        "pagina": 33,
+        "pagina_impressa": "64-65",
+        "ano_relatorio": 2023
+      },
+      {
+        "texto": "Recorde de área plantada em 2024 (sem valor em hectares)",
+        "citacao": "Batemos recorde de área plantada e inauguramos uma nova unidade da Bracell Papéis",
+        "escopo": "consolidado",
+        "pagina": 26,
+        "pagina_impressa": "50-51",
+        "ano_relatorio": 2024
+      },
+      {
+        "texto": "Certificação florestal PEFC (Cerflor) das operações florestais e industriais; madeira controlada comprada em SP, MG, GO, PR e MS",
+        "citacao": "Também realizamos compra de madeira controlada, provenientes áreas localizadas nos estados de São Paulo, Minas Gerais, Goiás, Paraná e Mato Grosso do Sul",
+        "escopo": "sao_paulo",
+        "pagina": 15,
+        "pagina_impressa": "28-29",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Duas áreas de alto valor de conservação identificadas em São Paulo (em revisão)",
+        "valor": 2,
+        "unidade": "AVCs",
+        "citacao": "temos identificadas duas AVCs no estado de São Paulo e seis na Bahia",
+        "escopo": "sao_paulo",
+        "pagina": 47,
+        "pagina_impressa": "92-93",
+        "ano_relatorio": 2023
+      },
+      {
+        "texto": "Áreas prioritárias para conservação e áreas de referência da Bracell em SP: Bauru (prioritária) e Gália (referência)",
+        "citacao": "localizadas nos municípios de Bauru (SP), Brasilândia (MS) e Esplanada (BA)",
+        "escopo": "sao_paulo",
+        "pagina": 84,
+        "pagina_impressa": "166-167",
+        "ano_relatorio": 2024
+      },
+      {
+        "texto": "Torre de fluxo de carbono e água em plantio de eucalipto sob gestão da Bracell em Itatinga (SP), no programa Eucflux-IPEF; segunda torre em floresta nativa em SP instalada em 2024",
+        "citacao": "em uma área de plantação de eucalipto sob gestão da Bracell, no município de Itatinga (SP)",
+        "escopo": "sao_paulo",
+        "pagina": 86,
+        "pagina_impressa": "170-171",
+        "ano_relatorio": 2025,
+        "observacao": "Mede evapotranspiração do eucalipto; nenhum resultado é publicado nos relatórios."
+      }
+    ],
+    "municipios_de_atuacao_sp": [
+      {
+        "texto": "Municípios paulistas com operação florestal de manejo próprio em 2025",
+        "valor": 77,
+        "unidade": "municípios",
+        "escopo": "sao_paulo",
+        "pagina": 15,
+        "pagina_impressa": "28-29",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Municípios paulistas com compra de madeira em 2025",
+        "valor": 8,
+        "unidade": "municípios",
+        "escopo": "sao_paulo",
+        "pagina": 15,
+        "pagina_impressa": "28-29",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Municípios paulistas com operação florestal de manejo próprio em 2024 (áreas com colheita no ano)",
+        "valor": 109,
+        "unidade": "municípios",
+        "escopo": "sao_paulo",
+        "pagina": 15,
+        "pagina_impressa": "28-29",
+        "ano_relatorio": 2024
+      },
+      {
+        "texto": "Cidades paulistas com operações florestais em 2023",
+        "valor": 115,
+        "unidade": "cidades",
+        "escopo": "sao_paulo",
+        "pagina": 8,
+        "pagina_impressa": "14-15",
+        "ano_relatorio": 2023
+      },
+      {
+        "texto": "Municípios paulistas NOMEADOS nos relatórios (nenhum traz a lista da base florestal): Lençóis Paulista (fábricas, viveiro, Casa Bracell Social), Pederneiras (terminal rodoferroviário), Avaí (viveiro; TI Araribá), Itatinga (torre de fluxo), Bauru (área de soltura, área prioritária, UCs), Gália, Anhembi, Águas de Santa Bárbara, São Miguel Arcanjo, Capão Bonito, Avaré, Paranapanema, Angatuba e Itapeva (UCs apoiadas), Santos (terminal portuário) e São Paulo (escritório)",
+        "citacao": "Estação Ecológica Barreiro Rico",
+        "escopo": "sao_paulo",
+        "pagina": 88,
+        "pagina_impressa": "174-175",
+        "ano_relatorio": 2024,
+        "observacao": "Compilação do extrator a partir de várias páginas (rel. 2024, p. 74, 84, 88; rel. 2025, p. 20, 76, 86; rel. 2023, p. 35)."
+      }
+    ],
+    "logistica": [
+      {
+        "texto": "Celulose: caminhões próprios da fábrica até o terminal rodoferroviário de Pederneiras (SP); trem (vagões próprios, locomotivas do concessionário) até o Porto de Santos; terminal próprio em Santos",
+        "valor": 92,
+        "unidade": "% do volume expedido (\"cerca de\")",
+        "citacao": "Do terminal rodoferroviário, a celulose segue de trem até o Porto de Santos (SP)",
+        "escopo": "lencois_paulista",
+        "pagina": 20,
+        "pagina_impressa": "38-39",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Em 2024, 98% do volume produzido seguia por caminhão até Pederneiras",
+        "valor": 98,
+        "unidade": "%",
+        "escopo": "lencois_paulista",
+        "pagina": 17,
+        "pagina_impressa": "32-33",
+        "ano_relatorio": 2024
+      },
+      {
+        "texto": "Viagens de caminhão evitadas pelo trem em 2025",
+        "valor": 46,
+        "unidade": "mil viagens (\"mais de\")",
+        "citacao": "Em 2025, o uso desse modal logístico evitou mais de 46 mil viagens de caminhão",
+        "escopo": "lencois_paulista",
+        "pagina": 20,
+        "pagina_impressa": "38-39",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "1,7% da celulose segue em contêiner, por caminhão, até o Porto de Santos",
+        "valor": 1.7,
+        "unidade": "%",
+        "escopo": "lencois_paulista",
+        "pagina": 20,
+        "pagina_impressa": "38-39",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Marca acumulada de 10 milhões de toneladas de celulose exportadas pelo Porto de Santos",
+        "valor": 10,
+        "unidade": "milhões de t (acumulado)",
+        "citacao": "superamos a marca de 10 milhões de toneladas de celulose destinadas aos nossos clientes internacionais pelo Porto de Santos (SP)",
+        "escopo": "lencois_paulista",
+        "pagina": 20,
+        "pagina_impressa": "38-39",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Tissue: cerca de 70% do volume de jumbo rolls em contêineres, por caminhão terceirizado, até Santos; cerca de 30% por rodovia (24% mercado doméstico, 6% América Latina); cerca de 6 mil contêineres em 2025",
+        "valor": 6,
+        "unidade": "mil contêineres (\"aproximadamente\")",
+        "citacao": "ampliamos o volume exportado de 1,8 mil para aproximadamente 6 mil contêineres",
+        "escopo": "lencois_paulista",
+        "pagina": 20,
+        "pagina_impressa": "38-39",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Celulose para a fábrica de tissue segue por tubulação, sem caminhões",
+        "citacao": "Essa integração logística permite o transporte da celulose por meio de tubulação, eliminando a necessidade de secagem e do transporte rodoviário",
+        "escopo": "lencois_paulista",
+        "pagina": 14,
+        "pagina_impressa": "26-27",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Frota 100% própria no trecho Lençóis–Pederneiras (2023)",
+        "valor": 100,
+        "unidade": "%",
+        "citacao": "100% de frota de caminhões é própria da Bracell",
+        "escopo": "lencois_paulista",
+        "pagina": 11,
+        "pagina_impressa": "20-21",
+        "ano_relatorio": 2023
+      },
+      {
+        "texto": "Hidrovia Tietê-Paraná: NÃO mencionada como modal em nenhum dos três relatórios",
+        "citacao": "A operação logística da Bracell é estruturada com uma combinação de modais de transporte",
+        "escopo": "lencois_paulista",
+        "pagina": 19,
+        "pagina_impressa": "36-37",
+        "ano_relatorio": 2025,
+        "observacao": "Ausência verificada por busca textual (\"hidrovi\", \"barcaça\", \"fluvial\") nos três textos extraídos. Do mesmo modo não ocorrem \"EIA\", \"RIMA\", \"UGRHI\", \"comitê de bacia\" nem \"consumo de madeira\"."
+      },
+      {
+        "texto": "Transporte de madeira: citado apenas como fonte de riscos e impactos; nas compras de terceiros a Bracell faz a colheita e o transporte",
+        "citacao": "Nessas áreas, a Bracell realiza diretamente a colheita e transporte da madeira comprada",
+        "escopo": "sao_paulo",
+        "pagina": 15,
+        "pagina_impressa": "28-29",
+        "ano_relatorio": 2024,
+        "observacao": "Sem volume, distância, frota ou rotas."
+      }
+    ],
+    "energia": [
+      {
+        "texto": "Autossuficiência elétrica com excedente exportado ao SIN",
+        "valor": "150 a 180",
+        "unidade": "MW de excedente",
+        "citacao": "geração excedente de 150 MW a 180 MW disponibilizada no grid",
+        "escopo": "lencois_paulista",
+        "pagina": 84,
+        "pagina_impressa": "166-167",
+        "ano_relatorio": 2025,
+        "observacao": "Equivalência em população diverge: 750 mil casas/3 milhões de habitantes (rel. 2023 e 2025) contra 405 mil residências/1,6 milhão de pessoas (rel. 2024, p. 100)."
+      },
+      {
+        "texto": "Subestação de 440 kV com 409 MW de capacidade de transformação",
+        "valor": 409,
+        "unidade": "MW",
+        "citacao": "subestação de 440 kV, com capacidade instalada de transformação de 409 MW",
+        "escopo": "lencois_paulista",
+        "pagina": 91,
+        "pagina_impressa": "180-181",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Energia vendida por São Paulo em 2024",
+        "valor": 2707612.52,
+        "unidade": "GJ",
+        "escopo": "lencois_paulista",
+        "pagina": 100,
+        "pagina_impressa": "198-199",
+        "ano_relatorio": 2024
+      },
+      {
+        "texto": "Energia gerada em São Paulo em 2024 (nova metodologia)",
+        "valor": 180045408.44,
+        "unidade": "GJ",
+        "escopo": "sao_paulo",
+        "pagina": 99,
+        "pagina_impressa": "196-197",
+        "ano_relatorio": 2024
+      },
+      {
+        "texto": "Fornos de cal: gás de síntese de biomassa (gaseificadores) em um dos fornos; substituição de óleo 1B por gás natural na linha mais antiga",
+        "citacao": "produzimos o gás de síntese, ou Syngás, em nossos gaseificadores de biomassa para operar em um dos fornos de cal",
+        "escopo": "lencois_paulista",
+        "pagina": 84,
+        "pagina_impressa": "166-167",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Painel solar da fábrica de tissue: cerca de 50 mil m², 10.836 placas, 7,21 MW, cerca de 20% do consumo da unidade",
+        "valor": 7.21,
+        "unidade": "MW",
+        "citacao": "composto por 10.836 placas, com capacidade instalada de 7,21 MW",
+        "escopo": "lencois_paulista",
+        "pagina": 84,
+        "pagina_impressa": "166-167",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Certificado I-REC para a energia vendida pela fábrica de Lençóis Paulista (desde 2023)",
+        "citacao": "a energia elétrica vendida pela Companhia, gerada na fábrica de Lençóis Paulista (SP), é proveniente de uma fonte renovável",
+        "escopo": "lencois_paulista",
+        "pagina": 53,
+        "pagina_impressa": "104-105",
+        "ano_relatorio": 2023
+      }
+    ],
+    "empregos": [
+      {
+        "texto": "Empregados próprios de São Paulo Celulose em 2025",
+        "valor": 7053,
+        "unidade": "empregados (1.332 mulheres; 5.721 homens)",
+        "escopo": "sao_paulo",
+        "pagina": 49,
+        "pagina_impressa": "96-97",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Empregados próprios de Papéis Sudeste em 2025",
+        "valor": 522,
+        "unidade": "empregados (122 mulheres; 400 homens)",
+        "escopo": "lencois_paulista",
+        "pagina": 49,
+        "pagina_impressa": "96-97",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Empregados próprios de São Paulo Celulose em 2024",
+        "valor": 6578,
+        "unidade": "empregados",
+        "escopo": "sao_paulo",
+        "pagina": 59,
+        "pagina_impressa": "116-117",
+        "ano_relatorio": 2024
+      },
+      {
+        "texto": "Empregados próprios de São Paulo em 2023",
+        "valor": 5487,
+        "unidade": "empregados (986 mulheres; 4.501 homens)",
+        "citacao": "Total de colaboradores próprios por operação em 2023",
+        "escopo": "sao_paulo",
+        "pagina": 30,
+        "pagina_impressa": "58-59",
+        "ano_relatorio": 2023
+      },
+      {
+        "texto": "Terceiros nas operações de celulose e papel em 2024 (sem abertura para SP)",
+        "valor": 17350,
+        "unidade": "terceiros",
+        "escopo": "consolidado",
+        "pagina": 24,
+        "pagina_impressa": "46-47",
+        "ano_relatorio": 2024
+      },
+      {
+        "texto": "Crescimento de 151% no número de colaboradores próprios de 2021 a 2024",
+        "valor": 151,
+        "unidade": "%",
+        "citacao": "De 2021 a 2024, registramos um crescimento de 151% no número de colaboradores próprios",
+        "escopo": "consolidado",
+        "pagina": 58,
+        "pagina_impressa": "114-115",
+        "ano_relatorio": 2024
+      }
+    ]
+  },
+  "comunidades": {
+    "terra_indigena_araraiba_ou_outras": [
+      {
+        "texto": "TI Araribá, em Avaí (SP): única comunidade indígena próxima à operação florestal, a até três quilômetros",
+        "valor": 3,
+        "unidade": "km (raio)",
+        "citacao": "Em São Paulo está localizada a Terra Indígena Araribá, em Avaí (SP), a única comunidade indígena, localizada próximo à área de operação florestal da Bracell",
+        "pagina": 35,
+        "pagina_impressa": "68-69",
+        "ano_relatorio": 2023
+      },
+      {
+        "texto": "Quatro aldeias e cerca de 600 habitantes",
+        "valor": 600,
+        "unidade": "habitantes (\"cerca de\")",
+        "citacao": "É composta por quatro aldeias (Tereguá, Ekeruá, Kopenoti e Nimuendaju) e tem cerca de 600 habitantes",
+        "pagina": 35,
+        "pagina_impressa": "68-69",
+        "ano_relatorio": 2023
+      },
+      {
+        "texto": "Sem protocolo de consulta em 2023; diálogos iniciados com as lideranças, antes do início das operações, registrados em atas",
+        "citacao": "Em 2023, a Bracell não elaborou protocolos de consulta a povos indígenas, entretanto, foram iniciados diálogos junto às lideranças dessas comunidades",
+        "pagina": 35,
+        "pagina_impressa": "68-69",
+        "ano_relatorio": 2023
+      },
+      {
+        "texto": "Impactos reais e potenciais das operações florestais sobre a comunidade foram identificados e mapeados em 2023 (o relatório não os descreve)",
+        "citacao": "a Companhia identificou e mapeou os impactos reais e potenciais de suas operações à comunidade indígena",
+        "pagina": 35,
+        "pagina_impressa": "68-69",
+        "ano_relatorio": 2023
+      },
+      {
+        "texto": "Contratação de consultoria para estudo na terra indígena e plano de ação sobre o acesso à área de pesca que margeia a operação florestal",
+        "citacao": "garantir os direitos humanos, consuetudinários e a segurança dos indígenas no acesso à área de pesca que margeia a operação florestal da Bracell",
+        "pagina": 35,
+        "pagina_impressa": "68-69",
+        "ano_relatorio": 2023,
+        "observacao": "Resultado do estudo e do plano de ação não aparece nos relatórios de 2024 e 2025."
+      },
+      {
+        "texto": "Relacionamento intermediado pela Funai",
+        "citacao": "O relacionamento entre a Bracell e os indígenas é intermediado pela Fundação Nacional dos Povos Indígenas (Funai)",
+        "pagina": 35,
+        "pagina_impressa": "68-69",
+        "ano_relatorio": 2023
+      },
+      {
+        "texto": "2024: a TI Araribá não é mencionada no relatório; terras indígenas e quilombolas aparecem só como camadas do georreferenciamento das fazendas",
+        "citacao": "sítios históricos e arqueológicos, assentamentos, terras indígenas e comunidades quilombolas",
+        "pagina": 14,
+        "pagina_impressa": "26-27",
+        "ano_relatorio": 2024
+      },
+      {
+        "texto": "2025: linha \"Relacionamento – TI Araribá\" na tabela de investimento social: 1 projeto, 55 pessoas alcançadas, R$ 403.036,00",
+        "valor": 403036.0,
+        "unidade": "R$",
+        "citacao": "As iniciativas para a comunidade indígena Araribá são focadas em atividades de escuta e engajamento da comunidade local",
+        "pagina": 61,
+        "pagina_impressa": "120-121",
+        "ano_relatorio": 2025,
+        "observacao": "O GRI 411-1 (casos de violação de direitos de povos indígenas) é remetido à Central de Indicadores; nenhum dos PDFs informa se houve casos."
+      },
+      {
+        "texto": "Compromisso de política: Declaração das Nações Unidas sobre os Direitos dos Povos Indígenas",
+        "citacao": "Declaração das Nações Unidas sobre os Direitos dos Povos Indígenas",
+        "pagina": 38,
+        "pagina_impressa": "74-75",
+        "ano_relatorio": 2025
+      }
+    ],
+    "comunidades_tradicionais": [
+      {
+        "texto": "\"Indígenas e povos tradicionais\" entre os stakeholders consultados na materialidade de 2022",
+        "citacao": "comunidades locais, indígenas e povos tradicionais, fornecedores, governo, clientes, instituições financeiras e organizações setoriais",
+        "pagina": 28,
+        "pagina_impressa": "54-55",
+        "ano_relatorio": 2023
+      },
+      {
+        "texto": "Menção a comunidades tradicionais e quilombolas restrita à Bahia (projetos de valorização cultural; depoimento de empreendedora quilombola)",
+        "citacao": "Janete Neves é mãe, quilombola e empreendedora",
+        "pagina": 57,
+        "pagina_impressa": "112-113",
+        "ano_relatorio": 2024,
+        "observacao": "Nenhuma comunidade tradicional ou quilombola é identificada em São Paulo nos três relatórios."
+      },
+      {
+        "texto": "Deslocamento de moradores de propriedades rurais incorporadas à base florestal paulista, monitorado segundo o Padrão de Desempenho 5 da IFC",
+        "citacao": "expansão da operação Florestal na região, que tem como um de seus efeitos o deslocamento de pessoas, que antes estavam vinculadas à uma propriedade",
+        "pagina": 33,
+        "pagina_impressa": "64-65",
+        "ano_relatorio": 2023,
+        "observacao": "Número de famílias deslocadas e municípios não informados; o tema some dos relatórios de 2024 e 2025."
+      },
+      {
+        "texto": "Sete assentamentos participantes do projeto de agricultura familiar Nós do Campo (112 agricultores)",
+        "valor": 7,
+        "unidade": "assentamentos",
+        "citacao": "112 beneficiários diretos (agricultores familiares de assentamentos)",
+        "pagina": 37,
+        "pagina_impressa": "72-73",
+        "ano_relatorio": 2023,
+        "observacao": "O relatório não diz em que estado ficam os assentamentos."
+      }
+    ],
+    "programas": [
+      {
+        "texto": "Bracell Social: plataforma de investimento social em três pilares (Educação, Empoderamento, Estar Bem); R$ 9,99 milhões, 28 projetos e 159.827 pessoas em 2025",
+        "valor": 9992386.45,
+        "unidade": "R$",
+        "citacao": "R$ 9,9 milhões em projetos de Educação, de Estar Bem e de Empoderamento",
+        "escopo": "consolidado",
+        "pagina": 59,
+        "pagina_impressa": "116-117",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Casa Bracell Social, em Lençóis Paulista, inaugurada em 13/11/2024; sede do voluntariado Mãos Dadas",
+        "citacao": "A Casa Bracell está localizada em Lençóis Paulista (SP)",
+        "escopo": "lencois_paulista",
+        "pagina": 69,
+        "pagina_impressa": "136-137",
+        "ano_relatorio": 2024
+      },
+      {
+        "texto": "Parcerias em SP: Instituto Lidera Jovem (jovens de Lençóis Paulista e arredores) e Festival Integrado de Literatura de Lençóis Paulista (FILLP)",
+        "citacao": "A Bracell é uma das patrocinadoras do Instituto Lidera Jovem",
+        "escopo": "lencois_paulista",
+        "pagina": 61,
+        "pagina_impressa": "120-121",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Diagnóstico socioeconômico de São Paulo (2024) para definir a estratégia de educação e combate à pobreza nos municípios da área de influência",
+        "citacao": "identificação de oportunidades para aprimorar a educação pública e reduzir a pobreza em municípios localizados na área de influência das nossas operações",
+        "escopo": "sao_paulo",
+        "pagina": 46,
+        "pagina_impressa": "90-91",
+        "ano_relatorio": 2024,
+        "observacao": "O relatório não lista os municípios da \"área de influência\"."
+      },
+      {
+        "texto": "Programas de 2023: Educação Continuada (24.532 alunos), Mais Cidadania (17 municípios), Mãos Dadas (13 municípios), Fomento a Negócios de Impacto (Litoral Norte e Agreste Baiano)",
+        "citacao": "17 municípios participantes",
+        "escopo": "consolidado",
+        "pagina": 37,
+        "pagina_impressa": "72-73",
+        "ano_relatorio": 2023
+      },
+      {
+        "texto": "Programa Cultive Eucalipto: assistência técnica a produtores e parceiros florestais",
+        "citacao": "oferece assistência técnica especializada a produtores e parceiros florestais",
+        "escopo": "consolidado",
+        "pagina": 17,
+        "pagina_impressa": "32-33",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Fundação Bracell (educação infantil), criada em 2023, com gestão própria e fora do escopo dos relatórios",
+        "citacao": "os dados referentes a ela não fazem parte deste relatório",
+        "escopo": "consolidado",
+        "pagina": 29,
+        "pagina_impressa": "56-57",
+        "ano_relatorio": 2025
+      }
+    ],
+    "canais_de_engajamento": [
+      {
+        "texto": "Fale Conosco São Paulo: 0800-709-1490 e faleconoscosp@bracell.com; recebe dúvidas, sugestões, elogios e reclamações da comunidade",
+        "citacao": "além do registro de reclamações da comunidade",
+        "escopo": "sao_paulo",
+        "pagina": 39,
+        "pagina_impressa": "76-77",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Contato Seguro (canal de denúncias operado por terceiro, com anonimato; apuração pela Auditoria Interna): 0800 810 8546",
+        "citacao": "Os relatos são confidenciais, com garantia de anonimato dos autores",
+        "escopo": "consolidado",
+        "pagina": 39,
+        "pagina_impressa": "76-77",
+        "ano_relatorio": 2025,
+        "observacao": "Em 2023 o canal de denúncias chamava-se Bracell Escuta (São Paulo: 0800-033-3384; rel. 2023, p. 20)."
+      },
+      {
+        "texto": "Seis objetivos do relacionamento com comunidades, entre eles informar vizinhos sobre operações florestais planejadas, riscos e impactos",
+        "citacao": "Informar comunidades e vizinhos sobre as operações florestais planejadas em seu entorno, incluindo possíveis riscos, impactos positivos e adversos",
+        "escopo": "consolidado",
+        "pagina": 57,
+        "pagina_impressa": "112-113",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Pesquisa prévia sobre as comunidades antes do início de cada operação",
+        "citacao": "realizamos antes do início das atividades uma ampla pesquisa sobre as comunidades da região",
+        "escopo": "consolidado",
+        "pagina": 35,
+        "pagina_impressa": "68-69",
+        "ano_relatorio": 2023
+      },
+      {
+        "texto": "Central 24 horas para avisos da comunidade sobre focos de incêndio florestal em São Paulo",
+        "citacao": "recebimento de informações da comunidade local sobre focos de incêndio em áreas florestais",
+        "escopo": "sao_paulo",
+        "pagina": 87,
+        "pagina_impressa": "172-173",
+        "ano_relatorio": 2024
+      },
+      {
+        "texto": "Casos monitorados por sistema com indicadores de tempo de solução e de retorno ao autor",
+        "citacao": "como tempo de solução das ocorrências e de feedback ao autor do registro",
+        "escopo": "consolidado",
+        "pagina": 39,
+        "pagina_impressa": "76-77",
+        "ano_relatorio": 2025,
+        "observacao": "Os indicadores existem, mas não são publicados nos PDFs."
+      }
+    ],
+    "queixas_reclamacoes": [
+      {
+        "texto": "Impactos reais monitorados nas áreas florestais e industriais: odores, ruídos, poeira do tráfego de caminhões e máquinas, degradação de estradas e riscos à saúde por defensivos",
+        "citacao": "destacam-se odores, ruídos, poeira por tráfego de caminhões, máquinas e equipamentos, degradação de estradas, além de riscos à saúde por uso de defensivos agrícolas",
+        "escopo": "consolidado",
+        "pagina": 35,
+        "pagina_impressa": "68-69",
+        "ano_relatorio": 2023
+      },
+      {
+        "texto": "NENHUM dos três PDFs publica número, tema, local ou tempo de resposta das reclamações de comunidade; GRI 2-25, 413-1 e 413-2 são remetidos à Central de Indicadores",
+        "citacao": "Saiba mais na Central de Indicadores em GRI 203-1, GRI 203-2, GRI 413-1, GRI 411-1, GRI 413-2",
+        "escopo": "consolidado",
+        "pagina": 60,
+        "pagina_impressa": "118-119",
+        "ano_relatorio": 2025
+      },
+      {
+        "texto": "Alegação de ausência de percepção de odor na fábrica de Lençóis Paulista, repetida em 2023 e 2024 e ausente em 2025",
+        "citacao": "As mais baixas emissões atmosféricas do setor, sem percepção de odor",
+        "escopo": "lencois_paulista",
+        "pagina": 12,
+        "pagina_impressa": "22-23",
+        "ano_relatorio": 2024,
+        "observacao": "Convive com a admissão, no relatório de 2023 (p. 35), de que odores estão entre os impactos reais monitorados."
+      },
+      {
+        "texto": "Ferramentas de contingência para impactos reais nas comunidades vizinhas à base industrial",
+        "citacao": "são usadas ferramentas para a contingência, como mapeamento, divulgação dos canais oficiais de comunicação e gestão de demandas",
+        "escopo": "consolidado",
+        "pagina": 33,
+        "pagina_impressa": "64-65",
+        "ano_relatorio": 2023
+      }
+    ]
+  },
+  "licenciamento_e_conformidade": [
+    {
+      "item": "Outorgas e licenças do sítio de Lençóis Paulista",
+      "detalhe": "O relatório afirma que os volumes captados são registrados para atender às condicionantes das outorgas e do licenciamento, mas não informa órgão, número, validade, vazão outorgada nem condicionantes.",
+      "citacao": "registra os volumes captados de forma a atender às condicionantes das outorgas e do licenciamento que são emitidos pelos órgãos ambientais",
+      "pagina": 74,
+      "pagina_impressa": "146-147",
+      "ano_relatorio": 2024
+    },
+    {
+      "item": "Captação florestal dentro dos limites outorgados",
+      "detalhe": "Afirmação genérica de respeito aos limites outorgados e à \"capacidade da bacia hidrográfica\", sem dados de disponibilidade.",
+      "citacao": "A captação de água é realizada de acordo com os limites outorgados pelos órgãos licenciadores e com a capacidade da bacia hidrográfica",
+      "pagina": 39,
+      "pagina_impressa": "76-77",
+      "ano_relatorio": 2023
+    },
+    {
+      "item": "Cetesb",
+      "detalhe": "Citada apenas como participante do evento de lançamento do Bracell 2030; não há menção a licença de operação, autos de infração, exigências técnicas ou monitoramentos reportados ao órgão.",
+      "citacao": "Companhia Ambiental do Estado de São Paulo (Cetesb)",
+      "pagina": 26,
+      "pagina_impressa": "50-51",
+      "ano_relatorio": 2023
+    },
+    {
+      "item": "Multas, sanções e não conformidades ambientais (GRI 2-27)",
+      "detalhe": "Nenhum dos três PDFs imprime número ou valor de multas, autos de infração, TACs ou não conformidades; o conteúdo é remetido à Central de Indicadores.",
+      "citacao": "Saiba mais na Central de Indicadores em GRI 2-13, GRI 2-17, GRI 2-24, GRI 2-26, GRI 2-27",
+      "pagina": 35,
+      "pagina_impressa": "68-69",
+      "ano_relatorio": 2025
+    },
+    {
+      "item": "Referência tecnológica BAT",
+      "detalhe": "As linhas flexíveis de Lençóis foram projetadas segundo o BREF europeu de celulose e papel; não há comparação de desempenho medido com as faixas BAT-AEL.",
+      "citacao": "As linhas seguem as diretrizes do Best Available Techniques (BAT) Reference Document for the Production of Pulp, Paper and Board",
+      "pagina": 12,
+      "pagina_impressa": "22-23",
+      "ano_relatorio": 2025
+    },
+    {
+      "item": "Tratamento terciário de efluentes",
+      "detalhe": "Único requisito de controle descrito para o lançamento no Tietê; \"superior ao exigido pela legislação federal\" quanto à remoção de DBO.",
+      "citacao": "superior ao exigido pela legislação federal",
+      "pagina": 74,
+      "pagina_impressa": "146-147",
+      "ano_relatorio": 2024
+    },
+    {
+      "item": "Padrões de Desempenho da IFC e auditoria socioambiental externa semestral",
+      "detalhe": "A Bracell declara seguir os Padrões de Desempenho da IFC e passar por auditoria externa independente a cada seis meses, em média; os relatórios dessas auditorias não são publicados.",
+      "citacao": "A cada seis meses, em média, a Bracell passa por processo de auditoria externa independente",
+      "pagina": 33,
+      "pagina_impressa": "64-65",
+      "ano_relatorio": 2023
+    },
+    {
+      "item": "Certificações das operações de São Paulo",
+      "detalhe": "ISO 9001:2015, ISO 14001:2015, PEFC e ISEGA; no Porto de Santos, ISO 9001, 14001 e 45001 (jan/2026); Nordic Swan e EU Ecolabel para a celulose kraft de São Paulo. Tissue: ISO 14001.",
+      "citacao": "Certificação ISO 9001:2015, ISO 14001:2015, PEFC e ISEGA",
+      "pagina": 24,
+      "pagina_impressa": "46-47",
+      "ano_relatorio": 2025
+    },
+    {
+      "item": "Devida diligência em novas áreas florestais",
+      "detalhe": "A verificação do Um-Para-Um registra que há avaliações de due diligence no arrendamento ou parceria de novas áreas.",
+      "citacao": "Constatamos que a Bracell possui avaliações de Due Diligence, quando o arrendamento e/ou parceria de novas áreas",
+      "pagina": 65,
+      "pagina_impressa": "128-129",
+      "ano_relatorio": 2023
+    },
+    {
+      "item": "Impactos hídricos causados por fornecedores",
+      "detalhe": "Declaração de que não foram registrados impactos; a empresa admite não avaliar a cadeia de seus fornecedores.",
+      "citacao": "não foram registrados ou identificados impactos relacionados à água por parte dos fornecedores",
+      "pagina": 75,
+      "pagina_impressa": "148-149",
+      "ano_relatorio": 2024
+    },
+    {
+      "item": "Código Florestal e CAR",
+      "detalhe": "Áreas de conservação destinadas conforme o Código Florestal; fazendas georreferenciadas com dados do CAR e cruzadas com UCs, zonas de amortecimento e APAs.",
+      "citacao": "em conformidade com o Código Florestal Brasileiro",
+      "pagina": 92,
+      "pagina_impressa": "182-183",
+      "ano_relatorio": 2024
+    },
+    {
+      "item": "Avaliações externas de divulgação",
+      "detalhe": "CDP 2025: Clima C, Floresta B, Segurança hídrica C (em 2024, B nos três); SPOTT Timber & Pulp: 10ª posição; Selo Ouro GHG Protocol.",
+      "citacao": "A Bracell ocupa a 10a posição no ranking Timber & Pulp do SPOTT",
+      "pagina": 25,
+      "pagina_impressa": "48-49",
+      "ano_relatorio": 2025
+    },
+    {
+      "item": "Nível de asseguração",
+      "detalhe": "Asseguração limitada dos indicadores (EY em 2024 e 2025; Bureau Veritas em 2023) e nível de confiança limitado no inventário de GEE (RINA; BVQI). A asseguração não cobre conformidade legal.",
+      "citacao": "não possuem o objetivo de assegurar o cumprimento de leis e regulações sociais, econômicas, ambientais ou de engenharia",
+      "pagina": 100,
+      "pagina_impressa": "198-199",
+      "ano_relatorio": 2025
+    }
+  ],
+  "planos_de_expansao_e_investimentos": [
+    {
+      "item": "Fábrica de papel tissue (Bracell Papéis) no mesmo sítio da celulose",
+      "local": "Lençóis Paulista (SP)",
+      "horizonte": "em construção em 2023; operação total prevista para o 2º semestre de 2024",
+      "valor": "não informado",
+      "citacao": "uma em São Paulo, na cidade de Lençóis Paulista, ainda em construção e que entrará em operação total no segundo semestre de 2024",
+      "pagina": 7,
+      "pagina_impressa": "12-13",
+      "ano_relatorio": 2023
+    },
+    {
+      "item": "Partida da fábrica de tissue",
+      "local": "Lençóis Paulista (SP)",
+      "horizonte": "operação total desde abril de 2024",
+      "valor": "não informado",
+      "citacao": "Em operação total desde abril de 2024, nossa fábrica de Tissue, do site de Lençóis Paulista (SP)",
+      "pagina": 13,
+      "pagina_impressa": "24-25",
+      "ano_relatorio": 2024
+    },
+    {
+      "item": "Nova máquina de produtos em rolo (tissue institucional)",
+      "local": "Lençóis Paulista (SP)",
+      "horizonte": "em operação em 2025",
+      "valor": "não informado",
+      "citacao": "a Bracell Papéis colocou em operação uma nova máquina de produtos em rolo para a unidade de Lençóis Paulista (SP)",
+      "pagina": 12,
+      "pagina_impressa": "22-23",
+      "ano_relatorio": 2025
+    },
+    {
+      "item": "Plena utilização da capacidade das duas linhas flexíveis (Projeto Star)",
+      "local": "Lençóis Paulista (SP)",
+      "horizonte": "atingida em 2023",
+      "valor": "não informado",
+      "citacao": "Iniciamos a utilização total da capacidade das duas linhas flexíveis de Lençóis Paulista (SP)",
+      "pagina": 3,
+      "pagina_impressa": "4-5",
+      "ano_relatorio": 2023,
+      "observacao": "Nenhum dos três relatórios anuncia nova linha ou aumento de capacidade de celulose em Lençóis Paulista."
+    },
+    {
+      "item": "Expansão da base florestal (área plantada de eucalipto)",
+      "local": "São Paulo (região de Lençóis Paulista) e demais estados",
+      "horizonte": "contínua; \"recorde de área plantada\" em 2024",
+      "valor": "não informado (sem hectares)",
+      "citacao": "Expandimos nossa área plantada de eucalipto, com viveiros operando em plena capacidade",
+      "pagina": 3,
+      "pagina_impressa": "4-5",
+      "ano_relatorio": 2024,
+      "observacao": "Reforçado em 2023 (p. 33 e 47) e em 2024 (p. 85: a conservação \"seguirá crescendo conforme a expansão das áreas de plantio\"). Ritmo, municípios e meta de área não são divulgados."
+    },
+    {
+      "item": "Operações florestais no Mato Grosso do Sul transferidas à MS Florestal (grupo RGE)",
+      "local": "Mato Grosso do Sul",
+      "horizonte": "iniciadas em 2022; transferidas em 2023",
+      "valor": "não informado",
+      "citacao": "Em 2023, essas operações passaram a integrar a empresa MS Florestal, que também é parte do grupo RGE",
+      "pagina": 8,
+      "pagina_impressa": "14-15",
+      "ano_relatorio": 2023,
+      "observacao": "O MS segue presente nos relatórios (inventário de GEE, compra de madeira, UCs, torres de fluxo, diagnóstico territorial), mas nenhum projeto industrial no estado é descrito."
+    },
+    {
+      "item": "Diagnóstico de desenvolvimento territorial em municípios do Mato Grosso do Sul",
+      "local": "Mato Grosso do Sul",
+      "horizonte": "realizado em 2024 (baseline das metas sociais 2030)",
+      "valor": "não informado",
+      "citacao": "municípios do estado do Mato Grosso do Sul, localizados na área de influência das nossas operações",
+      "pagina": 46,
+      "pagina_impressa": "90-91",
+      "ano_relatorio": 2024
+    },
+    {
+      "item": "Ponte rolante RMG para contêineres da operação de tissue",
+      "local": "Lençóis Paulista (SP)",
+      "horizonte": "2025",
+      "valor": "R$ 7,5 milhões",
+      "citacao": "Investimos R$ 7,5 milhões para a aquisição de uma ponte rolante RMG",
+      "pagina": 21,
+      "pagina_impressa": "40-41",
+      "ano_relatorio": 2025
+    },
+    {
+      "item": "Dois reach stackers e modernização do pátio de contêineres",
+      "local": "Lençóis Paulista (SP)",
+      "horizonte": "2025",
+      "valor": "R$ 2,25 milhões",
+      "citacao": "Com investimento de R$ 2,25 milhões, também adquirimos dois reach stackers",
+      "pagina": 21,
+      "pagina_impressa": "40-41",
+      "ano_relatorio": 2025
+    },
+    {
+      "item": "Planta de sulfato de potássio a partir de resíduo da fábrica (fertilizante florestal)",
+      "local": "Lençóis Paulista (SP)",
+      "horizonte": "instalada em 2025",
+      "valor": "não informado",
+      "citacao": "foi instalada, em 2025, uma planta para a geração de sulfato de potássio a partir de um resíduo da fábrica de Lençóis Paulista (SP)",
+      "pagina": 67,
+      "pagina_impressa": "132-133",
+      "ano_relatorio": 2025
+    },
+    {
+      "item": "Caminhões elétricos no trecho fábrica–Pederneiras",
+      "local": "Lençóis Paulista–Pederneiras (SP)",
+      "horizonte": "testes desde 2023; novo caminhão de 52 t em 2025",
+      "valor": "não informado",
+      "citacao": "Adquirimos um novo caminhão com capacidade de carga ampliada, capaz de transportar 52 toneladas",
+      "pagina": 90,
+      "pagina_impressa": "178-179",
+      "ano_relatorio": 2025
+    },
+    {
+      "item": "Automação do terminal próprio no Porto de Santos (dois pórticos e quatro pontes rolantes)",
+      "local": "Santos (SP)",
+      "horizonte": "concluída em 2024",
+      "valor": "não informado",
+      "citacao": "Em 2024, concluímos os investimentos no projeto de automação do terminal da Bracell no Porto de Santos (SP)",
+      "pagina": 18,
+      "pagina_impressa": "34-35",
+      "ano_relatorio": 2024
+    },
+    {
+      "item": "Cinco torres de fluxo de carbono e água (eucalipto e nativa)",
+      "local": "São Paulo, Bahia e Mato Grosso do Sul",
+      "horizonte": "duas instaladas em 2024, uma em 2025, duas futuras no MS",
+      "valor": "não informado",
+      "citacao": "investimos diretamente na construção de cinco torres de fluxo para monitorar o fluxo de água e carbono em nossas operações",
+      "pagina": 86,
+      "pagina_impressa": "170-171",
+      "ano_relatorio": 2025
+    },
+    {
+      "item": "Novo escritório administrativo",
+      "local": "Lençóis Paulista (SP)",
+      "horizonte": "2025",
+      "valor": "não informado",
+      "citacao": "1 novo escritório em Lençóis Paulista (SP)",
+      "pagina": 10,
+      "pagina_impressa": "18-19",
+      "ano_relatorio": 2025
+    },
+    {
+      "item": "Metas Bracell 2030 que condicionam o sítio: 16,6 m³/adt de água, 5 kg/adt de resíduos em aterro, 0,122 tCO2e/adt, 97% de recuperação química",
+      "local": "operações de celulose (SP e BA)",
+      "horizonte": "2030",
+      "valor": "não informado",
+      "citacao": "Redução de 47% na captação de água nas operações industriais",
+      "pagina": 63,
+      "pagina_impressa": "124-125",
+      "ano_relatorio": 2025,
+      "observacao": "Em 2025 as três metas intermediárias ambientais (água, aterro, intensidade de carbono) não foram atingidas."
+    },
+    {
+      "item": "Nova planta de cozimento (Projeto Renovar)",
+      "local": "Camaçari (BA)",
+      "horizonte": "operação desde outubro de 2025",
+      "valor": "não informado",
+      "citacao": "Em 2025, foi dado início às operações da nova planta de cozimento em Camaçari (BA)",
+      "pagina": 84,
+      "pagina_impressa": "166-167",
+      "ano_relatorio": 2025,
+      "observacao": "Fora do sítio de Lençóis; registrado para separar o que é Bahia."
+    },
+    {
+      "item": "Caldeira de biomassa (Projeto Inovar)",
+      "local": "Feira de Santana (BA)",
+      "horizonte": "operação desde dezembro de 2024",
+      "valor": "não informado (\"maior volume de investimentos da história da unidade\")",
+      "citacao": "faz parte do projeto Inovar, que marca o maior volume de investimentos da história da unidade",
+      "pagina": 101,
+      "pagina_impressa": "200-201",
+      "ano_relatorio": 2024,
+      "observacao": "Fora do sítio de Lençóis."
+    }
+  ],
+  "lacunas_para_aic": [
+    "Água – pressão sobre o receptor: não há vazão outorgada (superficial e subterrânea), vazão de referência do Rio Tietê no ponto de captação (Q7,10/Q95), separação do volume captado entre rio e poços, nem identificação do trecho/reservatório, da UGRHI e do enquadramento. O relatório só dá o volume anual somado (57.277 ML industriais em 2025).",
+    "Água – outros usuários e limiares: nenhuma informação sobre demais captações e lançamentos na bacia, balanço hídrico, criticidade ou estresse hídrico local (o SASB RR-PP-140a.1 é remetido à Central de Indicadores), nem limiar de aceitabilidade para o Tietê ou para o aquífero.",
+    "Efluentes: faltam vazão lançada, cargas e concentrações de DBO, DQO, AOX, sólidos, cor, nitrogênio, fósforo e temperatura, padrões da licença e monitoramento do corpo receptor a montante/jusante. Só há \"98% de remoção de DBO\" e \"92%/95% devolvidos\".",
+    "Água subterrânea: não há aquífero explotado, níveis piezométricos, rebaixamento, interferência com poços de terceiros ou de abastecimento público, nem volumes dos poços da fábrica e dos viveiros (Lençóis Paulista e Avaí).",
+    "Qualidade do ar e odor: nenhum valor de MP, SOx, NOx, TRS ou COV (GRI 305-7 só na Central de Indicadores), nem rede de monitoramento, modelagem de dispersão, outras fontes do distrito industrial ou histórico de episódios de odor. \"Qualidade do ar\" ficou fora dos temas materiais.",
+    "Uso do solo: não há área (ha) de eucalipto, de conservação (APP/RL) e total em São Paulo, lista de municípios, percentual da área municipal ocupada, regime de posse (próprio, arrendado, fomento), ritmo anual de expansão nem uso anterior das terras convertidas. Só \"77 municípios\" e \"mais de 30%\".",
+    "Efeito hidrológico e ecológico da silvicultura na escala de microbacia: sem dados de vazão em microbacias plantadas, de conectividade/fragmentação ou de espécies; as duas AVCs paulistas não são nomeadas e os resultados das torres de fluxo não são publicados.",
+    "Malha viária: faltam consumo de madeira (m³ ou t), raio médio de abastecimento, número de viagens de caminhão de madeira e de celulose por dia, rotas e rodovias usadas (inclusive o trecho Lençóis–Pederneiras), participação no tráfego, acidentes, e gastos com manutenção de estradas. A hidrovia Tietê-Paraná não é mencionada.",
+    "Comunidades: não há número, tema, localização nem tempo de resposta das reclamações (odor, poeira, ruído, tráfego); o relatório de 2023 lista os impactos, mas os dados ficam na Central de Indicadores. Também não há número de famílias deslocadas pela expansão florestal.",
+    "Terra Indígena Araribá: os impactos \"identificados e mapeados\" em 2023 não são descritos; o estudo e o plano de ação sobre acesso à área de pesca não têm resultado publicado; não há protocolo de consulta, distância das operações por aldeia, nem dados sobre a captação do viveiro de Avaí.",
+    "Limites espaciais e temporais: os relatórios não definem área de influência (direta/indireta) do sítio; os dados são por estado (\"São Paulo\") ou consolidados, quase nunca por município ou bacia; não há linha de base anterior a 2021 para o território nem projeção futura das pressões.",
+    "Outros atores e efeitos cumulativos: não há qualquer menção a outros empreendimentos que pressionam os mesmos componentes (outras fábricas de celulose e usinas do entorno, demais indústrias do distrito, outros captadores do Tietê, cana-de-açúcar, outras empresas de base florestal).",
+    "Licenciamento e conformidade: não constam licenças, condicionantes, EIA/RIMA, autos de infração, multas ou TACs (GRI 2-27 remetido à Central de Indicadores); a asseguração é limitada e declara não cobrir conformidade legal.",
+    "Clima e energia por sítio: emissões de GEE não são abertas por unidade (inventário único da Bracell SP Celulose Ltda., que inclui Bahia, papéis e MS Florestal); a série de energia tem quebra metodológica em 2024 e números inconsistentes entre 2024 e 2025; não há análise de risco climático físico localizada (seca, incêndio, vazão do Tietê).",
+    "Produção e capacidade licenciada: a produção de 2024 é omitida por confidencialidade, a capacidade é dada para a empresa (3 Mt kraft ou 2 Mt solúvel) e não para o sítio, e não há projeção de produção futura que permita estimar pressões.",
+    "Resíduos: os aterros de destino (próprios ou de terceiros, município, vida útil) não são identificados, apesar de 111,6 mil t industriais destinadas a aterro em São Paulo em 2025.",
+    "Emprego e pressão sobre serviços: não há empregados e terceiros por município, origem da mão de obra, alojamentos ou efeitos sobre moradia, saúde e educação em Lençóis Paulista e vizinhos; terceiros (17.350 em 2024) só no consolidado."
+  ]
+}

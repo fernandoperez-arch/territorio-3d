@@ -1,0 +1,23 @@
+[
+ {
+  "camada": "dutos",
+  "motivo": "sem feições no recorte",
+  "fonte": "IBGE — Base Cartográfica Contínua do Brasil 1:250.000 (BC250), versão 2023",
+  "url": "https://www.ibge.gov.br/geociencias/cartas-e-mapas/bases-cartograficas-continuas/15759-brasil.html"
+ },
+ {
+  "camada": "edificios_3d",
+  "motivo": "Servidores públicos da Overpass API (OpenStreetMap) indisponíveis na data de acesso; as edificações da fábrica não foram baixadas.",
+  "como_obter": "Repetir a consulta em outro horário ou usar o complemento Blosm no Blender."
+ },
+ {
+  "camada": "usos_consuntivos",
+  "motivo": "Serviço de usos consuntivos por município da ANA (SNIRH) não respondeu.",
+  "como_obter": "Baixar a base do Manual de Usos Consuntivos em https://www.snirh.gov.br/usos-da-agua/"
+ },
+ {
+  "camada": "uso_do_solo_raster",
+  "motivo": "Raster do MapBiomas em resolução nativa não está disponível por URL pública direta; o arquivo local do pesquisador está reamostrado a ~2,8 km.",
+  "como_obter": "Exportar o recorte pelo toolkit do MapBiomas no Google Earth Engine (requer conta) e salvar como GeoTIFF."
+ }
+]

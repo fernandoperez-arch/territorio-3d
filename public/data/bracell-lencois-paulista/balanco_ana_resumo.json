@@ -1,0 +1,211 @@
+{
+ "gerado_em": "2026-11-10",
+ "cenarios": [
+  {
+   "id": "2020",
+   "rotulo": "Situação 2020",
+   "sitio": {
+    "cobacia": "86658763",
+    "rio": null,
+    "q95_m3s": 0.0528,
+    "demanda_m3s": 0.1069,
+    "demanda_acumulada_m3s": 0.1069,
+    "bal_perc": 202.5,
+    "classe": "crítico"
+   },
+   "tronco": {
+    "rio": "Rio Tietê",
+    "dist_km": 16.05,
+    "q95_m3s": 100.5,
+    "demanda_acumulada_m3s": 2.11,
+    "bal_perc": 2.1,
+    "classe": "baixo"
+   },
+   "por_raio": [
+    {
+     "raio_km": 1,
+     "baixo": 1,
+     "mediano": 0,
+     "alto": 0,
+     "muito alto": 0,
+     "crítico": 1,
+     "demanda_m3s": 0.107
+    },
+    {
+     "raio_km": 5,
+     "baixo": 5,
+     "mediano": 0,
+     "alto": 0,
+     "muito alto": 0,
+     "crítico": 1,
+     "demanda_m3s": 0.107
+    },
+    {
+     "raio_km": 10,
+     "baixo": 10,
+     "mediano": 1,
+     "alto": 1,
+     "muito alto": 0,
+     "crítico": 1,
+     "demanda_m3s": 0.108
+    },
+    {
+     "raio_km": 25,
+     "baixo": 60,
+     "mediano": 10,
+     "alto": 5,
+     "muito alto": 1,
+     "crítico": 1,
+     "demanda_m3s": 0.325
+    },
+    {
+     "raio_km": 50,
+     "baixo": 202,
+     "mediano": 67,
+     "alto": 11,
+     "muito alto": 1,
+     "crítico": 2,
+     "demanda_m3s": 1.417
+    }
+   ]
+  },
+  {
+   "id": "2040",
+   "rotulo": "Projeção 2040",
+   "sitio": {
+    "cobacia": "86658763",
+    "rio": null,
+    "q95_m3s": 0.0528,
+    "demanda_m3s": 0.1241,
+    "demanda_acumulada_m3s": 0.1241,
+    "bal_perc": 235.0,
+    "classe": "crítico"
+   },
+   "tronco": {
+    "rio": "Rio Tietê",
+    "dist_km": 16.05,
+    "q95_m3s": 100.5,
+    "demanda_acumulada_m3s": 2.35,
+    "bal_perc": 2.3,
+    "classe": "baixo"
+   },
+   "por_raio": [
+    {
+     "raio_km": 1,
+     "baixo": 0,
+     "mediano": 0,
+     "alto": 0,
+     "muito alto": 0,
+     "crítico": 1,
+     "demanda_m3s": 0.124
+    },
+    {
+     "raio_km": 5,
+     "baixo": 2,
+     "mediano": 0,
+     "alto": 0,
+     "muito alto": 0,
+     "crítico": 1,
+     "demanda_m3s": 0.124
+    },
+    {
+     "raio_km": 10,
+     "baixo": 6,
+     "mediano": 0,
+     "alto": 2,
+     "muito alto": 0,
+     "crítico": 1,
+     "demanda_m3s": 0.125
+    },
+    {
+     "raio_km": 25,
+     "baixo": 57,
+     "mediano": 8,
+     "alto": 7,
+     "muito alto": 2,
+     "crítico": 1,
+     "demanda_m3s": 0.445
+    },
+    {
+     "raio_km": 50,
+     "baixo": 186,
+     "mediano": 70,
+     "alto": 13,
+     "muito alto": 3,
+     "crítico": 3,
+     "demanda_m3s": 1.881
+    }
+   ]
+  },
+  {
+   "id": "2040_mc",
+   "rotulo": "Projeção 2040 com mudança do clima",
+   "sitio": {
+    "cobacia": "86658763",
+    "rio": null,
+    "q95_m3s": 0.0554,
+    "demanda_m3s": 0.1241,
+    "demanda_acumulada_m3s": 0.1241,
+    "bal_perc": 223.8,
+    "classe": "crítico"
+   },
+   "tronco": {
+    "rio": "Rio Tietê",
+    "dist_km": 16.05,
+    "q95_m3s": 104.5,
+    "demanda_acumulada_m3s": 2.41,
+    "bal_perc": 2.3,
+    "classe": "baixo"
+   },
+   "por_raio": [
+    {
+     "raio_km": 1,
+     "baixo": 0,
+     "mediano": 0,
+     "alto": 0,
+     "muito alto": 0,
+     "crítico": 1,
+     "demanda_m3s": 0.124
+    },
+    {
+     "raio_km": 5,
+     "baixo": 3,
+     "mediano": 0,
+     "alto": 0,
+     "muito alto": 0,
+     "crítico": 1,
+     "demanda_m3s": 0.124
+    },
+    {
+     "raio_km": 10,
+     "baixo": 7,
+     "mediano": 1,
+     "alto": 1,
+     "muito alto": 0,
+     "crítico": 1,
+     "demanda_m3s": 0.125
+    },
+    {
+     "raio_km": 25,
+     "baixo": 56,
+     "mediano": 9,
+     "alto": 7,
+     "muito alto": 1,
+     "crítico": 2,
+     "demanda_m3s": 0.496
+    },
+    {
+     "raio_km": 50,
+     "baixo": 183,
+     "mediano": 70,
+     "alto": 16,
+     "muito alto": 3,
+     "crítico": 3,
+     "demanda_m3s": 2.002
+    }
+   ]
+  }
+ ],
+ "fonte": "ANA — balanço hídrico quantitativo por microbacia (Conjuntura / PNRH 2022–2040)",
+ "nota": "BAL_PERC = demanda de retirada acumulada ÷ disponibilidade Q95 da microbacia. No tronco de rios regularizados a Q95 inclui a vazão que vem de montante."
+}
